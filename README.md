@@ -4,7 +4,7 @@
 
 ![Flyt Wingsuit: tail logos of Emirates, LATAM, Lufthansa, Qantas, KLM, Turkish Airlines, Delta, Japan Airlines and British Airways](https://wingsuit.flyt.com.br/catalog/brand/og-image.png)
 
-- 🔎 **Browse and download:** [wingsuit.flyt.com.br](https://wingsuit.flyt.com.br)- 📖 **Full guide:** [wingsuit.flyt.com.br/examples](https://wingsuit.flyt.com.br/examples/)- 🐞 **Wrong logo or code?** [Open an issue](https://github.com/leonardomoreira/flyt-wingsuit/issues) or write to [hello@flyt.com.br](mailto:hello@flyt.com.br)
+- 🔎 **Browse and download:** [wingsuit.flyt.com.br](https://wingsuit.flyt.com.br)- 📖 **Full guide:** [wingsuit.flyt.com.br/examples](https://wingsuit.flyt.com.br/how-to-use/)- 🐞 **Wrong logo or code?** [Open an issue](https://github.com/leonardomoreira/flyt-wingsuit/issues) or write to [hello@flyt.com.br](mailto:hello@flyt.com.br)
 
 ## What do you want to do?
 
@@ -167,7 +167,7 @@ Find the name in the [catalogue](https://wingsuit.flyt.com.br), or from a code i
 - **Shared codes.** Airlines reuse IATA codes over the years, and some ICAO codes are shared. A code always gives the **active airline that has a logo**; `findAll(code)` lists them all.
 - **Virtual airlines** often copy a real airline's code, so they are never found by code: use their name.
 - **No SVG?** A few logos exist only as PNG: their `svg` is `null`, and `format: 'auto'` picks the PNG.
-- **Tails.** A real livery sets `realTail` to true. Virtual airlines can share that livery or have a design based on their own branding (`originalTail` is true). When both flags are false, an airline uses a logo on a fin in the brand colour.
+- **Tails.** A `realTail` depicts a documented livery. An `originalTail` is a concept inspired by the brand, used when a livery could not be confirmed or a virtual airline has its own design. Virtual airlines can also share a real airline’s tail. Both flags are false for generated fallback badges.
 
 ## Data
 
@@ -199,7 +199,7 @@ One airline:
 
 The `logo` paths are inside the logo packages (`logos/full/…` in `flyt-wingsuit-logo`, and so on), and also on the [site](https://wingsuit.flyt.com.br) at the same path.
 
-`featured` marks the main airlines: the flag carrier and largest airlines of each country, the largest in the world, and every active member of Star Alliance, oneworld and SkyTeam. Airlines without a logo are left out. The numbers of this version are in the `stats` field at the top of `data/airlines.json`.
+`featured` marks the main airlines: the flag carrier and largest airlines of each country, the largest in the world, and the active members of Star Alliance, oneworld and SkyTeam, but not the subsidiaries that fly under their parent's brand (regional operators, country affiliates, cargo arms). Airlines without a logo are left out. The numbers of this version are in the `stats` field at the top of `data/airlines.json`.
 
 ## Licence and trademarks
 

@@ -29,7 +29,7 @@ export interface Airline {
   readonly realSymbol: boolean;
   /** The tail depicts a real airline livery. */
   readonly realTail: boolean;
-  /** This virtual airline has its own original design. */
+  /** The tail is an original design inspired by the airline’s branding. */
   readonly originalTail: boolean;
   /** Which variants exist as SVG; the others are PNG only */
   readonly svg: { readonly logo: boolean; readonly symbol: boolean; readonly tail: boolean };
@@ -45,7 +45,7 @@ export const VARIANTS: readonly Variant[];
 /** The npm package that holds each variant's files: flyt-wingsuit-tail, flyt-wingsuit-symbol, flyt-wingsuit-logo. */
 export const PACKAGES: Readonly<Record<Variant, string>>;
 export const airlines: readonly Airline[];
-/** The featured airlines: the main airlines of every country, the largest in the world and every active member of Star Alliance, oneworld and SkyTeam. */
+/** The featured airlines: the main airlines of every country, the largest in the world and the active members of Star Alliance, oneworld and SkyTeam (not their subsidiaries that fly under the parent's brand). */
 export const featured: readonly Airline[];
 export type OrganizationCategory = 'manufacturer' | 'airforce' | 'alliance' | 'authority' | 'group' | 'services' | 'space';
 /** Manufacturers, air forces, alliances and other aviation brands: logo and symbol only, no codes, no tail. */

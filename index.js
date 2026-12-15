@@ -1,4 +1,4 @@
-// Flyt Wingsuit — JS API. Works in Node and in the browser (ES module, no dependencies).
+// Flyt Wingsuit: the JS API. Works in Node and in the browser (ES module, no dependencies).
 //
 //   import { findAirline, logoUrl } from 'flyt-wingsuit';
 //   findAirline('JQ')            // { slug: 'jetstar-jst', name: 'Jetstar', iata: 'JQ', icao: 'JST', ... }
@@ -17,7 +17,7 @@ const DIR = { tail: 'tail', symbol: 'symbol', logo: 'full', full: 'full' };
 export const PACKAGES = Object.freeze({ tail: 'flyt-wingsuit-tail', symbol: 'flyt-wingsuit-symbol', logo: 'flyt-wingsuit-logo' });
 const PACKAGE_OF_DIR = { tail: PACKAGES.tail, symbol: PACKAGES.symbol, full: PACKAGES.logo };
 
-// flags: 1 logo svg · 2 symbol svg · 4 tail svg · 8 real symbol · 16 real tail · 32 light artwork · 64 has logo · 128 has tail · 256 featured · 512 original virtual livery
+// flags: 1 logo svg · 2 symbol svg · 4 tail svg · 8 real symbol · 16 real tail · 32 light artwork · 64 has logo · 128 has tail · 256 featured · 512 original livery
 const entry = (base, f) => Object.freeze({
   ...base, featured: !!(f & 256), hasLogo: !!(f & 64), hasTail: !!(f & 128), light: !!(f & 32), realSymbol: !!(f & 8), realTail: !!(f & 16), originalTail: !!(f & 512),
   svg: Object.freeze({ logo: !!(f & 1), symbol: !!(f & 2), tail: !!(f & 4) }),
@@ -29,7 +29,7 @@ export const airlines = rows.map(([slug, name, iataCode, icaoCode, country, acti
   active: !!active, color: color || null, ratio: ratio || null,
 }, f | (f & 64 ? 128 : 0)));
 
-/** Featured airlines: the main airlines of every country, the largest in the world and every active member of Star Alliance, oneworld and SkyTeam. */
+/** Featured airlines: the main airlines of every country, the largest in the world and the active members of Star Alliance, oneworld and SkyTeam (not their subsidiaries that fly under the parent's brand). */
 export const featured = airlines.filter(a => a.featured);
 
 /**

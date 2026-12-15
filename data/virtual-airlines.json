@@ -11,7 +11,8 @@
       "network": "IVAO",
       "code": "WCT",
       "callsign": "Wildcat",
-      "country_code": "XB",
+      "country": null,
+      "country_code": null,
       "website": "https://www.27sqn.be/en/",
       "logo": {
         "full": {
@@ -78,6 +79,7 @@
       "network": "IVAO",
       "code": "EIN",
       "callsign": "SHAMROCK",
+      "country": null,
       "country_code": null,
       "website": "https://alvasim.co.uk/",
       "logo": {
@@ -129,6 +131,7 @@
       "network": "IVAO",
       "code": "AEQ",
       "callsign": "AERITALIA CARGO",
+      "country": "Italy",
       "country_code": "IT",
       "website": "https://aeritaliacargovirtual.it/",
       "logo": {
@@ -180,6 +183,7 @@
       "network": "IVAO",
       "code": "ACV",
       "callsign": "ACOVIVE",
+      "country": "Venezuela",
       "country_code": "VE",
       "website": "https://acovive.com/",
       "logo": {
@@ -247,6 +251,7 @@
       "network": "IVAO",
       "code": "RQZ",
       "callsign": "AeroDreams",
+      "country": "Italy",
       "country_code": "IT",
       "website": "https://www.aerodreamsva.it/",
       "logo": {
@@ -308,6 +313,7 @@
       "network": "IVAO",
       "code": "ABS",
       "callsign": "AEROBRASIL",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "http://www.voeaerobrasil.com/",
       "logo": {
@@ -369,6 +375,7 @@
       "network": "IVAO",
       "code": "CRF",
       "callsign": "Aerocaribbean Cargo",
+      "country": "Cuba",
       "country_code": "CU",
       "website": "https://freight.aerocaribbean-va.com/",
       "logo": {
@@ -430,6 +437,7 @@
       "network": "IVAO",
       "code": "CRN",
       "callsign": "Aerocaribbean",
+      "country": "Cuba",
       "country_code": "CU",
       "website": "https://crew.aerocaribbean-va.com/",
       "logo": {
@@ -486,6 +494,7 @@
       "network": "IVAO",
       "code": "XCO",
       "callsign": "AEROCOLOMBIA",
+      "country": "Colombia",
       "country_code": "CO",
       "website": "http://aerocolombia.com.co/",
       "logo": {
@@ -547,6 +556,7 @@
       "network": "IVAO",
       "code": "JKK",
       "callsign": "SPANAIR",
+      "country": "Spain",
       "country_code": "ES",
       "website": "https://aerolegadoesp.com",
       "logo": {
@@ -608,6 +618,7 @@
       "network": "IVAO",
       "code": "ARG",
       "callsign": "ARGENTINA",
+      "country": "Argentina",
       "country_code": "AR",
       "website": "http://www.aerolineasargva.com.ar/",
       "logo": {
@@ -665,6 +676,7 @@
       "network": "IVAO",
       "code": "AOK",
       "callsign": "AEROLINK",
+      "country": "France",
       "country_code": "FR",
       "website": "https://aerolink.zk-web.fr/",
       "logo": {
@@ -732,6 +744,7 @@
       "network": "IVAO",
       "code": "AMX",
       "callsign": "Aeromexico",
+      "country": "Mexico",
       "country_code": "MX",
       "website": "https://grupoamxvirtual.com/",
       "logo": {
@@ -793,6 +806,7 @@
       "network": "IVAO",
       "code": "VTM",
       "callsign": "Aeronaves TSM",
+      "country": "Mexico",
       "country_code": "MX",
       "website": "https://www.tsmva.net/",
       "logo": {
@@ -839,6 +853,7 @@
       "network": "IVAO",
       "code": "PLI",
       "callsign": "AEROPERU",
+      "country": "Peru",
       "country_code": "PE",
       "website": "http://aeroperuva.vercel.app/",
       "logo": {
@@ -900,6 +915,7 @@
       "network": "IVAO",
       "code": "ARP",
       "callsign": "African",
+      "country": null,
       "country_code": null,
       "website": "https://theafricanflyer.org/",
       "logo": {
@@ -953,6 +969,7 @@
       "network": "IVAO",
       "code": "ALV",
       "callsign": "AEROPOSTAL",
+      "country": "Venezuela",
       "country_code": "VE",
       "website": "https://aeropostalvirtual.com/",
       "logo": {
@@ -1009,6 +1026,7 @@
       "network": "IVAO",
       "code": "ASX",
       "callsign": "AEROSACHS",
+      "country": "Italy",
       "country_code": "IT",
       "website": "https://www.aerosachs.it",
       "logo": {
@@ -1066,6 +1084,7 @@
       "network": "IVAO",
       "code": "OSE",
       "callsign": "Aeroservice",
+      "country": "Italy",
       "country_code": "IT",
       "website": "http://www.aeroservice-va.it/",
       "logo": {
@@ -1127,6 +1146,7 @@
       "network": "IVAO",
       "code": "AKV",
       "callsign": "AEROSKY",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "https://www.voeaerosky.com.br/",
       "logo": {
@@ -1180,6 +1200,7 @@
       "network": "IVAO",
       "code": "AGW",
       "callsign": "AEROWING",
+      "country": "Türkiye",
       "country_code": "TR",
       "website": "https://aerowingva.online",
       "logo": {
@@ -1237,6 +1258,7 @@
       "network": "IVAO",
       "code": "AAF",
       "callsign": "Aigle Azur",
+      "country": "Algeria",
       "country_code": "DZ",
       "website": "https://www.aigleazur-vaaf.fr/",
       "logo": {
@@ -1288,6 +1310,7 @@
       "network": "IVAO",
       "code": "DAH",
       "callsign": "AIR ALGERIE",
+      "country": "Algeria",
       "country_code": "DZ",
       "website": "https://airalgerievirtual.com",
       "logo": {
@@ -1344,6 +1367,7 @@
       "network": "IVAO",
       "code": "AVG",
       "callsign": "AVATA",
+      "country": "Indonesia",
       "country_code": "ID",
       "website": "https://airavata.web.id/",
       "logo": {
@@ -1390,6 +1414,7 @@
       "network": "IVAO",
       "code": "ABI",
       "callsign": "Airbilbao",
+      "country": "Spain",
       "country_code": "ES",
       "website": "https://www.airbilbaovirtual.es",
       "logo": {
@@ -1441,6 +1466,7 @@
       "network": "IVAO",
       "code": "ABX",
       "callsign": "Brixia",
+      "country": "Italy",
       "country_code": "IT",
       "website": "http://www.airbrixia.com/",
       "logo": {
@@ -1502,6 +1528,7 @@
       "network": "IVAO",
       "code": "ACA",
       "callsign": "AIR CANADA",
+      "country": "Canada",
       "country_code": "CA",
       "website": "https://vamsys.io/login/aircanadavirtual",
       "logo": {
@@ -1553,6 +1580,7 @@
       "network": "IVAO",
       "code": "ACG",
       "callsign": "SEVEN STAR",
+      "country": null,
       "country_code": null,
       "website": "https://airchil.kr/",
       "logo": {
@@ -1604,6 +1632,7 @@
       "network": "IVAO",
       "code": "CCM",
       "callsign": "Corsica",
+      "country": "France",
       "country_code": "FR",
       "website": "https://aircorsica-virtuel.fr/",
       "logo": {
@@ -1655,6 +1684,7 @@
       "network": "IVAO",
       "code": "ACB",
       "callsign": "Air CUBA",
+      "country": "Cuba",
       "country_code": "CU",
       "website": "https://aircuba.cubana-va.com/",
       "logo": {
@@ -1722,6 +1752,7 @@
       "network": "IVAO",
       "code": "AEA",
       "callsign": "Europa",
+      "country": "Spain",
       "country_code": "ES",
       "website": "https://www.aireuropavirtual.com/",
       "logo": {
@@ -1768,6 +1799,7 @@
       "network": "IVAO",
       "code": "AEL",
       "callsign": "AIR EUROPE",
+      "country": "France",
       "country_code": "FR",
       "website": "https://www.aireuropeva.com",
       "logo": {
@@ -1830,6 +1862,7 @@
       "network": "IVAO",
       "code": "AHS",
       "callsign": "Airhispania",
+      "country": "Spain",
       "country_code": "ES",
       "website": "http://www.airhispania.com",
       "logo": {
@@ -1891,6 +1924,7 @@
       "network": "IVAO",
       "code": "LIC",
       "callsign": "Lince",
+      "country": "Spain",
       "country_code": "ES",
       "website": "https://airlince.com/",
       "logo": {
@@ -1937,6 +1971,7 @@
       "network": "IVAO",
       "code": "ANV",
       "callsign": "Nestav",
+      "country": "Canada",
       "country_code": "CA",
       "website": "https://airnevada.org/",
       "logo": {
@@ -1998,6 +2033,7 @@
       "network": "IVAO",
       "code": "NBV",
       "callsign": "Nubeiro",
+      "country": "Spain",
       "country_code": "ES",
       "website": "http://www.airnubeiro.es",
       "logo": {
@@ -2049,6 +2085,7 @@
       "network": "IVAO",
       "code": "SIC",
       "callsign": "Air Sicilia",
+      "country": "Italy",
       "country_code": "IT",
       "website": "www.airsiciliavirtual.com",
       "logo": {
@@ -2105,6 +2142,7 @@
       "network": "IVAO",
       "code": "RSL",
       "callsign": "AIRSIMILAN",
+      "country": "France",
       "country_code": "FR",
       "website": "http://www.airsimilan.com/",
       "logo": {
@@ -2151,6 +2189,7 @@
       "network": "IVAO",
       "code": "XSN",
       "callsign": "Airspain",
+      "country": "Spain",
       "country_code": "ES",
       "website": "http://air-spain.es",
       "logo": {
@@ -2212,6 +2251,7 @@
       "network": "IVAO",
       "code": "AFR",
       "callsign": "AIRFRANS",
+      "country": "France",
       "country_code": "FR",
       "website": "http://www.airfrancevirtuel.com",
       "logo": {
@@ -2263,6 +2303,7 @@
       "network": "IVAO",
       "code": "AHP",
       "callsign": "AIR AMBULANCE",
+      "country": "Canada",
       "country_code": "CA",
       "website": "https://airmed-hub.ch/",
       "logo": {
@@ -2324,6 +2365,7 @@
       "network": "IVAO",
       "code": "ADH",
       "callsign": "HERON",
+      "country": "Italy",
       "country_code": "IT",
       "website": "https://www.aironevirtual.com/",
       "logo": {
@@ -2375,6 +2417,7 @@
       "network": "IVAO",
       "code": "ADM",
       "callsign": "Dream College",
+      "country": "Portugal",
       "country_code": "PT",
       "website": "https://www.airtaxi.pt/",
       "logo": {
@@ -2422,6 +2465,7 @@
       "network": "IVAO",
       "code": "ALZ",
       "callsign": "Alandalus",
+      "country": "Spain",
       "country_code": "ES",
       "website": "https://www.airalandalus.org/",
       "logo": {
@@ -2483,6 +2527,7 @@
       "network": "IVAO",
       "code": "DZH",
       "callsign": "TINHINAN",
+      "country": "Lebanon",
       "country_code": "LB",
       "website": "https://aldjazairiya.com/tinhinan/",
       "logo": {
@@ -2542,6 +2587,7 @@
       "network": "IVAO",
       "code": "XAS",
       "callsign": "ALAIR",
+      "country": "Spain",
       "country_code": "ES",
       "website": "http://www.alairvirtual.es",
       "logo": {
@@ -2593,6 +2639,7 @@
       "network": "IVAO",
       "code": "AZA",
       "callsign": "Alitalia",
+      "country": "Italy",
       "country_code": "IT",
       "website": "https://alitaliateamvirtual.it",
       "logo": {
@@ -2644,6 +2691,7 @@
       "network": "IVAO",
       "code": "ALD",
       "callsign": "Alvand Air",
+      "country": "Iran",
       "country_code": "IR",
       "website": "https://www.alvandva.com",
       "logo": {
@@ -2705,6 +2753,7 @@
       "network": "IVAO",
       "code": "AIA",
       "callsign": "Amelia",
+      "country": "Algeria",
       "country_code": "DZ",
       "website": "https://aldjazairiya.com/amelia/",
       "logo": {
@@ -2751,6 +2800,7 @@
       "network": "IVAO",
       "code": "ANK",
       "callsign": "ANKA",
+      "country": "Türkiye",
       "country_code": "TR",
       "website": "http://www.ankaairlines.net/",
       "logo": {
@@ -2818,6 +2868,7 @@
       "network": "IVAO",
       "code": "ANY",
       "callsign": "ANYWAY",
+      "country": "Spain",
       "country_code": "ES",
       "website": "http://www.anyway-va.com",
       "logo": {
@@ -2879,6 +2930,7 @@
       "network": "IVAO",
       "code": "AYS",
       "callsign": "ANYWAYS",
+      "country": "Germany",
       "country_code": "DE",
       "website": "https://anyways-airlines.eu/",
       "logo": {
@@ -2935,6 +2987,7 @@
       "network": "IVAO",
       "code": "AQR",
       "callsign": "Aquitair",
+      "country": "France",
       "country_code": "FR",
       "website": "https://www.aquitair.fr/",
       "logo": {
@@ -2986,6 +3039,7 @@
       "network": "IVAO",
       "code": "ARB",
       "callsign": "Arabia Airways",
+      "country": "Morocco",
       "country_code": "MA",
       "website": "https://arabia-airways.com/",
       "logo": {
@@ -3037,6 +3091,7 @@
       "network": "IVAO",
       "code": "AET",
       "callsign": "RUFUS",
+      "country": "Argentina",
       "country_code": "AR",
       "website": "https://rufus.ar.ivao.aero/",
       "logo": {
@@ -3098,6 +3153,7 @@
       "network": "IVAO",
       "code": "OCA",
       "callsign": "ASERCA",
+      "country": "Venezuela",
       "country_code": "VE",
       "website": "https://asercavirtual.com",
       "logo": {
@@ -3160,6 +3216,7 @@
       "network": "IVAO",
       "code": "BMZ",
       "callsign": "ATI",
+      "country": "Italy",
       "country_code": "IT",
       "website": "https://ativirtualairline.it/",
       "logo": {
@@ -3221,6 +3278,7 @@
       "network": "IVAO",
       "code": "KKK",
       "callsign": "ATLASJET",
+      "country": "Türkiye",
       "country_code": "TR",
       "website": "http://www.atlasglobalvirtual.com",
       "logo": {
@@ -3267,6 +3325,7 @@
       "network": "IVAO",
       "code": "AVE",
       "callsign": "AVENSA",
+      "country": "Venezuela",
       "country_code": "VE",
       "website": "https://avensavirtual.com",
       "logo": {
@@ -3323,6 +3382,7 @@
       "network": "IVAO",
       "code": "ROI",
       "callsign": "AVIOR",
+      "country": "Venezuela",
       "country_code": "VE",
       "website": "https://aviorvirtual.com/",
       "logo": {
@@ -3375,6 +3435,7 @@
       "network": "IVAO",
       "code": "AVT",
       "callsign": "AVICLUB",
+      "country": "Algeria",
       "country_code": "DZ",
       "website": "https://www.avtaero.com/avt-club",
       "logo": {
@@ -3431,6 +3492,7 @@
       "network": "IVAO",
       "code": "XOL",
       "callsign": "AMBYSTOMA",
+      "country": "Mexico",
       "country_code": "MX",
       "website": "https://axolojetva.com/",
       "logo": {
@@ -3482,6 +3544,7 @@
       "network": "IVAO",
       "code": "AZU",
       "callsign": "AZUL",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "https://www.azulvirtual.org/",
       "logo": {
@@ -3543,6 +3606,7 @@
       "network": "IVAO",
       "code": "BFT",
       "callsign": "BAVARIA",
+      "country": "Germany",
       "country_code": "DE",
       "website": "https://bavaria-fluggesellschaft.de/",
       "logo": {
@@ -3590,6 +3654,7 @@
       "network": "IVAO",
       "code": "IBB",
       "callsign": "Binter",
+      "country": "Spain",
       "country_code": "ES",
       "website": "https://bintervirtual.es/",
       "logo": {
@@ -3636,6 +3701,7 @@
       "network": "IVAO",
       "code": "BBD",
       "callsign": "BLUE CARGO",
+      "country": "Spain",
       "country_code": "ES",
       "website": "https://bluebirdva.es",
       "logo": {
@@ -3692,6 +3758,7 @@
       "network": "IVAO",
       "code": "BOW",
       "callsign": "Bolivian Wings",
+      "country": "Bolivia",
       "country_code": "BO",
       "website": "https://bolivianwingsva.com/",
       "logo": {
@@ -3748,6 +3815,7 @@
       "network": "IVAO",
       "code": "BSO",
       "callsign": "BOM SUCESSO",
+      "country": "Portugal",
       "country_code": "PT",
       "website": "http://bsovirtual.com/",
       "logo": {
@@ -3810,6 +3878,7 @@
       "network": "IVAO",
       "code": "BRV",
       "callsign": "Bravo",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "https://bravoaviation.site/",
       "logo": {
@@ -3872,6 +3941,7 @@
       "network": "IVAO",
       "code": "BEP",
       "callsign": "Elite",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "https://wiki.br.ivao.aero/treinamento/informacao/BSPG",
       "logo": {
@@ -3933,6 +4003,7 @@
       "network": "IVAO",
       "code": "CGB",
       "callsign": "COSTEIRA ZERO UNO",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "https://www.gcbv.com.br",
       "logo": {
@@ -3994,6 +4065,7 @@
       "network": "IVAO",
       "code": "BZH",
       "callsign": "BREIZH AIR",
+      "country": "France",
       "country_code": "FR",
       "website": "https://breizhair.fr/",
       "logo": {
@@ -4046,6 +4118,7 @@
       "network": "IVAO",
       "code": "BRI",
       "callsign": "BRISA",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "http://www.voebrisa.com.br/",
       "logo": {
@@ -4107,6 +4180,7 @@
       "network": "IVAO",
       "code": "BRU",
       "callsign": "Belavia",
+      "country": "Belarus",
       "country_code": "BY",
       "website": "https://bru-va.com",
       "logo": {
@@ -4153,6 +4227,7 @@
       "network": "IVAO",
       "code": "BUH",
       "callsign": "Bursa",
+      "country": "Türkiye",
       "country_code": "TR",
       "website": "https://bursaairlines.com/vam/index.php",
       "logo": {
@@ -4220,6 +4295,7 @@
       "network": "IVAO",
       "code": "KVL",
       "callsign": "CARAVAILES",
+      "country": "France",
       "country_code": "FR",
       "website": "http://www.caravailes.fr",
       "logo": {
@@ -4281,6 +4357,7 @@
       "network": "IVAO",
       "code": "CCR",
       "callsign": "Carcara",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "https://www.carcaravirtual.com.br/",
       "logo": {
@@ -4342,6 +4419,7 @@
       "network": "IVAO",
       "code": "XTM",
       "callsign": "Maral",
+      "country": null,
       "country_code": null,
       "website": "www.caucasusflyingclub.com",
       "logo": {
@@ -4389,6 +4467,7 @@
       "network": "IVAO",
       "code": "CHZ",
       "callsign": "Cargo Rock",
+      "country": "Italy",
       "country_code": "IT",
       "website": "https://challengeaircargo-va.com/index.php",
       "logo": {
@@ -4445,6 +4524,7 @@
       "network": "IVAO",
       "code": "CAL",
       "callsign": "Dynasty",
+      "country": null,
       "country_code": null,
       "website": "https://china-airlines-virtual.github.io/",
       "logo": {
@@ -4506,6 +4586,7 @@
       "network": "IVAO",
       "code": "CLV",
       "callsign": "CLIMB",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "http://voeclimb.com",
       "logo": {
@@ -4562,6 +4643,7 @@
       "network": "IVAO",
       "code": "CKY",
       "callsign": "Cloudsky",
+      "country": "Chile",
       "country_code": "CL",
       "website": "https://cloudsky.virtualsky.top",
       "logo": {
@@ -4619,6 +4701,7 @@
       "network": "IVAO",
       "code": "COJ",
       "callsign": "COLJET",
+      "country": "Colombia",
       "country_code": "CO",
       "website": "http://www.coljet.com.co/",
       "logo": {
@@ -4671,6 +4754,7 @@
       "network": "IVAO",
       "code": "CFG",
       "callsign": "CONDOR",
+      "country": "Germany",
       "country_code": "DE",
       "website": "http://www.condor-va.de/",
       "logo": {
@@ -4718,6 +4802,7 @@
       "network": "IVAO",
       "code": "CTA",
       "callsign": "CONTINENTAL",
+      "country": "France",
       "country_code": "FR",
       "website": "https://continental-airlines-va.fr/",
       "logo": {
@@ -4785,6 +4870,7 @@
       "network": "IVAO",
       "code": "VCV",
       "callsign": "CONVIASA",
+      "country": "Venezuela",
       "country_code": "VE",
       "website": "http://conviasaairlinevir.wixsite.com/conviasav",
       "logo": {
@@ -4831,6 +4917,7 @@
       "network": "IVAO",
       "code": "COW",
       "callsign": "COSTA AIR",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "https://costaairvirtual.com/",
       "logo": {
@@ -4882,6 +4969,7 @@
       "network": "IVAO",
       "code": "CTN",
       "callsign": "CROATIA",
+      "country": "Croatia",
       "country_code": "HR",
       "website": "http://croatia-virtual.com.hr/",
       "logo": {
@@ -4933,6 +5021,7 @@
       "network": "IVAO",
       "code": "CRZ",
       "callsign": "CRUZEIRO",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "http://cruzeirodosulvirtual.org",
       "logo": {
@@ -4984,6 +5073,7 @@
       "network": "IVAO",
       "code": "CUB",
       "callsign": "CUBANA",
+      "country": "Cuba",
       "country_code": "CU",
       "website": "https://cubana-va.com",
       "logo": {
@@ -5035,6 +5125,7 @@
       "network": "IVAO",
       "code": "CVX",
       "callsign": "Cvalfa",
+      "country": "Italy",
       "country_code": "IT",
       "website": "https://www.cvairline.it",
       "logo": {
@@ -5100,6 +5191,7 @@
       "network": "IVAO",
       "code": "CYP",
       "callsign": "CYPRUS",
+      "country": "Greece",
       "country_code": "GR",
       "website": "https://www.cyprusairva.com/",
       "logo": {
@@ -5156,6 +5248,7 @@
       "network": "IVAO",
       "code": "DIO",
       "callsign": "Dhalion Air",
+      "country": null,
       "country_code": null,
       "website": "http://www.dhalionairva.com",
       "logo": {
@@ -5212,6 +5305,7 @@
       "network": "IVAO",
       "code": "DTH",
       "callsign": "TASSILI AIR",
+      "country": "Algeria",
       "country_code": "DZ",
       "website": "https://vamsys.io/register/vairalgerie",
       "logo": {
@@ -5261,6 +5355,7 @@
       "network": "IVAO",
       "code": "DSY",
       "callsign": "DREAMSKY",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "http://www.dreamsky.com.br",
       "logo": {
@@ -5313,6 +5408,7 @@
       "network": "IVAO",
       "code": "DYE",
       "callsign": "Dynamic",
+      "country": "Italy",
       "country_code": "IT",
       "website": "https://www.dynamic-va.com",
       "logo": {
@@ -5372,6 +5468,7 @@
       "network": "IVAO",
       "code": "ECY",
       "callsign": "ECOFLY",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "https://voeecofly.com.br/",
       "logo": {
@@ -5433,6 +5530,7 @@
       "network": "IVAO",
       "code": "AME",
       "callsign": "AIRMIL",
+      "country": "Spain",
       "country_code": "ES",
       "website": "edavirtual.org",
       "logo": {
@@ -5484,6 +5582,7 @@
       "network": "IVAO",
       "code": "UAE",
       "callsign": "EMIRATES",
+      "country": null,
       "country_code": null,
       "website": "https://gccvas.org/uae",
       "logo": {
@@ -5530,6 +5629,7 @@
       "network": "IVAO",
       "code": "ENT",
       "callsign": "ENTER AIR",
+      "country": "Poland",
       "country_code": "PL",
       "website": "https://virtual-enter.pl/",
       "logo": {
@@ -5576,6 +5676,7 @@
       "network": "IVAO",
       "code": "ETD",
       "callsign": "ETIHAD",
+      "country": null,
       "country_code": null,
       "website": "https://gccvas.org/etd",
       "logo": {
@@ -5622,6 +5723,7 @@
       "network": "IVAO",
       "code": "EUF",
       "callsign": "EUROFLY",
+      "country": "Germany",
       "country_code": "DE",
       "website": "https://www.eurofly-virtual.com/",
       "logo": {
@@ -5673,6 +5775,7 @@
       "network": "IVAO",
       "code": "EAS",
       "callsign": "Europe",
+      "country": "Germany",
       "country_code": "DE",
       "website": "http://european-airwings.de",
       "logo": {
@@ -5734,6 +5837,7 @@
       "network": "IVAO",
       "code": "ESK",
       "callsign": "EUROSKIES",
+      "country": "Germany",
       "country_code": "DE",
       "website": "http://www.euroskies.net",
       "logo": {
@@ -5795,6 +5899,7 @@
       "network": "IVAO",
       "code": "EWG",
       "callsign": "EUROWINGS",
+      "country": "Germany",
       "country_code": "DE",
       "website": "http://www.virtual-ewg.eu/",
       "logo": {
@@ -5841,6 +5946,7 @@
       "network": "IVAO",
       "code": "FFZ",
       "callsign": "FEELFREE",
+      "country": "Germany",
       "country_code": "DE",
       "website": "https://www.feelfreeairline.de/",
       "logo": {
@@ -5902,6 +6008,7 @@
       "network": "IVAO",
       "code": "FKY",
       "callsign": "FLASKY",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "https://voeflaradical.netlify.app/",
       "logo": {
@@ -5963,6 +6070,7 @@
       "network": "IVAO",
       "code": "XFS",
       "callsign": "Central",
+      "country": "United States",
       "country_code": "US",
       "website": "https://www.flightsimcentral.org/",
       "logo": {
@@ -6025,6 +6133,7 @@
       "network": "IVAO",
       "code": "BTY",
       "callsign": "Fly Italy",
+      "country": "Italy",
       "country_code": "IT",
       "website": "http://www.vflyitaly.com/",
       "logo": {
@@ -6087,6 +6196,7 @@
       "network": "IVAO",
       "code": "FLB",
       "callsign": "FLY",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "http://www.voefly.com/",
       "logo": {
@@ -6133,6 +6243,7 @@
       "network": "IVAO",
       "code": "FAD",
       "callsign": "ADEAL",
+      "country": "Saudi Arabia",
       "country_code": "SA",
       "website": "http://fad.sa-virtual.net/",
       "logo": {
@@ -6184,6 +6295,7 @@
       "network": "IVAO",
       "code": "FYA",
       "callsign": "Flyant",
+      "country": "Spain",
       "country_code": "ES",
       "website": "https://flyant.asociacionaspa.es/",
       "logo": {
@@ -6241,6 +6353,7 @@
       "network": "IVAO",
       "code": "FEC",
       "callsign": "FLYEASY",
+      "country": "Colombia",
       "country_code": "CO",
       "website": "https://flyeasycol.page.gd/",
       "logo": {
@@ -6308,6 +6421,7 @@
       "network": "IVAO",
       "code": "GLO",
       "callsign": "GOL",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "https://flygol.aero/",
       "logo": {
@@ -6354,6 +6468,7 @@
       "network": "IVAO",
       "code": "FHA",
       "callsign": "HOLIDAY",
+      "country": "Germany",
       "country_code": "DE",
       "website": "https://www.flyholiday-airlines.com/",
       "logo": {
@@ -6415,6 +6530,7 @@
       "network": "IVAO",
       "code": "FCG",
       "callsign": "FlyMax Cargo",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "https://voeflymax.com/",
       "logo": {
@@ -6462,6 +6578,7 @@
       "network": "IVAO",
       "code": "FLX",
       "callsign": "FlyMax",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "https://voeflymax.com/",
       "logo": {
@@ -6509,6 +6626,7 @@
       "network": "IVAO",
       "code": "KNE",
       "callsign": "FLYNAS",
+      "country": "Saudi Arabia",
       "country_code": "SA",
       "website": "http://kne.sa-virtual.net/",
       "logo": {
@@ -6555,6 +6673,7 @@
       "network": "IVAO",
       "code": "FWN",
       "callsign": "FLYWIND",
+      "country": "Mexico",
       "country_code": "MX",
       "website": "https://flywindva.com/",
       "logo": {
@@ -6612,6 +6731,7 @@
       "network": "IVAO",
       "code": "FUN",
       "callsign": "Fun",
+      "country": "Spain",
       "country_code": "ES",
       "website": "http://www.funflyers.net",
       "logo": {
@@ -6668,6 +6788,7 @@
       "network": "IVAO",
       "code": "GCC",
       "callsign": "Air Gulf",
+      "country": null,
       "country_code": null,
       "website": "https://gccvirtual.com/home/",
       "logo": {
@@ -6730,6 +6851,7 @@
       "network": "IVAO",
       "code": "VGA",
       "callsign": "German Airlines",
+      "country": "Germany",
       "country_code": "DE",
       "website": "http://www.german-airlines.de/",
       "logo": {
@@ -6797,6 +6919,7 @@
       "network": "IVAO",
       "code": "GLD",
       "callsign": "GOLD",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "https://goldvirtual.com.br/web/",
       "logo": {
@@ -6853,6 +6976,7 @@
       "network": "IVAO",
       "code": "GLV",
       "callsign": "GOL",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "https://golvvirtualairlines.com.br/",
       "logo": {
@@ -6915,6 +7039,7 @@
       "network": "IVAO",
       "code": "GWX",
       "callsign": "GOWAIR",
+      "country": "Spain",
       "country_code": "ES",
       "website": "https://www.virgowair.com",
       "logo": {
@@ -6982,6 +7107,7 @@
       "network": "IVAO",
       "code": "GSU",
       "callsign": "GREEK SUN",
+      "country": "Greece",
       "country_code": "GR",
       "website": "https://www.greeksunva.com/",
       "logo": {
@@ -7032,6 +7158,7 @@
       "network": "IVAO",
       "code": "AVA",
       "callsign": "AVIANCA",
+      "country": "Colombia",
       "country_code": "CO",
       "website": "https://www.grupoava.org/",
       "logo": {
@@ -7078,6 +7205,7 @@
       "network": "IVAO",
       "code": "GFA",
       "callsign": "Gulf Air",
+      "country": null,
       "country_code": null,
       "website": "https://gccvas.org/gfa/",
       "logo": {
@@ -7129,6 +7257,7 @@
       "network": "IVAO",
       "code": "HRP",
       "callsign": "FOREST",
+      "country": null,
       "country_code": null,
       "website": "https://newsky.app/airline/hrp/info",
       "logo": {
@@ -7185,6 +7314,7 @@
       "network": "IVAO",
       "code": "HLO",
       "callsign": "Helios",
+      "country": "Germany",
       "country_code": "DE",
       "website": "https://www.helios-va.de",
       "logo": {
@@ -7252,6 +7382,7 @@
       "network": "IVAO",
       "code": "HSM",
       "callsign": "HELISIM",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "https://va.helisim.com.br/",
       "logo": {
@@ -7314,6 +7445,7 @@
       "network": "IVAO",
       "code": "HEQ",
       "callsign": "Hellenic",
+      "country": "Greece",
       "country_code": "GR",
       "website": "http://hellenicva.gr",
       "logo": {
@@ -7375,6 +7507,7 @@
       "network": "IVAO",
       "code": "HCB",
       "callsign": "HOMECOCKPITS",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "http://www.homecockpits.com.br/",
       "logo": {
@@ -7432,6 +7565,7 @@
       "network": "IVAO",
       "code": "IAG",
       "callsign": "IAG",
+      "country": "Spain",
       "country_code": "ES",
       "website": "https://iagvirtual.eu/",
       "logo": {
@@ -7479,6 +7613,7 @@
       "network": "IVAO",
       "code": "IAG",
       "callsign": "IAG",
+      "country": "Spain",
       "country_code": "ES",
       "website": "https://iagvirtual.eu/",
       "logo": {
@@ -7526,6 +7661,7 @@
       "network": "IVAO",
       "code": "IBE",
       "callsign": "IBERIA",
+      "country": "Spain",
       "country_code": "ES",
       "website": "https://grupo.iberiava.net",
       "logo": {
@@ -7577,6 +7713,7 @@
       "network": "IVAO",
       "code": "IBO",
       "callsign": "IberoAir",
+      "country": "Spain",
       "country_code": "ES",
       "website": "https://iberoairva.com/",
       "logo": {
@@ -7628,6 +7765,7 @@
       "network": "IVAO",
       "code": "IKS",
       "callsign": "IKARO",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "http://ikarosvirtual.com/",
       "logo": {
@@ -7684,6 +7822,7 @@
       "network": "IVAO",
       "code": "AFE",
       "callsign": "AIRFAST",
+      "country": "Indonesia",
       "country_code": "ID",
       "website": "https://www.indonesiajourneyvirtual.org/",
       "logo": {
@@ -7746,6 +7885,7 @@
       "network": "IVAO",
       "code": "IJV",
       "callsign": "INJOURNEY",
+      "country": "Indonesia",
       "country_code": "ID",
       "website": "https://www.indonesiajourneyvirtual.org/",
       "logo": {
@@ -7807,6 +7947,7 @@
       "network": "IVAO",
       "code": "AIJ",
       "callsign": "InterJet",
+      "country": "Mexico",
       "country_code": "MX",
       "website": "https://www.interjetva.com/",
       "logo": {
@@ -7858,6 +7999,7 @@
       "network": "IVAO",
       "code": "IST",
       "callsign": "ISTANBUL",
+      "country": "Türkiye",
       "country_code": "TR",
       "website": "https://istanbulvirtual.com/",
       "logo": {
@@ -7919,6 +8061,7 @@
       "network": "IVAO",
       "code": "DGR",
       "callsign": "ItalAIr",
+      "country": "Italy",
       "country_code": "IT",
       "website": "https://www.italair-virtual.it/",
       "logo": {
@@ -7986,6 +8129,7 @@
       "network": "IVAO",
       "code": "IVV",
       "callsign": "IVFLY",
+      "country": "Italy",
       "country_code": "IT",
       "website": "http://iv.italianivolanti.it/",
       "logo": {
@@ -8040,6 +8184,7 @@
       "network": "IVAO",
       "code": "JZR",
       "callsign": "Jazeera",
+      "country": null,
       "country_code": null,
       "website": "https://gccvas.org/jzr/",
       "logo": {
@@ -8096,6 +8241,7 @@
       "network": "IVAO",
       "code": "JLY",
       "callsign": "JetFly",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "https://voejetfly.com.br/",
       "logo": {
@@ -8153,6 +8299,7 @@
       "network": "IVAO",
       "code": "JGO",
       "callsign": "JETS GO",
+      "country": "Portugal",
       "country_code": "PT",
       "website": "http://www.jetsgoportugal.pt/",
       "logo": {
@@ -8210,6 +8357,7 @@
       "network": "IVAO",
       "code": "KFY",
       "callsign": "Kafly",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "https://kafly.com.br/",
       "logo": {
@@ -8262,6 +8410,7 @@
       "network": "IVAO",
       "code": "KFX",
       "callsign": "KINGFISHER BUSINESS",
+      "country": "Germany",
       "country_code": "DE",
       "website": "https://crew-kingfisher-va.de/",
       "logo": {
@@ -8323,6 +8472,7 @@
       "network": "IVAO",
       "code": "KFR",
       "callsign": "Kingfisher",
+      "country": "Germany",
       "country_code": "DE",
       "website": "https://crew-kingfisher-va.de",
       "logo": {
@@ -8384,6 +8534,7 @@
       "network": "IVAO",
       "code": "KKW",
       "callsign": "KAWET",
+      "country": "France",
       "country_code": "FR",
       "website": "http://kkw.fr",
       "logo": {
@@ -8446,6 +8597,7 @@
       "network": "IVAO",
       "code": "KLM",
       "callsign": "KLM",
+      "country": "Netherlands",
       "country_code": "NL",
       "website": "http://www.klm-va.nl",
       "logo": {
@@ -8492,6 +8644,7 @@
       "network": "IVAO",
       "code": "KLM",
       "callsign": "KLM",
+      "country": "Netherlands",
       "country_code": "NL",
       "website": "https://klmvirtual.com/",
       "logo": {
@@ -8538,6 +8691,7 @@
       "network": "IVAO",
       "code": "KNF",
       "callsign": "Konfor",
+      "country": "Türkiye",
       "country_code": "TR",
       "website": "https://www.konforva.com.tr",
       "logo": {
@@ -8589,6 +8743,7 @@
       "network": "IVAO",
       "code": "KAC",
       "callsign": "KUWAITI",
+      "country": null,
       "country_code": null,
       "website": "https://gccvas.org/kac/",
       "logo": {
@@ -8645,6 +8800,7 @@
       "network": "IVAO",
       "code": "LPP",
       "callsign": "LAPA",
+      "country": "Argentina",
       "country_code": "AR",
       "website": "https://lapa-va.com.ar/",
       "logo": {
@@ -8707,6 +8863,7 @@
       "network": "IVAO",
       "code": "LRI",
       "callsign": "LARIDIA",
+      "country": "France",
       "country_code": "FR",
       "website": "https://www.laridia-airlines.com./",
       "logo": {
@@ -8774,6 +8931,7 @@
       "network": "IVAO",
       "code": "LER",
       "callsign": "LASER",
+      "country": "Venezuela",
       "country_code": "VE",
       "website": "https://laserairlinesvirtual.wixsite.com/laser-airlines-virtu",
       "logo": {
@@ -8831,6 +8989,7 @@
       "network": "IVAO",
       "code": "LAN",
       "callsign": "LAN CHILE",
+      "country": "Chile",
       "country_code": "CL",
       "website": "https://grupolatamvirtual.org/",
       "logo": {
@@ -8882,6 +9041,7 @@
       "network": "IVAO",
       "code": "LPE",
       "callsign": "LAN PERU",
+      "country": "Peru",
       "country_code": "PE",
       "website": "https://latamvirtualairline.com/",
       "logo": {
@@ -8938,6 +9098,7 @@
       "network": "IVAO",
       "code": "LBN",
       "callsign": "FINIKIA",
+      "country": "Lebanon",
       "country_code": "LB",
       "website": "https://lebanon-va.com",
       "logo": {
@@ -8989,6 +9150,7 @@
       "network": "IVAO",
       "code": "LVT",
       "callsign": "Levant",
+      "country": null,
       "country_code": null,
       "website": "https://www.levant-va.com/",
       "logo": {
@@ -9056,6 +9218,7 @@
       "network": "IVAO",
       "code": "LGX",
       "callsign": "Ligurian",
+      "country": "Italy",
       "country_code": "IT",
       "website": "http://www.ligurianair.it/",
       "logo": {
@@ -9109,6 +9272,7 @@
       "network": "IVAO",
       "code": "MXL",
       "callsign": "AGUILA",
+      "country": "Mexico",
       "country_code": "MX",
       "website": "https://lineasaereasmexicanas.com.mx",
       "logo": {
@@ -9171,6 +9335,7 @@
       "network": "IVAO",
       "code": "LPP",
       "callsign": "LAPA",
+      "country": "Chile",
       "country_code": "CL",
       "website": "https://lapvirtual.org/",
       "logo": {
@@ -9233,6 +9398,7 @@
       "network": "IVAO",
       "code": "LIT",
       "callsign": "Littoral",
+      "country": "France",
       "country_code": "FR",
       "website": "https://littoral-airlines.com/en/",
       "logo": {
@@ -9294,6 +9460,7 @@
       "network": "IVAO",
       "code": "LOT",
       "callsign": "LOT",
+      "country": "Poland",
       "country_code": "PL",
       "website": "https://vamsys.io/register/vplllot",
       "logo": {
@@ -9340,6 +9507,7 @@
       "network": "IVAO",
       "code": "LNR",
       "callsign": "Lun'air",
+      "country": "France",
       "country_code": "FR",
       "website": "https://lunair.fr/",
       "logo": {
@@ -9396,6 +9564,7 @@
       "network": "IVAO",
       "code": "TMU",
       "callsign": "MAJULA",
+      "country": null,
       "country_code": null,
       "website": "https://airline.team-majula.com/",
       "logo": {
@@ -9442,7 +9611,8 @@
       "network": "IVAO",
       "code": "MKY",
       "callsign": "Makfly",
-      "country_code": "XB",
+      "country": null,
+      "country_code": null,
       "website": "https://mannekenfly.com/",
       "logo": {
         "full": {
@@ -9509,6 +9679,7 @@
       "network": "IVAO",
       "code": "MED",
       "callsign": "Mediterranea",
+      "country": "Italy",
       "country_code": "IT",
       "website": "http://www.mediterraneavirtual.com",
       "logo": {
@@ -9570,6 +9741,7 @@
       "network": "IVAO",
       "code": "MZA",
       "callsign": "MERMOZ",
+      "country": "France",
       "country_code": "FR",
       "website": "https://mermoz-virtual-airlines.com/",
       "logo": {
@@ -9631,6 +9803,7 @@
       "network": "IVAO",
       "code": "MXA",
       "callsign": "MEXICANA",
+      "country": "Mexico",
       "country_code": "MX",
       "website": "https://www.mxavirtual.org/",
       "logo": {
@@ -9692,6 +9865,7 @@
       "network": "IVAO",
       "code": "MHL",
       "callsign": "Millenium",
+      "country": "Italy",
       "country_code": "IT",
       "website": "https://milleniumair.org/",
       "logo": {
@@ -9745,6 +9919,7 @@
       "network": "IVAO",
       "code": "NPV",
       "callsign": "Napulevola",
+      "country": "Italy",
       "country_code": "IT",
       "website": "http://www.napulevola.it",
       "logo": {
@@ -9797,6 +9972,7 @@
       "network": "IVAO",
       "code": "NXR",
       "callsign": "NEXO",
+      "country": "Spain",
       "country_code": "ES",
       "website": "https://nexoraair.com/",
       "logo": {
@@ -9858,6 +10034,7 @@
       "network": "IVAO",
       "code": "NBO",
       "callsign": "Noble",
+      "country": "Austria",
       "country_code": "AT",
       "website": "https://noble-aviation.com/",
       "logo": {
@@ -9915,6 +10092,7 @@
       "network": "IVAO",
       "code": "NDF",
       "callsign": "NORDFLY",
+      "country": "Germany",
       "country_code": "DE",
       "website": "https://www.nordfly-vag.com/",
       "logo": {
@@ -9967,6 +10145,7 @@
       "network": "IVAO",
       "code": "NFC",
       "callsign": "NORDFLY CARGO",
+      "country": "Germany",
       "country_code": "DE",
       "website": "https://cargo.nordfly-vag.com/",
       "logo": {
@@ -10024,6 +10203,7 @@
       "network": "IVAO",
       "code": "NOI",
       "callsign": "Nori",
+      "country": "United States",
       "country_code": "US",
       "website": "https://flynori.com",
       "logo": {
@@ -10085,6 +10265,7 @@
       "network": "IVAO",
       "code": "NOO",
       "callsign": "Cosmic",
+      "country": "Peru",
       "country_code": "PE",
       "website": "https://flynovajets.com/",
       "logo": {
@@ -10136,6 +10317,7 @@
       "network": "IVAO",
       "code": "NVX",
       "callsign": "WIDELINE",
+      "country": "Indonesia",
       "country_code": "ID",
       "website": "https://www.nvirtual.net/",
       "logo": {
@@ -10197,6 +10379,7 @@
       "network": "IVAO",
       "code": "OHK",
       "callsign": "Oasis",
+      "country": null,
       "country_code": null,
       "website": "http://www.voasis.org/",
       "logo": {
@@ -10254,6 +10437,7 @@
       "network": "IVAO",
       "code": "AAN",
       "callsign": "OASIS",
+      "country": "Spain",
       "country_code": "ES",
       "website": "https://oasisva.es/",
       "logo": {
@@ -10315,6 +10499,7 @@
       "network": "IVAO",
       "code": "OCT",
       "callsign": "OCCITAN",
+      "country": "France",
       "country_code": "FR",
       "website": "https://occitanie-airlines.fr/",
       "logo": {
@@ -10376,6 +10561,7 @@
       "network": "IVAO",
       "code": "OAS",
       "callsign": "OCEANIC",
+      "country": "Colombia",
       "country_code": "CO",
       "website": "https://oceanicairways.net/",
       "logo": {
@@ -10437,6 +10623,7 @@
       "network": "IVAO",
       "code": "ODD",
       "callsign": "ODYSSEUS",
+      "country": "Cuba",
       "country_code": "CU",
       "website": "https://crew.odysseusvirtual.com/",
       "logo": {
@@ -10489,7 +10676,8 @@
       "network": "IVAO",
       "code": "ONR",
       "callsign": "OENAIR",
-      "country_code": "XB",
+      "country": null,
+      "country_code": null,
       "website": "https://oenair.eu",
       "logo": {
         "full": {
@@ -10556,6 +10744,7 @@
       "network": "IVAO",
       "code": "OMA",
       "callsign": "OMAN AIR",
+      "country": null,
       "country_code": null,
       "website": "https://omanair-va.org/",
       "logo": {
@@ -10608,6 +10797,7 @@
       "network": "IVAO",
       "code": "PGI",
       "callsign": "PAGANI",
+      "country": "United States",
       "country_code": "US",
       "website": "https://pac-va.com/",
       "logo": {
@@ -10655,6 +10845,7 @@
       "network": "IVAO",
       "code": "IPW",
       "callsign": "Pars Airways",
+      "country": "Iran",
       "country_code": "IR",
       "website": "https://parsairways-virtual.ir/",
       "logo": {
@@ -10716,6 +10907,7 @@
       "network": "IVAO",
       "code": "PLT",
       "callsign": "Paulista",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "https://www.pstair.com.br/",
       "logo": {
@@ -10768,6 +10960,7 @@
       "network": "IVAO",
       "code": "PDV",
       "callsign": "Perna do Vento",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "https://voe.pernadovento.com.br/",
       "logo": {
@@ -10825,6 +11018,7 @@
       "network": "IVAO",
       "code": "PVC",
       "callsign": "PIVICO",
+      "country": "Colombia",
       "country_code": "CO",
       "website": "https://pivicoair.com/",
       "logo": {
@@ -10876,6 +11070,7 @@
       "network": "IVAO",
       "code": "PPP",
       "callsign": "POTATOES",
+      "country": null,
       "country_code": null,
       "website": "https://www.potatoes-va.org/",
       "logo": {
@@ -10943,6 +11138,7 @@
       "network": "IVAO",
       "code": "QTR",
       "callsign": "QATARI",
+      "country": null,
       "country_code": null,
       "website": "https://gccvas.org/qtr",
       "logo": {
@@ -10994,6 +11190,7 @@
       "network": "IVAO",
       "code": "QSM",
       "callsign": "QESHM AIR",
+      "country": "Iran",
       "country_code": "IR",
       "website": "http://qsm-va.ir/",
       "logo": {
@@ -11055,6 +11252,7 @@
       "network": "IVAO",
       "code": "QXJ",
       "callsign": "Quantum",
+      "country": "Mexico",
       "country_code": "MX",
       "website": "http://quantumjetva.com/",
       "logo": {
@@ -11117,6 +11315,7 @@
       "network": "IVAO",
       "code": "RXI",
       "callsign": "RIYADH AIR",
+      "country": "Saudi Arabia",
       "country_code": "SA",
       "website": "http://rxi.sa-virtual.net/",
       "logo": {
@@ -11163,6 +11362,7 @@
       "network": "IVAO",
       "code": "RAM",
       "callsign": "Royal Air Maroc",
+      "country": "Morocco",
       "country_code": "MA",
       "website": "https://www.ram-va.com/",
       "logo": {
@@ -11209,6 +11409,7 @@
       "network": "IVAO",
       "code": "RUC",
       "callsign": "RUTACA",
+      "country": "Venezuela",
       "country_code": "VE",
       "website": "https://rutacavirtual.wixsite.com/rutaca-virtual",
       "logo": {
@@ -11270,6 +11471,7 @@
       "network": "IVAO",
       "code": "VNE",
       "callsign": "VENEZOLANA",
+      "country": "Venezuela",
       "country_code": "VE",
       "website": "http://www.venezolanavirtual.com",
       "logo": {
@@ -11331,6 +11533,7 @@
       "network": "IVAO",
       "code": "BBR",
       "callsign": "Santa Barbara",
+      "country": "Venezuela",
       "country_code": "VE",
       "website": "https://santa-barbara-virtual-al64aogv.blinkusercontent.com/",
       "logo": {
@@ -11398,6 +11601,7 @@
       "network": "IVAO",
       "code": "SVA",
       "callsign": "SAUDIA",
+      "country": "Saudi Arabia",
       "country_code": "SA",
       "website": "http://sva.sa-virtual.net/",
       "logo": {
@@ -11444,6 +11648,7 @@
       "network": "IVAO",
       "code": "ANX",
       "callsign": "Secretaria Dearina",
+      "country": "Mexico",
       "country_code": "MX",
       "website": "https://semarv.weebly.com/",
       "logo": {
@@ -11497,6 +11702,7 @@
       "network": "IVAO",
       "code": "EIN",
       "callsign": "SHAMROCK",
+      "country": null,
       "country_code": null,
       "website": "https://shamrockvirtual.com/",
       "logo": {
@@ -11548,6 +11754,7 @@
       "network": "IVAO",
       "code": "SIE",
       "callsign": "Sierra",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "http://www.sierraaero.com.br/",
       "logo": {
@@ -11610,6 +11817,7 @@
       "network": "IVAO",
       "code": "SCN",
       "callsign": "SIERRA CONNECTION",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "https://sierraaero.com.br/vam/index.php?page=sierra_connection",
       "logo": {
@@ -11671,6 +11879,7 @@
       "network": "IVAO",
       "code": "BDL",
       "callsign": "Sigantara",
+      "country": "Indonesia",
       "country_code": "ID",
       "website": "https://sigantara.com/",
       "logo": {
@@ -11724,6 +11933,7 @@
       "network": "IVAO",
       "code": "IIM",
       "callsign": "SimItalia",
+      "country": "Italy",
       "country_code": "IT",
       "website": "https://simitalia.eu/",
       "logo": {
@@ -11771,6 +11981,7 @@
       "network": "IVAO",
       "code": "SCI",
       "callsign": "skyclub",
+      "country": "Italy",
       "country_code": "IT",
       "website": "http://www.skyclubitalia.it/",
       "logo": {
@@ -11823,6 +12034,7 @@
       "network": "IVAO",
       "code": "SKC",
       "callsign": "SKY COLOMBIA",
+      "country": "Colombia",
       "country_code": "CO",
       "website": "https://www.skycolombiaairlinevirtual.com",
       "logo": {
@@ -11890,6 +12102,7 @@
       "network": "IVAO",
       "code": "SEL",
       "callsign": "SkyElite",
+      "country": "Venezuela",
       "country_code": "VE",
       "website": "https://sites.google.com/view/skyelite-va/home?authuser=0",
       "logo": {
@@ -11936,6 +12149,7 @@
       "network": "IVAO",
       "code": "INK",
       "callsign": "SKYLINK",
+      "country": "Türkiye",
       "country_code": "TR",
       "website": "https://www.skylinkva.com/",
       "logo": {
@@ -11988,6 +12202,7 @@
       "network": "IVAO",
       "code": "TIX",
       "callsign": "Skymatix",
+      "country": null,
       "country_code": null,
       "website": "https://skymatixva.com/",
       "logo": {
@@ -12039,6 +12254,7 @@
       "network": "IVAO",
       "code": "SKN",
       "callsign": "SkyNova",
+      "country": "Spain",
       "country_code": "ES",
       "website": "https://skynovaglobalva.com/",
       "logo": {
@@ -12100,6 +12316,7 @@
       "network": "IVAO",
       "code": "STV",
       "callsign": "Skyteam",
+      "country": "Netherlands",
       "country_code": "NL",
       "website": "https://skyteamvirtual.org/",
       "logo": {
@@ -12146,6 +12363,7 @@
       "network": "IVAO",
       "code": "KCF",
       "callsign": "Skyward Air Virtual",
+      "country": null,
       "country_code": null,
       "website": "https://skywardairvirtual.online",
       "logo": {
@@ -12207,6 +12425,7 @@
       "network": "IVAO",
       "code": "SPZ",
       "callsign": "Spritz",
+      "country": "Italy",
       "country_code": "IT",
       "website": "https://www.spritz.vip",
       "logo": {
@@ -12258,6 +12477,7 @@
       "network": "IVAO",
       "code": "SZC",
       "callsign": "Apericargo",
+      "country": "Italy",
       "country_code": "IT",
       "website": "https://cargo.spritz.vip",
       "logo": {
@@ -12309,6 +12529,7 @@
       "network": "IVAO",
       "code": "SCA",
       "callsign": "Sun Caribbean",
+      "country": "Venezuela",
       "country_code": "VE",
       "website": "https://suncaribbeanva.org/",
       "logo": {
@@ -12361,6 +12582,7 @@
       "network": "IVAO",
       "code": "SWI",
       "callsign": "WHISPER",
+      "country": "Portugal",
       "country_code": "PT",
       "website": "http://www.sunwingsexpress.com/",
       "logo": {
@@ -12412,6 +12634,7 @@
       "network": "IVAO",
       "code": "SUK",
       "callsign": "Superior",
+      "country": "Netherlands",
       "country_code": "NL",
       "website": "https://superior.expert",
       "logo": {
@@ -12458,6 +12681,7 @@
       "network": "IVAO",
       "code": "TAI",
       "callsign": "Taca",
+      "country": null,
       "country_code": null,
       "website": "https://www.tacavirtual.com/",
       "logo": {
@@ -12504,6 +12728,7 @@
       "network": "IVAO",
       "code": "TEJ",
       "callsign": "TAESA",
+      "country": "Mexico",
       "country_code": "MX",
       "website": "https://taesava.com",
       "logo": {
@@ -12555,6 +12780,7 @@
       "network": "IVAO",
       "code": "TAM",
       "callsign": "TAM",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "https://voetamvirtual.com.br/",
       "logo": {
@@ -12606,6 +12832,7 @@
       "network": "IVAO",
       "code": "TOA",
       "callsign": "TANOAIRLINES",
+      "country": "Venezuela",
       "country_code": "VE",
       "website": "https://www.tanoairlines.com/",
       "logo": {
@@ -12667,6 +12894,7 @@
       "network": "IVAO",
       "code": "TMC",
       "callsign": "Tarmac",
+      "country": null,
       "country_code": null,
       "website": "https://fly-tarmac.aero/",
       "logo": {
@@ -12728,6 +12956,7 @@
       "network": "IVAO",
       "code": "TCO",
       "callsign": "Teco",
+      "country": "Mexico",
       "country_code": "MX",
       "website": "https://tecoloair.skycargova.net/",
       "logo": {
@@ -12795,6 +13024,7 @@
       "network": "IVAO",
       "code": "TVX",
       "callsign": "THAI VIRTUAL AIRFORCE",
+      "country": "Thailand",
       "country_code": "TH",
       "website": "https://tvaf.site",
       "logo": {
@@ -12846,6 +13076,7 @@
       "network": "IVAO",
       "code": "THV",
       "callsign": "Thai Virtual",
+      "country": "Thailand",
       "country_code": "TH",
       "website": "https://thaivirtualpilots.my.canva.site/thaivirtualpilots",
       "logo": {
@@ -12908,6 +13139,7 @@
       "network": "IVAO",
       "code": "THM",
       "callsign": "Red White",
+      "country": "Indonesia",
       "country_code": "ID",
       "website": "http://theairmanva.com/",
       "logo": {
@@ -12960,6 +13192,7 @@
       "network": "IVAO",
       "code": "THR",
       "callsign": "Thor",
+      "country": "Spain",
       "country_code": "ES",
       "website": "https://thorairlinesva.es/",
       "logo": {
@@ -13021,6 +13254,7 @@
       "network": "IVAO",
       "code": "THB",
       "callsign": "Thunderbird",
+      "country": "Austria",
       "country_code": "AT",
       "website": "https://thunderbirdva.crewsystem.net/",
       "logo": {
@@ -13082,6 +13316,7 @@
       "network": "IVAO",
       "code": "TTW",
       "callsign": "SMART CAT",
+      "country": null,
       "country_code": null,
       "website": "https://tigertw.net",
       "logo": {
@@ -13134,6 +13369,7 @@
       "network": "IVAO",
       "code": "TVF",
       "callsign": "FRANCE SOLEIL",
+      "country": "France",
       "country_code": "FR",
       "website": "https://transavia-france-va.fr/",
       "logo": {
@@ -13180,6 +13416,7 @@
       "network": "IVAO",
       "code": "TBV",
       "callsign": "TRANSBRASIL",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "http://www.transbrasil.org/",
       "logo": {
@@ -13237,6 +13474,7 @@
       "network": "IVAO",
       "code": "TRI",
       "callsign": "Trinacria",
+      "country": "Italy",
       "country_code": "IT",
       "website": "https://trinacriairva.com/",
       "logo": {
@@ -13298,6 +13536,7 @@
       "network": "IVAO",
       "code": "TAF",
       "callsign": "TropicAir",
+      "country": "Italy",
       "country_code": "IT",
       "website": "http://www.tropicairvirtual.com/",
       "logo": {
@@ -13360,6 +13599,7 @@
       "network": "IVAO",
       "code": "THY",
       "callsign": "Turkish",
+      "country": "Türkiye",
       "country_code": "TR",
       "website": "http://www.thyva.com/",
       "logo": {
@@ -13412,6 +13652,7 @@
       "network": "IVAO",
       "code": "VTU",
       "callsign": "TURPIAL",
+      "country": "Venezuela",
       "country_code": "VE",
       "website": "https://turpialvirtual.com/",
       "logo": {
@@ -13479,6 +13720,7 @@
       "network": "IVAO",
       "code": "UAF",
       "callsign": "Uniforce",
+      "country": "United Arab Emirates",
       "country_code": "AE",
       "website": "sites.google.com/ivao.aero/uniforce/home",
       "logo": {
@@ -13540,6 +13782,7 @@
       "network": "IVAO",
       "code": "UAL",
       "callsign": "UNITED",
+      "country": "United States",
       "country_code": "US",
       "website": "https://unitedva.pro/",
       "logo": {
@@ -13591,6 +13834,7 @@
       "network": "IVAO",
       "code": "UPR",
       "callsign": "UP",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "https://www.uplinhasaereas.com.br/vam/index.php",
       "logo": {
@@ -13647,6 +13891,7 @@
       "network": "IVAO",
       "code": "VBV",
       "callsign": "VEEBIRD",
+      "country": "Netherlands",
       "country_code": "NL",
       "website": "http://www.vbirdva.com",
       "logo": {
@@ -13708,6 +13953,7 @@
       "network": "IVAO",
       "code": "VBD",
       "callsign": "Bird",
+      "country": "Spain",
       "country_code": "ES",
       "website": "https://www.vabird.com",
       "logo": {
@@ -13764,6 +14010,7 @@
       "network": "IVAO",
       "code": "VBC",
       "callsign": "Bird",
+      "country": "Spain",
       "country_code": "ES",
       "website": "https://www.vabird.com/",
       "logo": {
@@ -13813,6 +14060,7 @@
       "network": "IVAO",
       "code": "VAF",
       "callsign": "SKYFRIEND",
+      "country": "Italy",
       "country_code": "IT",
       "website": "https://www.flyingfriends.org",
       "logo": {
@@ -13870,6 +14118,7 @@
       "network": "IVAO",
       "code": "VLH",
       "callsign": "Valhalla",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "vlhtac.xyz",
       "logo": {
@@ -13917,6 +14166,7 @@
       "network": "IVAO",
       "code": "VSP",
       "callsign": "Vasp",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "https://vaspvirtual.org/",
       "logo": {
@@ -13973,6 +14223,7 @@
       "network": "IVAO",
       "code": "VNT",
       "callsign": "Ventus",
+      "country": "Spain",
       "country_code": "ES",
       "website": "https://ventusvirtual.es/",
       "logo": {
@@ -14035,6 +14286,7 @@
       "network": "IVAO",
       "code": "EXS",
       "callsign": "CHANNEX",
+      "country": null,
       "country_code": null,
       "website": "https://vexs.uk/",
       "logo": {
@@ -14081,6 +14333,7 @@
       "network": "IVAO",
       "code": "EZY",
       "callsign": "EASY",
+      "country": null,
       "country_code": null,
       "website": "https://www.vezy.eu/",
       "logo": {
@@ -14127,6 +14380,7 @@
       "network": "IVAO",
       "code": "VHR",
       "callsign": "VHOLAR",
+      "country": "Colombia",
       "country_code": "CO",
       "website": "https://vholar.crewsystem.net",
       "logo": {
@@ -14184,6 +14438,7 @@
       "network": "IVAO",
       "code": "VVA",
       "callsign": "Viasa Virtual Airlines",
+      "country": "Venezuela",
       "country_code": "VE",
       "website": "https://viasavirtual.com/",
       "logo": {
@@ -14245,6 +14500,7 @@
       "network": "IVAO",
       "code": "VCI",
       "callsign": "INTERNATIONAL CARGO",
+      "country": "Germany",
       "country_code": "DE",
       "website": "https://virtualcargo.international",
       "logo": {
@@ -14291,6 +14547,7 @@
       "network": "IVAO",
       "code": "RFR",
       "callsign": "Rafair",
+      "country": null,
       "country_code": null,
       "website": "https://vmod.uk/",
       "logo": {
@@ -14358,6 +14615,7 @@
       "network": "IVAO",
       "code": "NMX",
       "callsign": "NUMIDIA",
+      "country": "Algeria",
       "country_code": "DZ",
       "website": "https://aldjazairiya.com/",
       "logo": {
@@ -14419,6 +14677,7 @@
       "network": "IVAO",
       "code": "VPS",
       "callsign": "VIRTUAL PILOTS",
+      "country": "Italy",
       "country_code": "IT",
       "website": "https://www.vp-virtualpilots.com/",
       "logo": {
@@ -14475,6 +14734,7 @@
       "network": "IVAO",
       "code": "QFA",
       "callsign": "QANTAS",
+      "country": null,
       "country_code": null,
       "website": "https://vqfa.co.uk/",
       "logo": {
@@ -14532,6 +14792,7 @@
       "network": "IVAO",
       "code": "VOE",
       "callsign": "VOLOTEA",
+      "country": "Spain",
       "country_code": "ES",
       "website": "https://www.virvolotea.es/",
       "logo": {
@@ -14583,6 +14844,7 @@
       "network": "IVAO",
       "code": "FCN",
       "callsign": "FALCON",
+      "country": "Colombia",
       "country_code": "CO",
       "website": "https://virtualwingsairlines.com/",
       "logo": {
@@ -14642,6 +14904,7 @@
       "network": "IVAO",
       "code": "VAA",
       "callsign": "Air Alsace",
+      "country": "France",
       "country_code": "FR",
       "website": "http://virtuelairalsace.org",
       "logo": {
@@ -14709,6 +14972,7 @@
       "network": "IVAO",
       "code": "VIV",
       "callsign": "Viva",
+      "country": "Mexico",
       "country_code": "MX",
       "website": "http://www.vivaaerobusvirtual.com",
       "logo": {
@@ -14765,6 +15029,7 @@
       "network": "IVAO",
       "code": "VVC",
       "callsign": "VIVA AIR",
+      "country": "Colombia",
       "country_code": "CO",
       "website": "https://vivaairva.com/",
       "logo": {
@@ -14826,6 +15091,7 @@
       "network": "IVAO",
       "code": "VVR",
       "callsign": "VIVA VIRTUAL",
+      "country": "Colombia",
       "country_code": "CO",
       "website": "https://vivavirtualairlines.com/",
       "logo": {
@@ -14882,7 +15148,8 @@
       "network": "IVAO",
       "code": "VLM",
       "callsign": "RUBENS",
-      "country_code": "XB",
+      "country": null,
+      "country_code": null,
       "website": "https://vlmva.com/",
       "logo": {
         "full": {
@@ -14943,6 +15210,7 @@
       "network": "IVAO",
       "code": "VVX",
       "callsign": "Volar Virtual Airlines",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "http://www.volarvirtualairlines.com.br/",
       "logo": {
@@ -14999,6 +15267,7 @@
       "network": "IVAO",
       "code": "VSG",
       "callsign": "SpeedJet",
+      "country": "France",
       "country_code": "FR",
       "website": "http://www.vsagroup.net",
       "logo": {
@@ -15066,6 +15335,7 @@
       "network": "IVAO",
       "code": "WVR",
       "callsign": "Wave Air",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "http://www.waveair.com.br/",
       "logo": {
@@ -15127,6 +15397,7 @@
       "network": "IVAO",
       "code": "WEB",
       "callsign": "Web-Brasil",
+      "country": "Brazil",
       "country_code": "BR",
       "website": "https://webjetvirtual.com.br/en/index.php",
       "logo": {
@@ -15183,6 +15454,7 @@
       "network": "IVAO",
       "code": "WOI",
       "callsign": "N/A",
+      "country": "Israel",
       "country_code": "IL",
       "website": "https://wingsofisrael.org",
       "logo": {
@@ -15239,6 +15511,7 @@
       "network": "IVAO",
       "code": "WZZ",
       "callsign": "WIZZ AIR",
+      "country": null,
       "country_code": null,
       "website": "https://vwzz.eu/",
       "logo": {
@@ -15295,6 +15568,7 @@
       "network": "IVAO",
       "code": "WPV",
       "callsign": "WorldPilot",
+      "country": "Romania",
       "country_code": "RO",
       "website": "https://www.worldpilotvirtual.com/",
       "logo": {
@@ -15356,6 +15630,7 @@
       "network": "IVAO",
       "code": "WLW",
       "callsign": "WorldWings",
+      "country": "Cuba",
       "country_code": "CU",
       "website": "https://worldwingsvirtual.com/",
       "logo": {
@@ -15403,6 +15678,7 @@
       "network": "IVAO",
       "code": "XRW",
       "callsign": "X-Air",
+      "country": null,
       "country_code": null,
       "website": "http://x-airways.ru",
       "logo": {
@@ -15464,6 +15740,7 @@
       "network": "IVAO",
       "code": "XMV",
       "callsign": "XM Airlines",
+      "country": null,
       "country_code": null,
       "website": "http://xm-va.com",
       "logo": {
@@ -15531,6 +15808,7 @@
       "network": "IVAO",
       "code": "UKB",
       "callsign": "Badger",
+      "country": null,
       "country_code": null,
       "website": "https://wiki.ivao.aero/en/home/divisions/xu/training/badgers",
       "logo": {
@@ -15588,6 +15866,7 @@
       "network": "IVAO",
       "code": "ZRV",
       "callsign": "Zirve",
+      "country": "Türkiye",
       "country_code": "TR",
       "website": "https://zirveva.com.tr/tr",
       "logo": {
