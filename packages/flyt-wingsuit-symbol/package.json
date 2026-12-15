@@ -1,0 +1,35 @@
+{
+  "name": "flyt-wingsuit-symbol",
+  "version": "1.1.0",
+  "description": "Flyt Wingsuit: the symbols of every airline and aviation brand, as SVG and PNG (logos/symbol/<name>.svg|png). Installed with flyt-wingsuit, which finds them by IATA/ICAO code.",
+  "keywords": [
+    "airline",
+    "airlines",
+    "aviation",
+    "logos",
+    "icons",
+    "svg",
+    "png",
+    "symbol"
+  ],
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "Flyt (https://flyt.com.br)",
+  "homepage": "https://wingsuit.flyt.com.br",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leonardomoreira/flyt-wingsuit.git",
+    "directory": "packages/flyt-wingsuit-symbol"
+  },
+  "bugs": {
+    "url": "https://github.com/leonardomoreira/flyt-wingsuit/issues"
+  },
+  "exports": {
+    "./logos/*": "./logos/*",
+    "./package.json": "./package.json"
+  },
+  "sideEffects": false,
+  "files": [
+    "logos/",
+    "LICENSE"
+  ]
+}

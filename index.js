@@ -2,17 +2,24 @@
 //
 //   import { findAirline, logoUrl } from 'flyt-wingsuit';
 //   findAirline('JQ')            // { slug: 'jetstar-jst', name: 'Jetstar', iata: 'JQ', icao: 'JST', ... }
-//   logoUrl('JQ')                // '<package>/logos/tail/jetstar-jst.svg'
-//   logoUrl('boeing')            // '<package>/logos/full/boeing.svg'
+//   logoUrl('JQ')                // '<flyt-wingsuit-tail>/logos/tail/jetstar-jst.svg'
+//   logoUrl('boeing')            // '<flyt-wingsuit-logo>/logos/full/boeing.svg'
+//
+// The images are in three packages of their own, installed with this one: flyt-wingsuit-tail,
+// flyt-wingsuit-symbol and flyt-wingsuit-logo. Each keeps the folder logos/<tail|symbol|full>/, so the
+// three copied into one folder give the whole logos/ tree.
 import { rows, orgRows, vaRows, iata, icao, generated } from './lib/airlines.js';
 
 export { generated };
 export const VARIANTS = ['tail', 'symbol', 'logo'];
 const DIR = { tail: 'tail', symbol: 'symbol', logo: 'full', full: 'full' };
+/** The npm package that holds each variant's files. */
+export const PACKAGES = Object.freeze({ tail: 'flyt-wingsuit-tail', symbol: 'flyt-wingsuit-symbol', logo: 'flyt-wingsuit-logo' });
+const PACKAGE_OF_DIR = { tail: PACKAGES.tail, symbol: PACKAGES.symbol, full: PACKAGES.logo };
 
-// flags: 1 logo svg · 2 symbol svg · 4 tail svg · 8 real symbol · 16 real tail · 32 light artwork · 64 has logo · 128 has tail
+// flags: 1 logo svg · 2 symbol svg · 4 tail svg · 8 real symbol · 16 real tail · 32 light artwork · 64 has logo · 128 has tail · 256 featured · 512 original virtual livery
 const entry = (base, f) => Object.freeze({
-  ...base, featured: !!(f & 256), hasLogo: !!(f & 64), hasTail: !!(f & 128), light: !!(f & 32), realSymbol: !!(f & 8), realTail: !!(f & 16),
+  ...base, featured: !!(f & 256), hasLogo: !!(f & 64), hasTail: !!(f & 128), light: !!(f & 32), realSymbol: !!(f & 8), realTail: !!(f & 16), originalTail: !!(f & 512),
   svg: Object.freeze({ logo: !!(f & 1), symbol: !!(f & 2), tail: !!(f & 4) }),
 });
 
@@ -66,7 +73,8 @@ export function findAll(code) {
 }
 
 /**
- * Path of a logo file inside the package, e.g. "logos/tail/jetstar-jst.svg", or null when nothing matches.
+ * Path of a logo file inside its package (flyt-wingsuit-tail, -symbol or -logo: see PACKAGES), e.g.
+ * "logos/tail/jetstar-jst.svg", or null when nothing matches.
  *   variant: 'tail' | 'symbol' | 'logo'. Default: 'tail' for airlines, 'logo' for everything else.
  *            Asking for a tail where there is none (manufacturers, air forces…) gives the symbol.
  *   format:  'auto' (default: SVG when the artwork is a vector, PNG otherwise) | 'svg' | 'png'
@@ -83,19 +91,35 @@ export function logoPath(query, { variant, format = 'auto' } = {}) {
   return `logos/${DIR[v]}/${a.slug}.${format === 'png' || !vector ? 'png' : 'svg'}`;
 }
 
-// Files are served next to this module by default: the package folder in node_modules, a CDN copy of
-// the package, or (in Node) a file:// URL that fs.readFile accepts. Bundlers move this module, so a
-// bundled app must call setBase() with the URL where the package files are served.
-const PACKAGE_BASE = new URL('./', import.meta.url).href;
-let currentBase = PACKAGE_BASE;
-/** Set where the package files are served from, e.g. "/assets/flyt-wingsuit/" or a CDN URL. setBase() with no argument restores the default. */
-export function setBase(url) { currentBase = url ? String(url).replace(/\/?$/, '/') : PACKAGE_BASE; }
-/** The base URL logoUrl() uses when none is given. */
+// By default each file is served from its own package, next to this one: in node_modules
+// (node_modules/flyt-wingsuit-tail/…), on a CDN (…/npm/flyt-wingsuit-tail@1/…, the same version as this
+// module) or, in Node, as a file:// URL that fs.readFile accepts. Bundlers move this module, so a bundled
+// app copies the logos to one folder and calls setBase() with its URL.
+/** The default folder of a package next to this module: same parent, and on a CDN the same version. */
+export function packageBase(name, moduleUrl = import.meta.url) {
+  const here = new URL('./', moduleUrl);
+  const m = here.pathname.match(/\/flyt-wingsuit(@[^/]+)?\/$/);
+  return new URL(`../${name}${m?.[1] ?? ''}/`, here).href;
+}
+let currentBase = null;
+/**
+ * Serve every logo from one folder that has logos/ inside (logos/tail, logos/symbol, logos/full), e.g.
+ * "/assets/flyt-wingsuit/". setBase() with no argument goes back to the default: each variant's package.
+ */
+export function setBase(url) {
+  currentBase = url ? String(url).replace(/\/?$/, '/') : null;
+  for (const fn of baseListeners) fn(currentBase);
+}
+const baseListeners = new Set();
+/** Call fn(base) whenever setBase() changes the base (the <airline-logo> tags use it to load their image again). Returns a function that stops it. */
+export function onBaseChange(fn) { baseListeners.add(fn); return () => baseListeners.delete(fn); }
+/** The folder set with setBase(), or null when each variant comes from its own package. */
 export function getBase() { return currentBase; }
 
-/** Full URL of a logo file (base + logoPath), or null. */
+/** Full URL of a logo file, or null. `base`: a folder that has logos/ inside (overrides setBase()). */
 export function logoUrl(query, { base, ...opts } = {}) {
   const p = logoPath(query, opts);
   if (!p) return null;
-  return (base != null ? String(base).replace(/\/?$/, '/') : currentBase) + p;
+  if (base != null) return String(base).replace(/\/?$/, '/') + p;
+  return (currentBase ?? packageBase(PACKAGE_OF_DIR[p.split('/')[1]])) + p;
 }

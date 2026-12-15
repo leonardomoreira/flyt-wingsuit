@@ -26,8 +26,8 @@
         "tail": {
           "png": "logos/tail/27th-squadron-ivao.png",
           "svg": "logos/tail/27th-squadron-ivao.svg",
-          "kind": "generated",
-          "fill": "#010101"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/27th-squadron-ivao.webp",
@@ -93,8 +93,8 @@
         "tail": {
           "png": "logos/tail/aer-lingus-virtual-airline-alva-ivao.png",
           "svg": "logos/tail/aer-lingus-virtual-airline-alva-ivao.svg",
-          "kind": "generated",
-          "fill": "#006472"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/aer-lingus-virtual-airline-alva-ivao.webp",
@@ -144,8 +144,8 @@
         "tail": {
           "png": "logos/tail/aeritalia-cargo-virtual-ivao.png",
           "svg": "logos/tail/aeritalia-cargo-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#011033"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/aeritalia-cargo-virtual-ivao.webp",
@@ -195,8 +195,8 @@
         "tail": {
           "png": "logos/tail/aero-consorcio-de-venezuela-ivao.png",
           "svg": "logos/tail/aero-consorcio-de-venezuela-ivao.svg",
-          "kind": "generated",
-          "fill": "#036580"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/aero-consorcio-de-venezuela-ivao.webp",
@@ -262,8 +262,8 @@
         "tail": {
           "png": "logos/tail/aero-dreams-ivao.png",
           "svg": "logos/tail/aero-dreams-ivao.svg",
-          "kind": "generated",
-          "fill": "#074CAE"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/aero-dreams-ivao.webp",
@@ -323,8 +323,8 @@
         "tail": {
           "png": "logos/tail/aerobrasil-ivao.png",
           "svg": "logos/tail/aerobrasil-ivao.svg",
-          "kind": "generated",
-          "fill": "#01034F"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/aerobrasil-ivao.webp",
@@ -383,9 +383,9 @@
         },
         "tail": {
           "png": "logos/tail/aerocaribbean-cargo-ivao.png",
-          "svg": null,
-          "kind": "generated",
-          "fill": "#FECB01"
+          "svg": "logos/tail/aerocaribbean-cargo-ivao.svg",
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/aerocaribbean-cargo-ivao.webp",
@@ -445,8 +445,8 @@
         "tail": {
           "png": "logos/tail/aerocaribbean-virtual-ivao.png",
           "svg": "logos/tail/aerocaribbean-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#FDD3AF"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/aerocaribbean-virtual-ivao.webp",
@@ -501,8 +501,8 @@
         "tail": {
           "png": "logos/tail/aerocolombia-ivao.png",
           "svg": "logos/tail/aerocolombia-ivao.svg",
-          "kind": "generated",
-          "fill": "#273A78"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/aerocolombia-ivao.webp",
@@ -562,8 +562,8 @@
         "tail": {
           "png": "logos/tail/aerolegado-esp-ivao.png",
           "svg": "logos/tail/aerolegado-esp-ivao.svg",
-          "kind": "generated",
-          "fill": "#013E84"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/aerolegado-esp-ivao.webp",
@@ -623,8 +623,8 @@
         "tail": {
           "png": "logos/tail/aerolineas-argentinas-ivao.png",
           "svg": "logos/tail/aerolineas-argentinas-ivao.svg",
-          "kind": "generated",
-          "fill": "#067CC6"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/aerolineas-argentinas-ivao.webp",
@@ -680,8 +680,8 @@
         "tail": {
           "png": "logos/tail/aerolink-ivao.png",
           "svg": "logos/tail/aerolink-ivao.svg",
-          "kind": "generated",
-          "fill": "#152439"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/aerolink-ivao.webp",
@@ -747,8 +747,8 @@
         "tail": {
           "png": "logos/tail/aeromexico-ivao.png",
           "svg": "logos/tail/aeromexico-ivao.svg",
-          "kind": "generated",
-          "fill": "#03295C"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/aeromexico-ivao.webp",
@@ -808,8 +808,8 @@
         "tail": {
           "png": "logos/tail/aeronaves-tsm-va-ivao.png",
           "svg": "logos/tail/aeronaves-tsm-va-ivao.svg",
-          "kind": "generated",
-          "fill": "#FF4202"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/aeronaves-tsm-va-ivao.webp",
@@ -854,8 +854,8 @@
         "tail": {
           "png": "logos/tail/aeroperu-ivao.png",
           "svg": "logos/tail/aeroperu-ivao.svg",
-          "kind": "generated",
-          "fill": "#1B2A41"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/aeroperu-ivao.webp",
@@ -915,8 +915,8 @@
         "tail": {
           "png": "logos/tail/aeroplano-the-african-flyer-ivao.png",
           "svg": "logos/tail/aeroplano-the-african-flyer-ivao.svg",
-          "kind": "generated",
-          "fill": "#BABABA"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/aeroplano-the-african-flyer-ivao.webp",
@@ -968,8 +968,8 @@
         "tail": {
           "png": "logos/tail/aeropostal-virtual-ivao.png",
           "svg": "logos/tail/aeropostal-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#271278"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/aeropostal-virtual-ivao.webp",
@@ -1024,8 +1024,8 @@
         "tail": {
           "png": "logos/tail/aerosachs-ivao.png",
           "svg": "logos/tail/aerosachs-ivao.svg",
-          "kind": "generated",
-          "fill": "#E63E26"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/aerosachs-ivao.webp",
@@ -1081,8 +1081,8 @@
         "tail": {
           "png": "logos/tail/aeroservice-ivao.png",
           "svg": "logos/tail/aeroservice-ivao.svg",
-          "kind": "generated",
-          "fill": "#84A6D8"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/aeroservice-ivao.webp",
@@ -1142,8 +1142,8 @@
         "tail": {
           "png": "logos/tail/aerosky-virtual-ivao.png",
           "svg": "logos/tail/aerosky-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#030303"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/aerosky-virtual-ivao.webp",
@@ -1195,8 +1195,8 @@
         "tail": {
           "png": "logos/tail/aerowing-ivao.png",
           "svg": "logos/tail/aerowing-ivao.svg",
-          "kind": "generated",
-          "fill": "#081E3C"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/aerowing-ivao.webp",
@@ -1252,8 +1252,8 @@
         "tail": {
           "png": "logos/tail/aigle-azur-ivao.png",
           "svg": "logos/tail/aigle-azur-ivao.svg",
-          "kind": "generated",
-          "fill": "#012C5A"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/aigle-azur-ivao.webp",
@@ -1303,8 +1303,8 @@
         "tail": {
           "png": "logos/tail/air-algerie-virtual-ivao.png",
           "svg": "logos/tail/air-algerie-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#E30D1B"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/air-algerie-virtual-ivao.webp",
@@ -1359,8 +1359,8 @@
         "tail": {
           "png": "logos/tail/air-avata-ivao.png",
           "svg": "logos/tail/air-avata-ivao.svg",
-          "kind": "generated",
-          "fill": "#781620"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/air-avata-ivao.webp",
@@ -1405,8 +1405,8 @@
         "tail": {
           "png": "logos/tail/air-bilbao-ivao.png",
           "svg": "logos/tail/air-bilbao-ivao.svg",
-          "kind": "generated",
-          "fill": "#B62221"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/air-bilbao-ivao.webp",
@@ -1456,8 +1456,8 @@
         "tail": {
           "png": "logos/tail/air-brixia-ivao.png",
           "svg": "logos/tail/air-brixia-ivao.svg",
-          "kind": "generated",
-          "fill": "#4860BD"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/air-brixia-ivao.webp",
@@ -1517,8 +1517,8 @@
         "tail": {
           "png": "logos/tail/air-canada-virtual-ivao.png",
           "svg": "logos/tail/air-canada-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#2E2A25"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/air-canada-virtual-ivao.webp",
@@ -1568,8 +1568,8 @@
         "tail": {
           "png": "logos/tail/air-chilsung-ivao.png",
           "svg": "logos/tail/air-chilsung-ivao.svg",
-          "kind": "generated",
-          "fill": "#363F79"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/air-chilsung-ivao.webp",
@@ -1619,8 +1619,8 @@
         "tail": {
           "png": "logos/tail/air-corsica-virtuel-ivao.png",
           "svg": "logos/tail/air-corsica-virtuel-ivao.svg",
-          "kind": "generated",
-          "fill": "#00539C"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/air-corsica-virtuel-ivao.webp",
@@ -1670,8 +1670,8 @@
         "tail": {
           "png": "logos/tail/air-cuba-ivao.png",
           "svg": "logos/tail/air-cuba-ivao.svg",
-          "kind": "generated",
-          "fill": "#B82224"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/air-cuba-ivao.webp",
@@ -1737,8 +1737,8 @@
         "tail": {
           "png": "logos/tail/air-europa-ivao.png",
           "svg": "logos/tail/air-europa-ivao.svg",
-          "kind": "generated",
-          "fill": "#0970CB"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/air-europa-ivao.webp",
@@ -1783,8 +1783,8 @@
         "tail": {
           "png": "logos/tail/air-europe-ivao.png",
           "svg": "logos/tail/air-europe-ivao.svg",
-          "kind": "generated",
-          "fill": "#1C2041"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/air-europe-ivao.webp",
@@ -1845,8 +1845,8 @@
         "tail": {
           "png": "logos/tail/air-hispania-ivao.png",
           "svg": "logos/tail/air-hispania-ivao.svg",
-          "kind": "generated",
-          "fill": "#C51318"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/air-hispania-ivao.webp",
@@ -1906,8 +1906,8 @@
         "tail": {
           "png": "logos/tail/air-lince-ivao.png",
           "svg": "logos/tail/air-lince-ivao.svg",
-          "kind": "generated",
-          "fill": "#F98000"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/air-lince-ivao.webp",
@@ -1952,8 +1952,8 @@
         "tail": {
           "png": "logos/tail/air-nevada-virtual-airlines-ivao.png",
           "svg": "logos/tail/air-nevada-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#055BAC"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/air-nevada-virtual-airlines-ivao.webp",
@@ -2013,8 +2013,8 @@
         "tail": {
           "png": "logos/tail/air-nubeiro-ivao.png",
           "svg": "logos/tail/air-nubeiro-ivao.svg",
-          "kind": "generated",
-          "fill": "#0070CC"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/air-nubeiro-ivao.webp",
@@ -2064,8 +2064,8 @@
         "tail": {
           "png": "logos/tail/air-sicilia-ivao.png",
           "svg": "logos/tail/air-sicilia-ivao.svg",
-          "kind": "generated",
-          "fill": "#263E9A"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/air-sicilia-ivao.webp",
@@ -2120,8 +2120,8 @@
         "tail": {
           "png": "logos/tail/air-similan-ivao.png",
           "svg": "logos/tail/air-similan-ivao.svg",
-          "kind": "generated",
-          "fill": "#000D4E"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/air-similan-ivao.webp",
@@ -2166,8 +2166,8 @@
         "tail": {
           "png": "logos/tail/air-spain-ivao.png",
           "svg": "logos/tail/air-spain-ivao.svg",
-          "kind": "generated",
-          "fill": "#77200F"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/air-spain-ivao.webp",
@@ -2227,8 +2227,8 @@
         "tail": {
           "png": "logos/tail/airfrance-virtuel-ivao.png",
           "svg": "logos/tail/airfrance-virtuel-ivao.svg",
-          "kind": "generated",
-          "fill": "#243073"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/airfrance-virtuel-ivao.webp",
@@ -2278,8 +2278,8 @@
         "tail": {
           "png": "logos/tail/airmed-hub-ivao.png",
           "svg": "logos/tail/airmed-hub-ivao.svg",
-          "kind": "generated",
-          "fill": "#06284D"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/airmed-hub-ivao.webp",
@@ -2339,8 +2339,8 @@
         "tail": {
           "png": "logos/tail/airone-virtual-ivao.png",
           "svg": "logos/tail/airone-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#004995"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/airone-virtual-ivao.webp",
@@ -2390,8 +2390,8 @@
         "tail": {
           "png": "logos/tail/airtaxi-virtual-airline-ivao.png",
           "svg": "logos/tail/airtaxi-virtual-airline-ivao.svg",
-          "kind": "generated",
-          "fill": "#1B2A41"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/airtaxi-virtual-airline-ivao.webp",
@@ -2437,8 +2437,8 @@
         "tail": {
           "png": "logos/tail/al-andalus-airlines-ivao.png",
           "svg": "logos/tail/al-andalus-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#013400"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/al-andalus-airlines-ivao.webp",
@@ -2497,9 +2497,9 @@
         },
         "tail": {
           "png": "logos/tail/al-djazairiya-virtual-airlines-ivao.png",
-          "svg": null,
-          "kind": "generated",
-          "fill": "#C38C3B"
+          "svg": "logos/tail/al-djazairiya-virtual-airlines-ivao.svg",
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/al-djazairiya-virtual-airlines-ivao.webp",
@@ -2557,8 +2557,8 @@
         "tail": {
           "png": "logos/tail/alair-virtual-airlines-ivao.png",
           "svg": "logos/tail/alair-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#74072F"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/alair-virtual-airlines-ivao.webp",
@@ -2608,8 +2608,8 @@
         "tail": {
           "png": "logos/tail/alitalia-team-virtual-ivao.png",
           "svg": "logos/tail/alitalia-team-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#00663F"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/alitalia-team-virtual-ivao.webp",
@@ -2659,8 +2659,8 @@
         "tail": {
           "png": "logos/tail/alvand-airlines-ivao.png",
           "svg": "logos/tail/alvand-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#033B25"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/alvand-airlines-ivao.webp",
@@ -2720,8 +2720,8 @@
         "tail": {
           "png": "logos/tail/amelia-virtual-ivao.png",
           "svg": "logos/tail/amelia-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#005450"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/amelia-virtual-ivao.webp",
@@ -2766,8 +2766,8 @@
         "tail": {
           "png": "logos/tail/anka-airlines-ivao.png",
           "svg": "logos/tail/anka-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#FF4E03"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/anka-airlines-ivao.webp",
@@ -2833,8 +2833,8 @@
         "tail": {
           "png": "logos/tail/anyway-virtual-airlines-ivao.png",
           "svg": "logos/tail/anyway-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#0258A9"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/anyway-virtual-airlines-ivao.webp",
@@ -2894,8 +2894,8 @@
         "tail": {
           "png": "logos/tail/anyways-airlines-ivao.png",
           "svg": "logos/tail/anyways-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#15002B"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/anyways-airlines-ivao.webp",
@@ -2950,8 +2950,8 @@
         "tail": {
           "png": "logos/tail/aquit-air-ivao.png",
           "svg": "logos/tail/aquit-air-ivao.svg",
-          "kind": "generated",
-          "fill": "#7A1E2C"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/aquit-air-ivao.webp",
@@ -3001,8 +3001,8 @@
         "tail": {
           "png": "logos/tail/arabia-airways-ivao.png",
           "svg": "logos/tail/arabia-airways-ivao.svg",
-          "kind": "generated",
-          "fill": "#033464"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/arabia-airways-ivao.webp",
@@ -3052,8 +3052,8 @@
         "tail": {
           "png": "logos/tail/argentina-elite-pilots-ivao.png",
           "svg": "logos/tail/argentina-elite-pilots-ivao.svg",
-          "kind": "generated",
-          "fill": "#3D64AF"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/argentina-elite-pilots-ivao.webp",
@@ -3113,8 +3113,8 @@
         "tail": {
           "png": "logos/tail/aserca-airlines-ivao.png",
           "svg": "logos/tail/aserca-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#FF0303"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/aserca-airlines-ivao.webp",
@@ -3175,8 +3175,8 @@
         "tail": {
           "png": "logos/tail/ati-virtual-airline-ivao.png",
           "svg": "logos/tail/ati-virtual-airline-ivao.svg",
-          "kind": "generated",
-          "fill": "#160F2D"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/ati-virtual-airline-ivao.webp",
@@ -3236,8 +3236,8 @@
         "tail": {
           "png": "logos/tail/atlasjet-ivao.png",
           "svg": "logos/tail/atlasjet-ivao.svg",
-          "kind": "generated",
-          "fill": "#B3121A"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/atlasjet-ivao.webp",
@@ -3282,8 +3282,8 @@
         "tail": {
           "png": "logos/tail/avensa-aerovias-venezolanas-s-a-ivao.png",
           "svg": "logos/tail/avensa-aerovias-venezolanas-s-a-ivao.svg",
-          "kind": "generated",
-          "fill": "#01317C"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/avensa-aerovias-venezolanas-s-a-ivao.webp",
@@ -3338,8 +3338,8 @@
         "tail": {
           "png": "logos/tail/avior-virtual-ivao.png",
           "svg": "logos/tail/avior-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#AE0D17"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/avior-virtual-ivao.webp",
@@ -3390,8 +3390,8 @@
         "tail": {
           "png": "logos/tail/avt-club-virtual-ivao.png",
           "svg": "logos/tail/avt-club-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#1990CF"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/avt-club-virtual-ivao.webp",
@@ -3446,8 +3446,8 @@
         "tail": {
           "png": "logos/tail/axolojet-ivao.png",
           "svg": "logos/tail/axolojet-ivao.svg",
-          "kind": "generated",
-          "fill": "#FC7083"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/axolojet-ivao.webp",
@@ -3497,8 +3497,8 @@
         "tail": {
           "png": "logos/tail/azul-virtual-ivao.png",
           "svg": "logos/tail/azul-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#0E2B58"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/azul-virtual-ivao.webp",
@@ -3558,8 +3558,8 @@
         "tail": {
           "png": "logos/tail/bavaria-fluggesellschaft-ivao.png",
           "svg": "logos/tail/bavaria-fluggesellschaft-ivao.svg",
-          "kind": "generated",
-          "fill": "#1B2A41"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/bavaria-fluggesellschaft-ivao.webp",
@@ -3605,8 +3605,8 @@
         "tail": {
           "png": "logos/tail/binter-virtual-ivao.png",
           "svg": "logos/tail/binter-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#3DAF29"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/binter-virtual-ivao.webp",
@@ -3651,8 +3651,8 @@
         "tail": {
           "png": "logos/tail/bluebirdva-ivao.png",
           "svg": "logos/tail/bluebirdva-ivao.svg",
-          "kind": "generated",
-          "fill": "#003661"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/bluebirdva-ivao.webp",
@@ -3707,8 +3707,8 @@
         "tail": {
           "png": "logos/tail/bolivian-wings-ivao.png",
           "svg": "logos/tail/bolivian-wings-ivao.svg",
-          "kind": "generated",
-          "fill": "#416173"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/bolivian-wings-ivao.webp",
@@ -3762,9 +3762,9 @@
         },
         "tail": {
           "png": "logos/tail/bom-sucesso-virtual-ivao.png",
-          "svg": null,
-          "kind": "generated",
-          "fill": "#335566"
+          "svg": "logos/tail/bom-sucesso-virtual-ivao.svg",
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/bom-sucesso-virtual-ivao.webp",
@@ -3824,9 +3824,9 @@
         },
         "tail": {
           "png": "logos/tail/bravo-aviation-ivao.png",
-          "svg": null,
-          "kind": "generated",
-          "fill": "#000002"
+          "svg": "logos/tail/bravo-aviation-ivao.svg",
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/bravo-aviation-ivao.webp",
@@ -3887,8 +3887,8 @@
         "tail": {
           "png": "logos/tail/brazilian-support-pilots-group-ivao.png",
           "svg": "logos/tail/brazilian-support-pilots-group-ivao.svg",
-          "kind": "generated",
-          "fill": "#0E2C99"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/brazilian-support-pilots-group-ivao.webp",
@@ -3948,8 +3948,8 @@
         "tail": {
           "png": "logos/tail/brazilian-virtual-coast-guard-ivao.png",
           "svg": "logos/tail/brazilian-virtual-coast-guard-ivao.svg",
-          "kind": "generated",
-          "fill": "#1C2A4A"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/brazilian-virtual-coast-guard-ivao.webp",
@@ -4009,8 +4009,8 @@
         "tail": {
           "png": "logos/tail/breizh-air-ivao.png",
           "svg": "logos/tail/breizh-air-ivao.svg",
-          "kind": "generated",
-          "fill": "#19A5F6"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/breizh-air-ivao.webp",
@@ -4061,8 +4061,8 @@
         "tail": {
           "png": "logos/tail/brisa-linhas-aereas-ivao.png",
           "svg": "logos/tail/brisa-linhas-aereas-ivao.svg",
-          "kind": "generated",
-          "fill": "#1E742E"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/brisa-linhas-aereas-ivao.webp",
@@ -4122,8 +4122,8 @@
         "tail": {
           "png": "logos/tail/bru-virtual-ivao.png",
           "svg": "logos/tail/bru-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#4955A0"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/bru-virtual-ivao.webp",
@@ -4168,8 +4168,8 @@
         "tail": {
           "png": "logos/tail/bursa-airlines-ivao.png",
           "svg": "logos/tail/bursa-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#07734E"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/bursa-airlines-ivao.webp",
@@ -4235,8 +4235,8 @@
         "tail": {
           "png": "logos/tail/caravailes-ivao.png",
           "svg": "logos/tail/caravailes-ivao.svg",
-          "kind": "generated",
-          "fill": "#9E0B0E"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/caravailes-ivao.webp",
@@ -4296,8 +4296,8 @@
         "tail": {
           "png": "logos/tail/carcara-linhas-aereas-virtuais-ivao.png",
           "svg": "logos/tail/carcara-linhas-aereas-virtuais-ivao.svg",
-          "kind": "generated",
-          "fill": "#09131D"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/carcara-linhas-aereas-virtuais-ivao.webp",
@@ -4357,8 +4357,8 @@
         "tail": {
           "png": "logos/tail/caucasus-flying-club-ivao.png",
           "svg": "logos/tail/caucasus-flying-club-ivao.svg",
-          "kind": "generated",
-          "fill": "#010101"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/caucasus-flying-club-ivao.webp",
@@ -4404,8 +4404,8 @@
         "tail": {
           "png": "logos/tail/challenge-air-cargo-ivao.png",
           "svg": "logos/tail/challenge-air-cargo-ivao.svg",
-          "kind": "generated",
-          "fill": "#1B2A41"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/challenge-air-cargo-ivao.webp",
@@ -4460,8 +4460,8 @@
         "tail": {
           "png": "logos/tail/china-airlines-virtual-ivao.png",
           "svg": "logos/tail/china-airlines-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#09195D"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/china-airlines-virtual-ivao.webp",
@@ -4521,8 +4521,8 @@
         "tail": {
           "png": "logos/tail/climb-virtual-airlines-ivao.png",
           "svg": "logos/tail/climb-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#058383"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/climb-virtual-airlines-ivao.webp",
@@ -4577,8 +4577,8 @@
         "tail": {
           "png": "logos/tail/cloudsky-airways-ivao.png",
           "svg": "logos/tail/cloudsky-airways-ivao.svg",
-          "kind": "generated",
-          "fill": "#BD0D0D"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/cloudsky-airways-ivao.webp",
@@ -4634,8 +4634,8 @@
         "tail": {
           "png": "logos/tail/coljet-ivao.png",
           "svg": "logos/tail/coljet-ivao.svg",
-          "kind": "generated",
-          "fill": "#202A3F"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/coljet-ivao.webp",
@@ -4686,8 +4686,8 @@
         "tail": {
           "png": "logos/tail/condor-ivao.png",
           "svg": "logos/tail/condor-ivao.svg",
-          "kind": "generated",
-          "fill": "#000000"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/condor-ivao.webp",
@@ -4733,8 +4733,8 @@
         "tail": {
           "png": "logos/tail/continental-airlines-virtual-ivao.png",
           "svg": "logos/tail/continental-airlines-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#04143F"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/continental-airlines-virtual-ivao.webp",
@@ -4800,8 +4800,8 @@
         "tail": {
           "png": "logos/tail/conviasa-ivao.png",
           "svg": "logos/tail/conviasa-ivao.svg",
-          "kind": "generated",
-          "fill": "#ED6A18"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/conviasa-ivao.webp",
@@ -4846,8 +4846,8 @@
         "tail": {
           "png": "logos/tail/cow-ivao.png",
           "svg": "logos/tail/cow-ivao.svg",
-          "kind": "generated",
-          "fill": "#345E98"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/cow-ivao.webp",
@@ -4897,8 +4897,8 @@
         "tail": {
           "png": "logos/tail/croatia-airlines-ivao.png",
           "svg": "logos/tail/croatia-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#193870"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/croatia-airlines-ivao.webp",
@@ -4948,8 +4948,8 @@
         "tail": {
           "png": "logos/tail/cruzeiro-do-sul-virtual-ivao.png",
           "svg": "logos/tail/cruzeiro-do-sul-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#27A0BB"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/cruzeiro-do-sul-virtual-ivao.webp",
@@ -4999,8 +4999,8 @@
         "tail": {
           "png": "logos/tail/cubana-de-aviacion-ivao.png",
           "svg": "logos/tail/cubana-de-aviacion-ivao.svg",
-          "kind": "generated",
-          "fill": "#004FA4"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/cubana-de-aviacion-ivao.webp",
@@ -5049,9 +5049,9 @@
         },
         "tail": {
           "png": "logos/tail/cvairline-ivao.png",
-          "svg": null,
-          "kind": "generated",
-          "fill": "#000000"
+          "svg": "logos/tail/cvairline-ivao.svg",
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/cvairline-ivao.webp",
@@ -5115,8 +5115,8 @@
         "tail": {
           "png": "logos/tail/cyprus-airways-virtual-ivao.png",
           "svg": "logos/tail/cyprus-airways-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#1E3D35"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/cyprus-airways-virtual-ivao.webp",
@@ -5171,8 +5171,8 @@
         "tail": {
           "png": "logos/tail/dhalion-air-va-ivao.png",
           "svg": "logos/tail/dhalion-air-va-ivao.svg",
-          "kind": "generated",
-          "fill": "#ACD7D5"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/dhalion-air-va-ivao.webp",
@@ -5226,9 +5226,9 @@
         },
         "tail": {
           "png": "logos/tail/domestic-airlines-ivao.png",
-          "svg": null,
-          "kind": "generated",
-          "fill": "#52952B"
+          "svg": "logos/tail/domestic-airlines-ivao.svg",
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/domestic-airlines-ivao.webp",
@@ -5276,8 +5276,8 @@
         "tail": {
           "png": "logos/tail/dreamsky-virtual-airlines-ivao.png",
           "svg": "logos/tail/dreamsky-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#FDE14F"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/dreamsky-virtual-airlines-ivao.webp",
@@ -5327,9 +5327,9 @@
         },
         "tail": {
           "png": "logos/tail/dynamic-virtual-ivao.png",
-          "svg": null,
-          "kind": "generated",
-          "fill": "#000B2C"
+          "svg": "logos/tail/dynamic-virtual-ivao.svg",
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/dynamic-virtual-ivao.webp",
@@ -5386,9 +5386,9 @@
         },
         "tail": {
           "png": "logos/tail/ecofly-virtual-airlines-ivao.png",
-          "svg": null,
-          "kind": "generated",
-          "fill": "#FEF401"
+          "svg": "logos/tail/ecofly-virtual-airlines-ivao.svg",
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/ecofly-virtual-airlines-ivao.webp",
@@ -5448,8 +5448,8 @@
         "tail": {
           "png": "logos/tail/ejercito-del-aire-virtual-ivao.png",
           "svg": "logos/tail/ejercito-del-aire-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#AD2E1C"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/ejercito-del-aire-virtual-ivao.webp",
@@ -5499,8 +5499,8 @@
         "tail": {
           "png": "logos/tail/emirates-ivao.png",
           "svg": "logos/tail/emirates-ivao.svg",
-          "kind": "generated",
-          "fill": "#D91A21"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/emirates-ivao.webp",
@@ -5545,8 +5545,8 @@
         "tail": {
           "png": "logos/tail/enter-air-ivao.png",
           "svg": "logos/tail/enter-air-ivao.svg",
-          "kind": "generated",
-          "fill": "#0099D2"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/enter-air-ivao.webp",
@@ -5591,8 +5591,8 @@
         "tail": {
           "png": "logos/tail/etihad-airways-virtual-ivao.png",
           "svg": "logos/tail/etihad-airways-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#BE8C13"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/etihad-airways-virtual-ivao.webp",
@@ -5637,8 +5637,8 @@
         "tail": {
           "png": "logos/tail/eurofly-ivao.png",
           "svg": "logos/tail/eurofly-ivao.svg",
-          "kind": "generated",
-          "fill": "#0264AB"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/eurofly-ivao.webp",
@@ -5688,8 +5688,8 @@
         "tail": {
           "png": "logos/tail/european-airwings-va-ivao.png",
           "svg": "logos/tail/european-airwings-va-ivao.svg",
-          "kind": "generated",
-          "fill": "#0147AA"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/european-airwings-va-ivao.webp",
@@ -5749,8 +5749,8 @@
         "tail": {
           "png": "logos/tail/euroskies-ivao.png",
           "svg": "logos/tail/euroskies-ivao.svg",
-          "kind": "generated",
-          "fill": "#01042C"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/euroskies-ivao.webp",
@@ -5810,8 +5810,8 @@
         "tail": {
           "png": "logos/tail/eurowings-virtual-ivao.png",
           "svg": "logos/tail/eurowings-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#921750"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/eurowings-virtual-ivao.webp",
@@ -5856,8 +5856,8 @@
         "tail": {
           "png": "logos/tail/feel-free-airline-ivao.png",
           "svg": "logos/tail/feel-free-airline-ivao.svg",
-          "kind": "generated",
-          "fill": "#6D8187"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/feel-free-airline-ivao.webp",
@@ -5917,8 +5917,8 @@
         "tail": {
           "png": "logos/tail/flaradical-virtual-airlines-ivao.png",
           "svg": "logos/tail/flaradical-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#03244F"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/flaradical-virtual-airlines-ivao.webp",
@@ -5978,8 +5978,8 @@
         "tail": {
           "png": "logos/tail/flight-sim-central-ivao.png",
           "svg": "logos/tail/flight-sim-central-ivao.svg",
-          "kind": "generated",
-          "fill": "#FEE700"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/flight-sim-central-ivao.webp",
@@ -6040,8 +6040,8 @@
         "tail": {
           "png": "logos/tail/fly-italy-virtual-ivao.png",
           "svg": "logos/tail/fly-italy-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#C3730A"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/fly-italy-virtual-ivao.webp",
@@ -6102,8 +6102,8 @@
         "tail": {
           "png": "logos/tail/fly-linhas-aereas-ivao.png",
           "svg": "logos/tail/fly-linhas-aereas-ivao.svg",
-          "kind": "generated",
-          "fill": "#21174F"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/fly-linhas-aereas-ivao.webp",
@@ -6148,8 +6148,8 @@
         "tail": {
           "png": "logos/tail/flyadeal-virtual-ivao.png",
           "svg": "logos/tail/flyadeal-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#522D6E"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/flyadeal-virtual-ivao.webp",
@@ -6199,8 +6199,8 @@
         "tail": {
           "png": "logos/tail/flyant-cargo-ivao.png",
           "svg": "logos/tail/flyant-cargo-ivao.svg",
-          "kind": "generated",
-          "fill": "#3C763A"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/flyant-cargo-ivao.webp",
@@ -6256,8 +6256,8 @@
         "tail": {
           "png": "logos/tail/flyeasycol-ivao.png",
           "svg": "logos/tail/flyeasycol-ivao.svg",
-          "kind": "generated",
-          "fill": "#4D5D6C"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/flyeasycol-ivao.webp",
@@ -6323,8 +6323,8 @@
         "tail": {
           "png": "logos/tail/flygol-ivao.png",
           "svg": "logos/tail/flygol-ivao.svg",
-          "kind": "generated",
-          "fill": "#FF7020"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/flygol-ivao.webp",
@@ -6369,8 +6369,8 @@
         "tail": {
           "png": "logos/tail/flyholiday-airlines-ivao.png",
           "svg": "logos/tail/flyholiday-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#133E6F"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/flyholiday-airlines-ivao.webp",
@@ -6430,8 +6430,8 @@
         "tail": {
           "png": "logos/tail/flymax-cargo-ivao.png",
           "svg": "logos/tail/flymax-cargo-ivao.svg",
-          "kind": "generated",
-          "fill": "#1B2A41"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/flymax-cargo-ivao.webp",
@@ -6477,8 +6477,8 @@
         "tail": {
           "png": "logos/tail/flymax-virtual-airlines-ivao.png",
           "svg": "logos/tail/flymax-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#1B2A41"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/flymax-virtual-airlines-ivao.webp",
@@ -6524,8 +6524,8 @@
         "tail": {
           "png": "logos/tail/flynas-virtual-ivao.png",
           "svg": "logos/tail/flynas-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#00BCB5"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/flynas-virtual-ivao.webp",
@@ -6570,8 +6570,8 @@
         "tail": {
           "png": "logos/tail/flywind-ivao.png",
           "svg": "logos/tail/flywind-ivao.svg",
-          "kind": "generated",
-          "fill": "#0AC5B9"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/flywind-ivao.webp",
@@ -6627,8 +6627,8 @@
         "tail": {
           "png": "logos/tail/fun-flyers-ivao.png",
           "svg": "logos/tail/fun-flyers-ivao.svg",
-          "kind": "generated",
-          "fill": "#F31420"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/fun-flyers-ivao.webp",
@@ -6683,8 +6683,8 @@
         "tail": {
           "png": "logos/tail/gcc-virtual-ivao.png",
           "svg": "logos/tail/gcc-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#032555"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/gcc-virtual-ivao.webp",
@@ -6745,8 +6745,8 @@
         "tail": {
           "png": "logos/tail/german-airlines-ivao.png",
           "svg": "logos/tail/german-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#BBC0D4"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/german-airlines-ivao.webp",
@@ -6812,8 +6812,8 @@
         "tail": {
           "png": "logos/tail/gold-virtual-airlines-ivao.png",
           "svg": "logos/tail/gold-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#C98401"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/gold-virtual-airlines-ivao.webp",
@@ -6868,8 +6868,8 @@
         "tail": {
           "png": "logos/tail/golv-virtual-airlines-ivao.png",
           "svg": "logos/tail/golv-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#EC7404"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/golv-virtual-airlines-ivao.webp",
@@ -6930,8 +6930,8 @@
         "tail": {
           "png": "logos/tail/gowair-ivao.png",
           "svg": "logos/tail/gowair-ivao.svg",
-          "kind": "generated",
-          "fill": "#46A1D3"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/gowair-ivao.webp",
@@ -6996,9 +6996,9 @@
         },
         "tail": {
           "png": "logos/tail/greeksun-virtual-ivao.png",
-          "svg": null,
-          "kind": "generated",
-          "fill": "#232532"
+          "svg": "logos/tail/greeksun-virtual-ivao.svg",
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/greeksun-virtual-ivao.webp",
@@ -7047,8 +7047,8 @@
         "tail": {
           "png": "logos/tail/grupo-avianca-ivao.png",
           "svg": "logos/tail/grupo-avianca-ivao.svg",
-          "kind": "generated",
-          "fill": "#FF0000"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/grupo-avianca-ivao.webp",
@@ -7093,8 +7093,8 @@
         "tail": {
           "png": "logos/tail/gulf-air-virtual-ivao.png",
           "svg": "logos/tail/gulf-air-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#8B7A53"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/gulf-air-virtual-ivao.webp",
@@ -7144,8 +7144,8 @@
         "tail": {
           "png": "logos/tail/harpia-airlines-ivao.png",
           "svg": "logos/tail/harpia-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#0A2C53"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/harpia-airlines-ivao.webp",
@@ -7199,9 +7199,9 @@
         },
         "tail": {
           "png": "logos/tail/helios-ivao.png",
-          "svg": null,
-          "kind": "generated",
-          "fill": "#151C22"
+          "svg": "logos/tail/helios-ivao.svg",
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/helios-ivao.webp",
@@ -7267,8 +7267,8 @@
         "tail": {
           "png": "logos/tail/helisim-taxi-aereo-ivao.png",
           "svg": "logos/tail/helisim-taxi-aereo-ivao.svg",
-          "kind": "generated",
-          "fill": "#506379"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/helisim-taxi-aereo-ivao.webp",
@@ -7329,8 +7329,8 @@
         "tail": {
           "png": "logos/tail/hellenic-airlines-ivao.png",
           "svg": "logos/tail/hellenic-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#33349A"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/hellenic-airlines-ivao.webp",
@@ -7389,9 +7389,9 @@
         },
         "tail": {
           "png": "logos/tail/home-cockpits-brasil-ivao.png",
-          "svg": null,
-          "kind": "generated",
-          "fill": "#5DCA02"
+          "svg": "logos/tail/home-cockpits-brasil-ivao.svg",
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/home-cockpits-brasil-ivao.webp",
@@ -7447,8 +7447,8 @@
         "tail": {
           "png": "logos/tail/iag-virtual-ivao.png",
           "svg": "logos/tail/iag-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#58585B"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/iag-virtual-ivao.webp",
@@ -7494,8 +7494,8 @@
         "tail": {
           "png": "logos/tail/iag-virtual-ivao-2.png",
           "svg": "logos/tail/iag-virtual-ivao-2.svg",
-          "kind": "generated",
-          "fill": "#58585B"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/iag-virtual-ivao-2.webp",
@@ -7541,8 +7541,8 @@
         "tail": {
           "png": "logos/tail/iberia-virtual-ivao.png",
           "svg": "logos/tail/iberia-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#D41C2C"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/iberia-virtual-ivao.webp",
@@ -7592,8 +7592,8 @@
         "tail": {
           "png": "logos/tail/iberoair-ivao.png",
           "svg": "logos/tail/iberoair-ivao.svg",
-          "kind": "generated",
-          "fill": "#E41D1A"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/iberoair-ivao.webp",
@@ -7643,8 +7643,8 @@
         "tail": {
           "png": "logos/tail/ikaros-ivao.png",
           "svg": "logos/tail/ikaros-ivao.svg",
-          "kind": "generated",
-          "fill": "#505888"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/ikaros-ivao.webp",
@@ -7699,8 +7699,8 @@
         "tail": {
           "png": "logos/tail/indonesia-journey-virtual-ivao.png",
           "svg": "logos/tail/indonesia-journey-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#FECE0A"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/indonesia-journey-virtual-ivao.webp",
@@ -7761,8 +7761,8 @@
         "tail": {
           "png": "logos/tail/indonesia-journey-virtual-ivao-2.png",
           "svg": "logos/tail/indonesia-journey-virtual-ivao-2.svg",
-          "kind": "generated",
-          "fill": "#654F61"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/indonesia-journey-virtual-ivao-2.webp",
@@ -7822,8 +7822,8 @@
         "tail": {
           "png": "logos/tail/interjet-virtual-ivao.png",
           "svg": "logos/tail/interjet-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#00009B"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/interjet-virtual-ivao.webp",
@@ -7873,8 +7873,8 @@
         "tail": {
           "png": "logos/tail/istanbul-virtual-airlines-ivao.png",
           "svg": "logos/tail/istanbul-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#E70404"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/istanbul-virtual-airlines-ivao.webp",
@@ -7934,8 +7934,8 @@
         "tail": {
           "png": "logos/tail/italair-virtual-ivao.png",
           "svg": "logos/tail/italair-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#060806"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/italair-virtual-ivao.webp",
@@ -8001,8 +8001,8 @@
         "tail": {
           "png": "logos/tail/italiani-volanti-ivao.png",
           "svg": "logos/tail/italiani-volanti-ivao.svg",
-          "kind": "generated",
-          "fill": "#E2001A"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/italiani-volanti-ivao.webp",
@@ -8055,8 +8055,8 @@
         "tail": {
           "png": "logos/tail/jazeera-airways-virtual-ivao.png",
           "svg": "logos/tail/jazeera-airways-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#1D91D2"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/jazeera-airways-virtual-ivao.webp",
@@ -8111,8 +8111,8 @@
         "tail": {
           "png": "logos/tail/jet-fly-ivao.png",
           "svg": "logos/tail/jet-fly-ivao.svg",
-          "kind": "generated",
-          "fill": "#00295C"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/jet-fly-ivao.webp",
@@ -8168,8 +8168,8 @@
         "tail": {
           "png": "logos/tail/jet-s-go-portugal-ivao.png",
           "svg": "logos/tail/jet-s-go-portugal-ivao.svg",
-          "kind": "generated",
-          "fill": "#A3A3A3"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/jet-s-go-portugal-ivao.webp",
@@ -8225,8 +8225,8 @@
         "tail": {
           "png": "logos/tail/kafly-ivao.png",
           "svg": "logos/tail/kafly-ivao.svg",
-          "kind": "generated",
-          "fill": "#A10005"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/kafly-ivao.webp",
@@ -8277,8 +8277,8 @@
         "tail": {
           "png": "logos/tail/kingfisher-business-ivao.png",
           "svg": "logos/tail/kingfisher-business-ivao.svg",
-          "kind": "generated",
-          "fill": "#A97A02"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/kingfisher-business-ivao.webp",
@@ -8338,8 +8338,8 @@
         "tail": {
           "png": "logos/tail/kingfisher-virtual-airline-ivao.png",
           "svg": "logos/tail/kingfisher-virtual-airline-ivao.svg",
-          "kind": "generated",
-          "fill": "#25387C"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/kingfisher-virtual-airline-ivao.webp",
@@ -8399,8 +8399,8 @@
         "tail": {
           "png": "logos/tail/kkw-compagnie-ivao.png",
           "svg": "logos/tail/kkw-compagnie-ivao.svg",
-          "kind": "generated",
-          "fill": "#FB650C"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/kkw-compagnie-ivao.webp",
@@ -8461,8 +8461,8 @@
         "tail": {
           "png": "logos/tail/klm-ivao.png",
           "svg": "logos/tail/klm-ivao.svg",
-          "kind": "generated",
-          "fill": "#00A1E4"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/klm-ivao.webp",
@@ -8507,8 +8507,8 @@
         "tail": {
           "png": "logos/tail/klm-virtual-ivao.png",
           "svg": "logos/tail/klm-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#00A1E4"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/klm-virtual-ivao.webp",
@@ -8553,8 +8553,8 @@
         "tail": {
           "png": "logos/tail/konfor-virtual-airlines-ivao.png",
           "svg": "logos/tail/konfor-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#2C3691"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/konfor-virtual-airlines-ivao.webp",
@@ -8604,8 +8604,8 @@
         "tail": {
           "png": "logos/tail/kuwait-airways-ivao.png",
           "svg": "logos/tail/kuwait-airways-ivao.svg",
-          "kind": "generated",
-          "fill": "#1E295D"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/kuwait-airways-ivao.webp",
@@ -8660,8 +8660,8 @@
         "tail": {
           "png": "logos/tail/lapa-lineas-aereas-privadas-argentinas-ivao.png",
           "svg": "logos/tail/lapa-lineas-aereas-privadas-argentinas-ivao.svg",
-          "kind": "generated",
-          "fill": "#063D67"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/lapa-lineas-aereas-privadas-argentinas-ivao.webp",
@@ -8722,8 +8722,8 @@
         "tail": {
           "png": "logos/tail/laridia-airlines-ivao.png",
           "svg": "logos/tail/laridia-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#B41301"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/laridia-airlines-ivao.webp",
@@ -8789,8 +8789,8 @@
         "tail": {
           "png": "logos/tail/laser-virtual-ivao.png",
           "svg": "logos/tail/laser-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#02B040"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/laser-virtual-ivao.webp",
@@ -8846,8 +8846,8 @@
         "tail": {
           "png": "logos/tail/latam-airlines-ivao.png",
           "svg": "logos/tail/latam-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#2A0088"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/latam-airlines-ivao.webp",
@@ -8897,8 +8897,8 @@
         "tail": {
           "png": "logos/tail/latam-virtual-airlines-ivao.png",
           "svg": "logos/tail/latam-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#031678"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/latam-virtual-airlines-ivao.webp",
@@ -8953,8 +8953,8 @@
         "tail": {
           "png": "logos/tail/lebanon-virtual-airline-ivao.png",
           "svg": "logos/tail/lebanon-virtual-airline-ivao.svg",
-          "kind": "generated",
-          "fill": "#000000"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/lebanon-virtual-airline-ivao.webp",
@@ -9003,9 +9003,9 @@
         },
         "tail": {
           "png": "logos/tail/levant-virtual-airlines-ivao.png",
-          "svg": null,
-          "kind": "generated",
-          "fill": "#FF0000"
+          "svg": "logos/tail/levant-virtual-airlines-ivao.svg",
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/levant-virtual-airlines-ivao.webp",
@@ -9071,8 +9071,8 @@
         "tail": {
           "png": "logos/tail/ligurian-ivao.png",
           "svg": "logos/tail/ligurian-ivao.svg",
-          "kind": "generated",
-          "fill": "#010101"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/ligurian-ivao.webp",
@@ -9124,8 +9124,8 @@
         "tail": {
           "png": "logos/tail/lineas-aereas-mexicanas-ivao.png",
           "svg": "logos/tail/lineas-aereas-mexicanas-ivao.svg",
-          "kind": "generated",
-          "fill": "#0A6147"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/lineas-aereas-mexicanas-ivao.webp",
@@ -9186,8 +9186,8 @@
         "tail": {
           "png": "logos/tail/lineas-aereas-paraguayas-ivao.png",
           "svg": "logos/tail/lineas-aereas-paraguayas-ivao.svg",
-          "kind": "generated",
-          "fill": "#063D67"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/lineas-aereas-paraguayas-ivao.webp",
@@ -9248,8 +9248,8 @@
         "tail": {
           "png": "logos/tail/littoral-airlines-ivao.png",
           "svg": "logos/tail/littoral-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#141E8C"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/littoral-airlines-ivao.webp",
@@ -9309,8 +9309,8 @@
         "tail": {
           "png": "logos/tail/lot-polish-virtual-airlines-ivao.png",
           "svg": "logos/tail/lot-polish-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#1A3171"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/lot-polish-virtual-airlines-ivao.webp",
@@ -9355,8 +9355,8 @@
         "tail": {
           "png": "logos/tail/lun-air-ivao.png",
           "svg": "logos/tail/lun-air-ivao.svg",
-          "kind": "generated",
-          "fill": "#143540"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/lun-air-ivao.webp",
@@ -9411,8 +9411,8 @@
         "tail": {
           "png": "logos/tail/majula-airlines-ivao.png",
           "svg": "logos/tail/majula-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#000413"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/majula-airlines-ivao.webp",
@@ -9457,8 +9457,8 @@
         "tail": {
           "png": "logos/tail/manneken-fly-ivao.png",
           "svg": "logos/tail/manneken-fly-ivao.svg",
-          "kind": "generated",
-          "fill": "#F8CFD3"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/manneken-fly-ivao.webp",
@@ -9524,8 +9524,8 @@
         "tail": {
           "png": "logos/tail/mediterranea-virtual-airlines-ivao.png",
           "svg": "logos/tail/mediterranea-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#320201"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/mediterranea-virtual-airlines-ivao.webp",
@@ -9585,8 +9585,8 @@
         "tail": {
           "png": "logos/tail/mermoz-virtual-airlines-ivao.png",
           "svg": "logos/tail/mermoz-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#1A485C"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/mermoz-virtual-airlines-ivao.webp",
@@ -9646,8 +9646,8 @@
         "tail": {
           "png": "logos/tail/mexicana-virtual-ivao.png",
           "svg": "logos/tail/mexicana-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#1F3F71"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/mexicana-virtual-ivao.webp",
@@ -9707,8 +9707,8 @@
         "tail": {
           "png": "logos/tail/millenium-air-ivao.png",
           "svg": "logos/tail/millenium-air-ivao.svg",
-          "kind": "generated",
-          "fill": "#010101"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/millenium-air-ivao.webp",
@@ -9760,8 +9760,8 @@
         "tail": {
           "png": "logos/tail/napulevola-ivao.png",
           "svg": "logos/tail/napulevola-ivao.svg",
-          "kind": "generated",
-          "fill": "#E10D0C"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/napulevola-ivao.webp",
@@ -9812,8 +9812,8 @@
         "tail": {
           "png": "logos/tail/nexora-air-ivao.png",
           "svg": "logos/tail/nexora-air-ivao.svg",
-          "kind": "generated",
-          "fill": "#001B05"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/nexora-air-ivao.webp",
@@ -9873,8 +9873,8 @@
         "tail": {
           "png": "logos/tail/noble-aviation-ivao.png",
           "svg": "logos/tail/noble-aviation-ivao.svg",
-          "kind": "generated",
-          "fill": "#7089A2"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/noble-aviation-ivao.webp",
@@ -9930,8 +9930,8 @@
         "tail": {
           "png": "logos/tail/nordfly-ivao.png",
           "svg": "logos/tail/nordfly-ivao.svg",
-          "kind": "generated",
-          "fill": "#1B2A41"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/nordfly-ivao.webp",
@@ -9982,8 +9982,8 @@
         "tail": {
           "png": "logos/tail/nordfly-cargo-ivao.png",
           "svg": "logos/tail/nordfly-cargo-ivao.svg",
-          "kind": "generated",
-          "fill": "#BDB396"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/nordfly-cargo-ivao.webp",
@@ -10039,8 +10039,8 @@
         "tail": {
           "png": "logos/tail/nori-airlines-ivao.png",
           "svg": "logos/tail/nori-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#01358D"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/nori-airlines-ivao.webp",
@@ -10100,8 +10100,8 @@
         "tail": {
           "png": "logos/tail/nova-ivao.png",
           "svg": "logos/tail/nova-ivao.svg",
-          "kind": "generated",
-          "fill": "#292F51"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/nova-ivao.webp",
@@ -10151,8 +10151,8 @@
         "tail": {
           "png": "logos/tail/nvirtual-ivao.png",
           "svg": "logos/tail/nvirtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#FB6605"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/nvirtual-ivao.webp",
@@ -10212,8 +10212,8 @@
         "tail": {
           "png": "logos/tail/oasis-hong-kong-airlines-ivao.png",
           "svg": "logos/tail/oasis-hong-kong-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#FE0202"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/oasis-hong-kong-airlines-ivao.webp",
@@ -10269,8 +10269,8 @@
         "tail": {
           "png": "logos/tail/oasis-virtual-airlines-ivao.png",
           "svg": "logos/tail/oasis-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#000B33"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/oasis-virtual-airlines-ivao.webp",
@@ -10330,8 +10330,8 @@
         "tail": {
           "png": "logos/tail/occitanie-airlines-ivao.png",
           "svg": "logos/tail/occitanie-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#DC0300"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/occitanie-airlines-ivao.webp",
@@ -10391,8 +10391,8 @@
         "tail": {
           "png": "logos/tail/oceanic-airways-ivao.png",
           "svg": "logos/tail/oceanic-airways-ivao.svg",
-          "kind": "generated",
-          "fill": "#006BEF"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/oceanic-airways-ivao.webp",
@@ -10452,8 +10452,8 @@
         "tail": {
           "png": "logos/tail/odysseus-virtual-ivao.png",
           "svg": "logos/tail/odysseus-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#961029"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/odysseus-virtual-ivao.webp",
@@ -10504,8 +10504,8 @@
         "tail": {
           "png": "logos/tail/oenia-airlines-ivao.png",
           "svg": "logos/tail/oenia-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#04142D"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/oenia-airlines-ivao.webp",
@@ -10571,8 +10571,8 @@
         "tail": {
           "png": "logos/tail/oman-air-ivao.png",
           "svg": "logos/tail/oman-air-ivao.svg",
-          "kind": "generated",
-          "fill": "#B7995A"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/oman-air-ivao.webp",
@@ -10623,8 +10623,8 @@
         "tail": {
           "png": "logos/tail/pagani-air-cargo-ivao.png",
           "svg": "logos/tail/pagani-air-cargo-ivao.svg",
-          "kind": "generated",
-          "fill": "#1B2A41"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/pagani-air-cargo-ivao.webp",
@@ -10670,8 +10670,8 @@
         "tail": {
           "png": "logos/tail/pars-airways-ivao.png",
           "svg": "logos/tail/pars-airways-ivao.svg",
-          "kind": "generated",
-          "fill": "#5F2465"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/pars-airways-ivao.webp",
@@ -10731,8 +10731,8 @@
         "tail": {
           "png": "logos/tail/paulista-ivao.png",
           "svg": "logos/tail/paulista-ivao.svg",
-          "kind": "generated",
-          "fill": "#014DE2"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/paulista-ivao.webp",
@@ -10783,8 +10783,8 @@
         "tail": {
           "png": "logos/tail/perna-do-vento-virtual-airlines-ivao.png",
           "svg": "logos/tail/perna-do-vento-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#F8B006"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/perna-do-vento-virtual-airlines-ivao.webp",
@@ -10840,8 +10840,8 @@
         "tail": {
           "png": "logos/tail/pivico-air-ivao.png",
           "svg": "logos/tail/pivico-air-ivao.svg",
-          "kind": "generated",
-          "fill": "#0E7AA9"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/pivico-air-ivao.webp",
@@ -10891,8 +10891,8 @@
         "tail": {
           "png": "logos/tail/potatoes-ivao.png",
           "svg": "logos/tail/potatoes-ivao.svg",
-          "kind": "generated",
-          "fill": "#061B3F"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/potatoes-ivao.webp",
@@ -10958,8 +10958,8 @@
         "tail": {
           "png": "logos/tail/qatar-airways-ivao.png",
           "svg": "logos/tail/qatar-airways-ivao.svg",
-          "kind": "generated",
-          "fill": "#5C0632"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/qatar-airways-ivao.webp",
@@ -11009,8 +11009,8 @@
         "tail": {
           "png": "logos/tail/qeshm-airlines-ivao.png",
           "svg": "logos/tail/qeshm-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#EE1B21"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/qeshm-airlines-ivao.webp",
@@ -11070,8 +11070,8 @@
         "tail": {
           "png": "logos/tail/quantum-jet-va-ivao.png",
           "svg": "logos/tail/quantum-jet-va-ivao.svg",
-          "kind": "generated",
-          "fill": "#9C1B03"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/quantum-jet-va-ivao.webp",
@@ -11132,8 +11132,8 @@
         "tail": {
           "png": "logos/tail/riyadh-air-virtual-ivao.png",
           "svg": "logos/tail/riyadh-air-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#240753"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/riyadh-air-virtual-ivao.webp",
@@ -11178,8 +11178,8 @@
         "tail": {
           "png": "logos/tail/royal-air-maroc-ivao.png",
           "svg": "logos/tail/royal-air-maroc-ivao.svg",
-          "kind": "generated",
-          "fill": "#B4042D"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/royal-air-maroc-ivao.webp",
@@ -11224,8 +11224,8 @@
         "tail": {
           "png": "logos/tail/rutaca-airlines-ivao.png",
           "svg": "logos/tail/rutaca-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#030301"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/rutaca-airlines-ivao.webp",
@@ -11285,8 +11285,8 @@
         "tail": {
           "png": "logos/tail/rutas-aereas-de-venezuela-ivao.png",
           "svg": "logos/tail/rutas-aereas-de-venezuela-ivao.svg",
-          "kind": "generated",
-          "fill": "#0FB12D"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/rutas-aereas-de-venezuela-ivao.webp",
@@ -11346,8 +11346,8 @@
         "tail": {
           "png": "logos/tail/santa-barbara-ivao.png",
           "svg": "logos/tail/santa-barbara-ivao.svg",
-          "kind": "generated",
-          "fill": "#F21419"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/santa-barbara-ivao.webp",
@@ -11413,8 +11413,8 @@
         "tail": {
           "png": "logos/tail/saudia-virtual-ivao.png",
           "svg": "logos/tail/saudia-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#006937"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/saudia-virtual-ivao.webp",
@@ -11458,9 +11458,9 @@
         },
         "tail": {
           "png": "logos/tail/semarv-virtual-mexican-navy-ivao.png",
-          "svg": null,
-          "kind": "generated",
-          "fill": "#808084"
+          "svg": "logos/tail/semarv-virtual-mexican-navy-ivao.svg",
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/semarv-virtual-mexican-navy-ivao.webp",
@@ -11512,8 +11512,8 @@
         "tail": {
           "png": "logos/tail/shamrock-virtual-ivao.png",
           "svg": "logos/tail/shamrock-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#006472"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/shamrock-virtual-ivao.webp",
@@ -11563,8 +11563,8 @@
         "tail": {
           "png": "logos/tail/sierra-aero-ivao.png",
           "svg": "logos/tail/sierra-aero-ivao.svg",
-          "kind": "generated",
-          "fill": "#666666"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/sierra-aero-ivao.webp",
@@ -11624,9 +11624,9 @@
         },
         "tail": {
           "png": "logos/tail/sierra-connection-ivao.png",
-          "svg": null,
-          "kind": "generated",
-          "fill": "#1B3115"
+          "svg": "logos/tail/sierra-connection-ivao.svg",
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/sierra-connection-ivao.webp",
@@ -11686,8 +11686,8 @@
         "tail": {
           "png": "logos/tail/sigantara-group-ivao.png",
           "svg": "logos/tail/sigantara-group-ivao.svg",
-          "kind": "generated",
-          "fill": "#050505"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/sigantara-group-ivao.webp",
@@ -11739,8 +11739,8 @@
         "tail": {
           "png": "logos/tail/simitalia-ivao.png",
           "svg": "logos/tail/simitalia-ivao.svg",
-          "kind": "generated",
-          "fill": "#1B2A41"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/simitalia-ivao.webp",
@@ -11786,8 +11786,8 @@
         "tail": {
           "png": "logos/tail/sky-club-italia-ivao.png",
           "svg": "logos/tail/sky-club-italia-ivao.svg",
-          "kind": "generated",
-          "fill": "#D91F26"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/sky-club-italia-ivao.webp",
@@ -11838,8 +11838,8 @@
         "tail": {
           "png": "logos/tail/sky-colombia-ivao.png",
           "svg": "logos/tail/sky-colombia-ivao.svg",
-          "kind": "generated",
-          "fill": "#114D83"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/sky-colombia-ivao.webp",
@@ -11905,8 +11905,8 @@
         "tail": {
           "png": "logos/tail/skyelite-airlines-ivao.png",
           "svg": "logos/tail/skyelite-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#010D19"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/skyelite-airlines-ivao.webp",
@@ -11951,8 +11951,8 @@
         "tail": {
           "png": "logos/tail/skylink-ivao.png",
           "svg": "logos/tail/skylink-ivao.svg",
-          "kind": "generated",
-          "fill": "#F6A210"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/skylink-ivao.webp",
@@ -12003,8 +12003,8 @@
         "tail": {
           "png": "logos/tail/skymatix-ivao.png",
           "svg": "logos/tail/skymatix-ivao.svg",
-          "kind": "generated",
-          "fill": "#005C8D"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/skymatix-ivao.webp",
@@ -12054,8 +12054,8 @@
         "tail": {
           "png": "logos/tail/skynova-global-ivao.png",
           "svg": "logos/tail/skynova-global-ivao.svg",
-          "kind": "generated",
-          "fill": "#4CBCF6"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/skynova-global-ivao.webp",
@@ -12115,8 +12115,8 @@
         "tail": {
           "png": "logos/tail/skyteam-virtual-ivao.png",
           "svg": "logos/tail/skyteam-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#0B1762"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/skyteam-virtual-ivao.webp",
@@ -12161,8 +12161,8 @@
         "tail": {
           "png": "logos/tail/skyward-air-virtual-ivao.png",
           "svg": "logos/tail/skyward-air-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#0B2B54"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/skyward-air-virtual-ivao.webp",
@@ -12222,8 +12222,8 @@
         "tail": {
           "png": "logos/tail/spritz-air-ivao.png",
           "svg": "logos/tail/spritz-air-ivao.svg",
-          "kind": "generated",
-          "fill": "#000100"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/spritz-air-ivao.webp",
@@ -12273,8 +12273,8 @@
         "tail": {
           "png": "logos/tail/spritz-cargo-ivao.png",
           "svg": "logos/tail/spritz-cargo-ivao.svg",
-          "kind": "generated",
-          "fill": "#000100"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/spritz-cargo-ivao.webp",
@@ -12324,8 +12324,8 @@
         "tail": {
           "png": "logos/tail/sun-caribbean-airlines-ivao.png",
           "svg": "logos/tail/sun-caribbean-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#FFA000"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/sun-caribbean-airlines-ivao.webp",
@@ -12376,8 +12376,8 @@
         "tail": {
           "png": "logos/tail/sunwings-express-ivao.png",
           "svg": "logos/tail/sunwings-express-ivao.svg",
-          "kind": "generated",
-          "fill": "#028FF0"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/sunwings-express-ivao.webp",
@@ -12427,8 +12427,8 @@
         "tail": {
           "png": "logos/tail/superior-ivao.png",
           "svg": "logos/tail/superior-ivao.svg",
-          "kind": "generated",
-          "fill": "#F4C90F"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/superior-ivao.webp",
@@ -12473,8 +12473,8 @@
         "tail": {
           "png": "logos/tail/taca-va-ivao.png",
           "svg": "logos/tail/taca-va-ivao.svg",
-          "kind": "generated",
-          "fill": "#DB291C"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/taca-va-ivao.webp",
@@ -12519,8 +12519,8 @@
         "tail": {
           "png": "logos/tail/taesa-ivao.png",
           "svg": "logos/tail/taesa-ivao.svg",
-          "kind": "generated",
-          "fill": "#020100"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/taesa-ivao.webp",
@@ -12570,8 +12570,8 @@
         "tail": {
           "png": "logos/tail/tam-virtual-airlines-ivao.png",
           "svg": "logos/tail/tam-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#2A0088"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/tam-virtual-airlines-ivao.webp",
@@ -12621,8 +12621,8 @@
         "tail": {
           "png": "logos/tail/tano-airlines-ivao.png",
           "svg": "logos/tail/tano-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#CA0908"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/tano-airlines-ivao.webp",
@@ -12681,9 +12681,9 @@
         },
         "tail": {
           "png": "logos/tail/tarmac-aero-ivao.png",
-          "svg": null,
-          "kind": "generated",
-          "fill": "#F8810D"
+          "svg": "logos/tail/tarmac-aero-ivao.svg",
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/tarmac-aero-ivao.webp",
@@ -12743,8 +12743,8 @@
         "tail": {
           "png": "logos/tail/tecoloair-va-ivao.png",
           "svg": "logos/tail/tecoloair-va-ivao.svg",
-          "kind": "generated",
-          "fill": "#4A0679"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/tecoloair-va-ivao.webp",
@@ -12810,8 +12810,8 @@
         "tail": {
           "png": "logos/tail/thai-virtual-air-force-operation-ivao.png",
           "svg": "logos/tail/thai-virtual-air-force-operation-ivao.svg",
-          "kind": "generated",
-          "fill": "#0D1933"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/thai-virtual-air-force-operation-ivao.webp",
@@ -12861,8 +12861,8 @@
         "tail": {
           "png": "logos/tail/thai-virtual-pilots-ivao.png",
           "svg": "logos/tail/thai-virtual-pilots-ivao.svg",
-          "kind": "generated",
-          "fill": "#302D4D"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/thai-virtual-pilots-ivao.webp",
@@ -12923,8 +12923,8 @@
         "tail": {
           "png": "logos/tail/the-airman-virtual-air-charter-ivao.png",
           "svg": "logos/tail/the-airman-virtual-air-charter-ivao.svg",
-          "kind": "generated",
-          "fill": "#920101"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/the-airman-virtual-air-charter-ivao.webp",
@@ -12975,8 +12975,8 @@
         "tail": {
           "png": "logos/tail/thor-airlines-ivao.png",
           "svg": "logos/tail/thor-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#021862"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/thor-airlines-ivao.webp",
@@ -13036,8 +13036,8 @@
         "tail": {
           "png": "logos/tail/thunderbird-ivao.png",
           "svg": "logos/tail/thunderbird-ivao.svg",
-          "kind": "generated",
-          "fill": "#1EC9FC"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/thunderbird-ivao.webp",
@@ -13097,8 +13097,8 @@
         "tail": {
           "png": "logos/tail/tigerair-taiwan-ivao.png",
           "svg": "logos/tail/tigerair-taiwan-ivao.svg",
-          "kind": "generated",
-          "fill": "#F7A121"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/tigerair-taiwan-ivao.webp",
@@ -13149,8 +13149,8 @@
         "tail": {
           "png": "logos/tail/transavia-france-ivao.png",
           "svg": "logos/tail/transavia-france-ivao.svg",
-          "kind": "generated",
-          "fill": "#05CF78"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/transavia-france-ivao.webp",
@@ -13195,8 +13195,8 @@
         "tail": {
           "png": "logos/tail/transbrasil-virtual-ivao.png",
           "svg": "logos/tail/transbrasil-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#44B3DC"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/transbrasil-virtual-ivao.webp",
@@ -13252,8 +13252,8 @@
         "tail": {
           "png": "logos/tail/trinacria-air-va-ivao.png",
           "svg": "logos/tail/trinacria-air-va-ivao.svg",
-          "kind": "generated",
-          "fill": "#C26C70"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/trinacria-air-va-ivao.webp",
@@ -13312,9 +13312,9 @@
         },
         "tail": {
           "png": "logos/tail/tropic-air-ivao.png",
-          "svg": null,
-          "kind": "generated",
-          "fill": "#FB6603"
+          "svg": "logos/tail/tropic-air-ivao.svg",
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/tropic-air-ivao.webp",
@@ -13375,8 +13375,8 @@
         "tail": {
           "png": "logos/tail/turkish-airlines-ivao.png",
           "svg": "logos/tail/turkish-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#C70A0C"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/turkish-airlines-ivao.webp",
@@ -13427,8 +13427,8 @@
         "tail": {
           "png": "logos/tail/turpial-virtual-airlines-ivao.png",
           "svg": "logos/tail/turpial-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#F1C114"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/turpial-virtual-airlines-ivao.webp",
@@ -13494,8 +13494,8 @@
         "tail": {
           "png": "logos/tail/uniforce-virtual-ivao.png",
           "svg": "logos/tail/uniforce-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#018ED0"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/uniforce-virtual-ivao.webp",
@@ -13555,8 +13555,8 @@
         "tail": {
           "png": "logos/tail/united-airlines-ivao.png",
           "svg": "logos/tail/united-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#1414D3"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/united-airlines-ivao.webp",
@@ -13606,8 +13606,8 @@
         "tail": {
           "png": "logos/tail/up-linhas-aereas-ivao.png",
           "svg": "logos/tail/up-linhas-aereas-ivao.svg",
-          "kind": "generated",
-          "fill": "#006F02"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/up-linhas-aereas-ivao.webp",
@@ -13662,8 +13662,8 @@
         "tail": {
           "png": "logos/tail/v-bird-va-ivao.png",
           "svg": "logos/tail/v-bird-va-ivao.svg",
-          "kind": "generated",
-          "fill": "#012F71"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/v-bird-va-ivao.webp",
@@ -13723,8 +13723,8 @@
         "tail": {
           "png": "logos/tail/va-bird-ivao.png",
           "svg": "logos/tail/va-bird-ivao.svg",
-          "kind": "generated",
-          "fill": "#006BA7"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/va-bird-ivao.webp",
@@ -13778,9 +13778,9 @@
         },
         "tail": {
           "png": "logos/tail/va-bird-cargo-ivao.png",
-          "svg": null,
-          "kind": "generated",
-          "fill": "#000101"
+          "svg": "logos/tail/va-bird-cargo-ivao.svg",
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/va-bird-cargo-ivao.webp",
@@ -13827,9 +13827,9 @@
         },
         "tail": {
           "png": "logos/tail/va-flyingfriends-ivao.png",
-          "svg": null,
-          "kind": "generated",
-          "fill": "#FBA31D"
+          "svg": "logos/tail/va-flyingfriends-ivao.svg",
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/va-flyingfriends-ivao.webp",
@@ -13885,8 +13885,8 @@
         "tail": {
           "png": "logos/tail/valhalla-tactical-ivao.png",
           "svg": "logos/tail/valhalla-tactical-ivao.svg",
-          "kind": "generated",
-          "fill": "#1B2A41"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/valhalla-tactical-ivao.webp",
@@ -13932,8 +13932,8 @@
         "tail": {
           "png": "logos/tail/vasp-ivao.png",
           "svg": "logos/tail/vasp-ivao.svg",
-          "kind": "generated",
-          "fill": "#0289B5"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/vasp-ivao.webp",
@@ -13988,8 +13988,8 @@
         "tail": {
           "png": "logos/tail/ventus-virtual-airlines-ivao.png",
           "svg": "logos/tail/ventus-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#03467B"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/ventus-virtual-airlines-ivao.webp",
@@ -14050,8 +14050,8 @@
         "tail": {
           "png": "logos/tail/vexs-ivao.png",
           "svg": "logos/tail/vexs-ivao.svg",
-          "kind": "generated",
-          "fill": "#DB2A1C"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/vexs-ivao.webp",
@@ -14096,8 +14096,8 @@
         "tail": {
           "png": "logos/tail/vezy-ivao.png",
           "svg": "logos/tail/vezy-ivao.svg",
-          "kind": "generated",
-          "fill": "#FF6600"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/vezy-ivao.webp",
@@ -14142,8 +14142,8 @@
         "tail": {
           "png": "logos/tail/vholar-ivao.png",
           "svg": "logos/tail/vholar-ivao.svg",
-          "kind": "generated",
-          "fill": "#402A4C"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/vholar-ivao.webp",
@@ -14199,8 +14199,8 @@
         "tail": {
           "png": "logos/tail/viasa-virtual-airlines-ivao.png",
           "svg": "logos/tail/viasa-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#6089F1"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/viasa-virtual-airlines-ivao.webp",
@@ -14260,8 +14260,8 @@
         "tail": {
           "png": "logos/tail/virtual-cargo-international-ivao.png",
           "svg": "logos/tail/virtual-cargo-international-ivao.svg",
-          "kind": "generated",
-          "fill": "#2E80B7"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/virtual-cargo-international-ivao.webp",
@@ -14306,8 +14306,8 @@
         "tail": {
           "png": "logos/tail/virtual-ministry-of-defence-ivao.png",
           "svg": "logos/tail/virtual-ministry-of-defence-ivao.svg",
-          "kind": "generated",
-          "fill": "#5B4C33"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/virtual-ministry-of-defence-ivao.webp",
@@ -14373,8 +14373,8 @@
         "tail": {
           "png": "logos/tail/virtual-numidia-air-alliance-ivao.png",
           "svg": "logos/tail/virtual-numidia-air-alliance-ivao.svg",
-          "kind": "generated",
-          "fill": "#024190"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/virtual-numidia-air-alliance-ivao.webp",
@@ -14434,8 +14434,8 @@
         "tail": {
           "png": "logos/tail/virtual-pilots-ivao.png",
           "svg": "logos/tail/virtual-pilots-ivao.svg",
-          "kind": "generated",
-          "fill": "#ECD756"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/virtual-pilots-ivao.webp",
@@ -14490,8 +14490,8 @@
         "tail": {
           "png": "logos/tail/virtual-qantas-ivao.png",
           "svg": "logos/tail/virtual-qantas-ivao.svg",
-          "kind": "generated",
-          "fill": "#D50000"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/virtual-qantas-ivao.webp",
@@ -14547,8 +14547,8 @@
         "tail": {
           "png": "logos/tail/virtual-volotea-ivao.png",
           "svg": "logos/tail/virtual-volotea-ivao.svg",
-          "kind": "generated",
-          "fill": "#432129"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/virtual-volotea-ivao.webp",
@@ -14597,9 +14597,9 @@
         },
         "tail": {
           "png": "logos/tail/virtual-wings-ivao.png",
-          "svg": null,
-          "kind": "generated",
-          "fill": "#040B1B"
+          "svg": "logos/tail/virtual-wings-ivao.svg",
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/virtual-wings-ivao.webp",
@@ -14657,8 +14657,8 @@
         "tail": {
           "png": "logos/tail/virtuel-air-alsace-ivao.png",
           "svg": "logos/tail/virtuel-air-alsace-ivao.svg",
-          "kind": "generated",
-          "fill": "#064195"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/virtuel-air-alsace-ivao.webp",
@@ -14724,8 +14724,8 @@
         "tail": {
           "png": "logos/tail/viva-aerobus-ivao.png",
           "svg": "logos/tail/viva-aerobus-ivao.svg",
-          "kind": "generated",
-          "fill": "#38AC49"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/viva-aerobus-ivao.webp",
@@ -14780,8 +14780,8 @@
         "tail": {
           "png": "logos/tail/viva-air-ivao.png",
           "svg": "logos/tail/viva-air-ivao.svg",
-          "kind": "generated",
-          "fill": "#CD1111"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/viva-air-ivao.webp",
@@ -14841,8 +14841,8 @@
         "tail": {
           "png": "logos/tail/viva-virtual-airlines-ivao.png",
           "svg": "logos/tail/viva-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#F60000"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/viva-virtual-airlines-ivao.webp",
@@ -14897,8 +14897,8 @@
         "tail": {
           "png": "logos/tail/vlm-sabena-virtual-ivao.png",
           "svg": "logos/tail/vlm-sabena-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#2E3689"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/vlm-sabena-virtual-ivao.webp",
@@ -14958,8 +14958,8 @@
         "tail": {
           "png": "logos/tail/volar-virtual-airlines-ivao.png",
           "svg": "logos/tail/volar-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#C7A765"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/volar-virtual-airlines-ivao.webp",
@@ -15014,8 +15014,8 @@
         "tail": {
           "png": "logos/tail/vsagroup-ivao.png",
           "svg": "logos/tail/vsagroup-ivao.svg",
-          "kind": "generated",
-          "fill": "#02015F"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/vsagroup-ivao.webp",
@@ -15081,8 +15081,8 @@
         "tail": {
           "png": "logos/tail/wave-air-ivao.png",
           "svg": "logos/tail/wave-air-ivao.svg",
-          "kind": "generated",
-          "fill": "#334172"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/wave-air-ivao.webp",
@@ -15142,8 +15142,8 @@
         "tail": {
           "png": "logos/tail/webjet-virtual-airlines-ivao.png",
           "svg": "logos/tail/webjet-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#96BD20"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/webjet-virtual-airlines-ivao.webp",
@@ -15198,8 +15198,8 @@
         "tail": {
           "png": "logos/tail/wings-of-israel-ivao.png",
           "svg": "logos/tail/wings-of-israel-ivao.svg",
-          "kind": "generated",
-          "fill": "#13243C"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/wings-of-israel-ivao.webp",
@@ -15254,8 +15254,8 @@
         "tail": {
           "png": "logos/tail/wizz-air-virtual-airline-ivao.png",
           "svg": "logos/tail/wizz-air-virtual-airline-ivao.svg",
-          "kind": "generated",
-          "fill": "#C12A88"
+          "kind": "curated",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/wizz-air-virtual-airline-ivao.webp",
@@ -15310,8 +15310,8 @@
         "tail": {
           "png": "logos/tail/world-pilot-virtual-ivao.png",
           "svg": "logos/tail/world-pilot-virtual-ivao.svg",
-          "kind": "generated",
-          "fill": "#223364"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/world-pilot-virtual-ivao.webp",
@@ -15371,8 +15371,8 @@
         "tail": {
           "png": "logos/tail/worldwings-ivao.png",
           "svg": "logos/tail/worldwings-ivao.svg",
-          "kind": "generated",
-          "fill": "#000000"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/worldwings-ivao.webp",
@@ -15418,8 +15418,8 @@
         "tail": {
           "png": "logos/tail/x-airways-ivao.png",
           "svg": "logos/tail/x-airways-ivao.svg",
-          "kind": "generated",
-          "fill": "#6F0101"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/x-airways-ivao.webp",
@@ -15479,8 +15479,8 @@
         "tail": {
           "png": "logos/tail/xm-virtual-airlines-ivao.png",
           "svg": "logos/tail/xm-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#6A906A"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/xm-virtual-airlines-ivao.webp",
@@ -15546,8 +15546,8 @@
         "tail": {
           "png": "logos/tail/xu-badgers-ivao.png",
           "svg": "logos/tail/xu-badgers-ivao.svg",
-          "kind": "generated",
-          "fill": "#618B8E"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/xu-badgers-ivao.webp",
@@ -15603,8 +15603,8 @@
         "tail": {
           "png": "logos/tail/zirve-virtual-airlines-ivao.png",
           "svg": "logos/tail/zirve-virtual-airlines-ivao.svg",
-          "kind": "generated",
-          "fill": "#F13C00"
+          "kind": "original",
+          "fill": null
         },
         "thumb": {
           "full": "logos/thumb/zirve-virtual-airlines-ivao.webp",

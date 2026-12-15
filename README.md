@@ -4,7 +4,7 @@
 
 ![Flyt Wingsuit: tail logos of Emirates, LATAM, Lufthansa, Qantas, KLM, Turkish Airlines, Delta, Japan Airlines and British Airways](https://wingsuit.flyt.com.br/catalog/brand/og-image.png)
 
-- 🔎 **Browse and download:** [wingsuit.flyt.com.br](https://wingsuit.flyt.com.br)- 📖 **Full guide:** [wingsuit.flyt.com.br/examples](https://wingsuit.flyt.com.br/examples/)- 🐞 **Wrong logo or code?** [Open an issue](https://github.com/leonardomoreira/flyt-wingsuit/issues)
+- 🔎 **Browse and download:** [wingsuit.flyt.com.br](https://wingsuit.flyt.com.br)- 📖 **Full guide:** [wingsuit.flyt.com.br/examples](https://wingsuit.flyt.com.br/examples/)- 🐞 **Wrong logo or code?** [Open an issue](https://github.com/leonardomoreira/flyt-wingsuit/issues) or write to [hello@flyt.com.br](mailto:hello@flyt.com.br)
 
 ## What do you want to do?
 
@@ -29,15 +29,30 @@ Each entry has three versions:
 npm install flyt-wingsuit
 ```
 
-ES module with TypeScript types (`require` also works on Node 20.19+ and 22.12+). The package is big (about 300 MB, almost all logos): only the files your pages show are downloaded by your visitors.
+Also `yarn add`, `pnpm add` or `bun add`. ES module with TypeScript types (`require` also works on Node 20.19+ and 22.12+).
+
+### The packages
+
+`flyt-wingsuit` brings everything: it installs the three logo packages with it, at the same version.
+
+| Package | What is in it | Size |
+| --- | --- | --- |
+| `flyt-wingsuit` | The JavaScript API, the `<airline-logo>` tag, the CSS classes and the data | 11 MB |
+| `flyt-wingsuit-tail` | `logos/tail/`: every tail, SVG and PNG | 47 MB |
+| `flyt-wingsuit-symbol` | `logos/symbol/`: every symbol, SVG and PNG | 91 MB |
+| `flyt-wingsuit-logo` | `logos/full/`: every full logo, SVG and PNG | 113 MB |
+
+Only want the image files of one version? Install just that package, for example `npm install flyt-wingsuit-tail`. Your visitors only download the files your pages show.
 
 ### CDN (no install)
 
 ```html
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flyt-wingsuit@1/css/flyt-wingsuit.min.css">
 <script type="module" src="https://cdn.jsdelivr.net/npm/flyt-wingsuit@1/flyt-wingsuit.js"></script>
-<img src="https://cdn.jsdelivr.net/npm/flyt-wingsuit@1/logos/tail/jetstar-jst.svg" alt="Jetstar" height="48">
+<img src="https://cdn.jsdelivr.net/npm/flyt-wingsuit-tail@1/logos/tail/jetstar-jst.svg" alt="Jetstar" height="48">
 ```
+
+The stylesheet and the tag load the images from the logo packages on the same CDN. A single image comes from its own package: `flyt-wingsuit-tail`, `flyt-wingsuit-symbol` or `flyt-wingsuit-logo`.
 
 ## CSS classes
 
@@ -95,11 +110,11 @@ findAirline('Jetstar');     // by name (case and accents ignored)
 logoUrl('JQ');                                      // URL of the tail
 logoUrl('JQ', { variant: 'symbol' });               // the symbol
 logoUrl('JQ', { variant: 'logo', format: 'png' });  // the full logo as PNG
-logoPath('JQ');                                     // 'logos/tail/jetstar-jst.svg'
+logoPath('JQ');                                     // 'logos/tail/jetstar-jst.svg' (in flyt-wingsuit-tail)
 findAll('AR');                                      // every airline that has used the code AR
 ```
 
-Also exported: the lists `airlines`, `featured` (the main airlines), `organizations` (manufacturers, air forces…) and `virtualAirlines`. Types: [index.d.ts](index.d.ts).
+Also exported: the lists `airlines`, `featured` (the main airlines), `organizations` (manufacturers, air forces…) and `virtualAirlines`, and `PACKAGES` (the package of each version). Types: [index.d.ts](index.d.ts).
 
 In React:
 
@@ -114,22 +129,37 @@ export function AirlineTail({ code, size = 32 }) {
 
 ### With Vite, webpack and other bundlers
 
-Bundlers move the code away from the images. Copy the `logos/` folder to your public folder and tell the package where it is (the `<airline-logo>` tag uses the same setting, or its own `base` attribute):
+Bundlers move the code away from the images. Copy the `logos/` folder of each logo package into one folder of your public files (they do not overlap: together they make `logos/tail`, `logos/symbol` and `logos/full`) and tell the package where it is. The `<airline-logo>` tag uses the same setting, or its own `base` attribute.
+
+```
+mkdir -p public/flyt-wingsuit
+cp -r node_modules/flyt-wingsuit-*/logos public/flyt-wingsuit/
+```
+
+With pnpm, add the logo packages to your own dependencies so they sit at the top of `node_modules`: `pnpm add flyt-wingsuit flyt-wingsuit-tail flyt-wingsuit-symbol flyt-wingsuit-logo` (keep them at the same version).
 
 ```js
 import { setBase } from 'flyt-wingsuit';
 setBase('/flyt-wingsuit/');   // the folder that has logos/ inside
 ```
 
-Straight from `node_modules` or the CDN, nothing to set. In Node, `logoUrl()` gives a `file://` URL.
+Straight from `node_modules` or the CDN, nothing to set: each image is found in its package, next to `flyt-wingsuit`. In Node, `logoUrl()` gives a `file://` URL. Copying the packages yourself? Keep the four folders side by side, with their names, and nothing needs setting either.
 
 ## Image files
 
-Every file is at `logos/<tail|symbol|full>/<name>.<svg|png>`:
+Every file is at `logos/<tail|symbol|full>/<name>.<svg|png>`, in its package:
+
+| Version | Package | File |
+| --- | --- | --- |
+| `tail` | `flyt-wingsuit-tail` | `logos/tail/<name>.svg` |
+| `symbol` | `flyt-wingsuit-symbol` | `logos/symbol/<name>.svg` |
+| `logo` | `flyt-wingsuit-logo` | `logos/full/<name>.svg` |
 
 ```html
-<img src="logos/tail/jetstar-jst.svg" alt="Jetstar" height="48">
+<img src="node_modules/flyt-wingsuit-tail/logos/tail/jetstar-jst.svg" alt="Jetstar" height="48">
 ```
+
+With a bundler, import the file: `import tail from 'flyt-wingsuit-tail/logos/tail/jetstar-jst.svg'` (with pnpm, add `flyt-wingsuit-tail` to your own dependencies first: pnpm only lets a project import its direct dependencies).
 
 Find the name in the [catalogue](https://wingsuit.flyt.com.br), or from a code in [data/by-iata.json](data/by-iata.json) and [data/by-icao.json](data/by-icao.json).
 ## Good to know
@@ -137,7 +167,7 @@ Find the name in the [catalogue](https://wingsuit.flyt.com.br), or from a code i
 - **Shared codes.** Airlines reuse IATA codes over the years, and some ICAO codes are shared. A code always gives the **active airline that has a logo**; `findAll(code)` lists them all.
 - **Virtual airlines** often copy a real airline's code, so they are never found by code: use their name.
 - **No SVG?** A few logos exist only as PNG: their `svg` is `null`, and `format: 'auto'` picks the PNG.
-- **Tails.** Some tails are the real livery (`tail.kind: "curated"`); the others are a fin in the brand colour with the symbol on it (`"generated"`).
+- **Tails.** A real livery sets `realTail` to true. Virtual airlines can share that livery or have a design based on their own branding (`originalTail` is true). When both flags are false, an airline uses a logo on a fin in the brand colour.
 
 ## Data
 
@@ -167,11 +197,15 @@ One airline:
 }
 ```
 
+The `logo` paths are inside the logo packages (`logos/full/…` in `flyt-wingsuit-logo`, and so on), and also on the [site](https://wingsuit.flyt.com.br) at the same path.
+
 `featured` marks the main airlines: the flag carrier and largest airlines of each country, the largest in the world, and every active member of Star Alliance, oneworld and SkyTeam. Airlines without a logo are left out. The numbers of this version are in the `stats` field at the top of `data/airlines.json`.
 
 ## Licence and trademarks
 
 - **Code and data:** MIT. The data comes from Wikidata (CC0), Wikipedia (CC BY-SA), OpenFlights (ODbL) and IVAO.
 - **Logos:** they are trademarks of their owners, here only to identify them. This project gives no licence to use them: check each owner's brand guidelines before commercial use. See [LICENSE](LICENSE).
+- **Not affiliated:** Flyt Wingsuit is not affiliated with, sponsored or endorsed by any airline or other organisation it shows.
+- **Brand owners:** to have a logo removed or corrected, write to [hello@flyt.com.br](mailto:hello@flyt.com.br) or [open an issue](https://github.com/leonardomoreira/flyt-wingsuit/issues). Requests are handled promptly.
 - Image files carry no metadata (no text, dates, EXIF/XMP or editor data).
 - The website fonts (Plus Jakarta Sans, JetBrains Mono) are OFL.

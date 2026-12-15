@@ -1,0 +1,41 @@
+Flyt Wingsuit is made of two kinds of material, which are licensed differently.
+
+1. Code and compiled data
+   The source code (index.js, index.d.ts, flyt-wingsuit.js, lib/, css/ and the catalogue site:
+   index.html, catalog/, examples/) and the compiled airline data (data/) are licensed under the
+   MIT License below. The data is compiled from Wikidata (CC0), Wikipedia infoboxes (CC BY-SA),
+   OpenFlights (ODbL) and IVAO; those sources keep their own terms. The fonts in catalog/fonts are
+   licensed under the SIL Open Font License; their licence files are in the same folder.
+
+2. Logos
+   The logos, symbols and tail designs (the files in logos/ and any copies of them) are NOT
+   licensed under the MIT License or any other licence by this project. They are trademarks and,
+   where applicable, copyrighted works of their respective owners, included only to identify the
+   airlines and other organisations. Check the owner's brand guidelines before using a logo,
+   especially in a commercial product.
+
+   Flyt Wingsuit is not affiliated with, sponsored or endorsed by any airline or other
+   organisation it shows. Brand owners who want a logo removed or corrected can write to
+   hello@flyt.com.br.
+
+MIT License
+
+Copyright (c) 2026 FLYT
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

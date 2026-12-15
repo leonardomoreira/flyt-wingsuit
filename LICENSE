@@ -1,7 +1,7 @@
 Flyt Wingsuit is made of two kinds of material, which are licensed differently.
 
 1. Code and compiled data
-   The source code (index.js, index.d.ts, airline-logo.js, lib/, css/ and the catalogue site:
+   The source code (index.js, index.d.ts, flyt-wingsuit.js, lib/, css/ and the catalogue site:
    index.html, catalog/, examples/) and the compiled airline data (data/) are licensed under the
    MIT License below. The data is compiled from Wikidata (CC0), Wikipedia infoboxes (CC BY-SA),
    OpenFlights (ODbL) and IVAO; those sources keep their own terms. The fonts in catalog/fonts are
@@ -13,6 +13,10 @@ Flyt Wingsuit is made of two kinds of material, which are licensed differently.
    where applicable, copyrighted works of their respective owners, included only to identify the
    airlines and other organisations. Check the owner's brand guidelines before using a logo,
    especially in a commercial product.
+
+   Flyt Wingsuit is not affiliated with, sponsored or endorsed by any airline or other
+   organisation it shows. Brand owners who want a logo removed or corrected can write to
+   hello@flyt.com.br.
 
 MIT License
 

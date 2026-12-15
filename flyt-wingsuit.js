@@ -7,8 +7,8 @@
 //
 // Attributes: code (IATA, ICAO, slug or name) · variant (tail | symbol | logo; default: tail for airlines, logo otherwise)
 //             size (height: px number or any CSS length) · format (auto | svg | png) · alt
-//             base (where the package files are served; default: setBase() value, else this file's folder)
-import { findAirline, logoUrl, getBase } from './index.js';
+//             base (a folder that has logos/ inside; default: the setBase() value, else each variant's package)
+import { findAirline, logoUrl, onBaseChange } from './index.js';
 
 class AirlineLogo extends HTMLElement {
   static get observedAttributes() { return ['code', 'variant', 'size', 'format', 'alt', 'base']; }
@@ -20,7 +20,7 @@ class AirlineLogo extends HTMLElement {
     const size = this.getAttribute('size') || '1em';
     const height = /^\d+(\.\d+)?$/.test(size) ? size + 'px' : size;
     const airline = findAirline(code);
-    const url = logoUrl(code, { variant: this.getAttribute('variant') || undefined, format: this.getAttribute('format') || 'auto', base: this.getAttribute('base') || getBase() });
+    const url = logoUrl(code, { variant: this.getAttribute('variant') || undefined, format: this.getAttribute('format') || 'auto', base: this.getAttribute('base') || undefined });
     this.toggleAttribute('missing', !url);
     if (!url) {
       // unknown or without a logo: the code itself on a neutral plate
@@ -40,5 +40,9 @@ class AirlineLogo extends HTMLElement {
     if (airline.color) this.style.setProperty('--al-color', airline.color);
   }
 }
-if (!customElements.get('airline-logo')) customElements.define('airline-logo', AirlineLogo);
+if (!customElements.get('airline-logo')) {
+  customElements.define('airline-logo', AirlineLogo);
+  // setBase() called after the tags were drawn (a script that runs later): draw them again from the new place
+  onBaseChange(() => { for (const el of document.querySelectorAll('airline-logo')) if (el instanceof AirlineLogo) el.render(); });
+}
 export { AirlineLogo };

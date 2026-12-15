@@ -27,8 +27,10 @@ export interface Airline {
   readonly light: boolean;
   /** symbol is the brand's real icon (otherwise the full logo fitted to a square) */
   readonly realSymbol: boolean;
-  /** tail is the real livery (otherwise generated from the logo in the brand colour) */
+  /** The tail depicts a real airline livery. */
   readonly realTail: boolean;
+  /** This virtual airline has its own original design. */
+  readonly originalTail: boolean;
   /** Which variants exist as SVG; the others are PNG only */
   readonly svg: { readonly logo: boolean; readonly symbol: boolean; readonly tail: boolean };
 }
@@ -40,6 +42,8 @@ export interface LogoOptions {
 
 export const generated: string;
 export const VARIANTS: readonly Variant[];
+/** The npm package that holds each variant's files: flyt-wingsuit-tail, flyt-wingsuit-symbol, flyt-wingsuit-logo. */
+export const PACKAGES: Readonly<Record<Variant, string>>;
 export const airlines: readonly Airline[];
 /** The featured airlines: the main airlines of every country, the largest in the world and every active member of Star Alliance, oneworld and SkyTeam. */
 export const featured: readonly Airline[];
@@ -53,8 +57,18 @@ export const virtualAirlines: readonly VirtualAirline[];
 export function findAirline(query: string | Airline): Airline | null;
 export const find: typeof findAirline;
 export function findAll(code: string): Airline[];
+/** Path of the file inside its package (see PACKAGES), e.g. 'logos/tail/jetstar-jst.svg'. */
 export function logoPath(query: string | Airline, options?: LogoOptions): string | null;
-/** Where logoUrl() and <airline-logo> load files from. No argument restores the default (the package folder). */
+/**
+ * Serve every logo from one folder that has logos/ inside (logos/tail, logos/symbol, logos/full).
+ * No argument goes back to the default: each variant from its own package, next to this one.
+ */
 export function setBase(url?: string): void;
-export function getBase(): string;
+/** Call fn(base) whenever setBase() changes the base. Returns a function that stops it. */
+export function onBaseChange(fn: (base: string | null) => void): () => void;
+/** The folder set with setBase(), or null when each variant comes from its own package. */
+export function getBase(): string | null;
+/** The default folder of a package next to this module (same parent; on a CDN, the same version). */
+export function packageBase(name: string, moduleUrl?: string): string;
+/** Full URL of a logo file. `base`: a folder that has logos/ inside (overrides setBase()). */
 export function logoUrl(query: string | Airline, options?: LogoOptions & { base?: string }): string | null;

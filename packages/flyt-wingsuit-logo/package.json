@@ -1,0 +1,35 @@
+{
+  "name": "flyt-wingsuit-logo",
+  "version": "1.1.0",
+  "description": "Flyt Wingsuit: the full logos of every airline and aviation brand, as SVG and PNG (logos/full/<name>.svg|png). Installed with flyt-wingsuit, which finds them by IATA/ICAO code.",
+  "keywords": [
+    "airline",
+    "airlines",
+    "aviation",
+    "logos",
+    "icons",
+    "svg",
+    "png",
+    "logo"
+  ],
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "Flyt (https://flyt.com.br)",
+  "homepage": "https://wingsuit.flyt.com.br",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leonardomoreira/flyt-wingsuit.git",
+    "directory": "packages/flyt-wingsuit-logo"
+  },
+  "bugs": {
+    "url": "https://github.com/leonardomoreira/flyt-wingsuit/issues"
+  },
+  "exports": {
+    "./logos/*": "./logos/*",
+    "./package.json": "./package.json"
+  },
+  "sideEffects": false,
+  "files": [
+    "logos/",
+    "LICENSE"
+  ]
+}

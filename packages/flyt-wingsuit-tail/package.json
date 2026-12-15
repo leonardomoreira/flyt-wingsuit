@@ -1,0 +1,35 @@
+{
+  "name": "flyt-wingsuit-tail",
+  "version": "1.1.0",
+  "description": "Flyt Wingsuit: the tail fins of every airline and virtual airline, as SVG and PNG (logos/tail/<name>.svg|png). Installed with flyt-wingsuit, which finds them by IATA/ICAO code.",
+  "keywords": [
+    "airline",
+    "airlines",
+    "aviation",
+    "logos",
+    "icons",
+    "svg",
+    "png",
+    "tail"
+  ],
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "Flyt (https://flyt.com.br)",
+  "homepage": "https://wingsuit.flyt.com.br",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leonardomoreira/flyt-wingsuit.git",
+    "directory": "packages/flyt-wingsuit-tail"
+  },
+  "bugs": {
+    "url": "https://github.com/leonardomoreira/flyt-wingsuit/issues"
+  },
+  "exports": {
+    "./logos/*": "./logos/*",
+    "./package.json": "./package.json"
+  },
+  "sideEffects": false,
+  "files": [
+    "logos/",
+    "LICENSE"
+  ]
+}
