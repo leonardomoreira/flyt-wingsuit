@@ -1,6 +1,6 @@
 {
   "name": "flyt-wingsuit",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "description": "Flyt Wingsuit: every airline logo as an icon pack. Tail, symbol and full logo in SVG/PNG for airlines, virtual airlines, manufacturers, air forces and more, with CSS classes, a JS API, a web component and IATA/ICAO data.",
   "keywords": [
     "air force",
@@ -22,6 +22,9 @@
   "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "main": "index.js",
+  "bin": {
+    "flyt-wingsuit": "bin/flyt-wingsuit.js"
+  },
   "module": "index.js",
   "types": "index.d.ts",
   "style": "css/flyt-wingsuit.min.css",
@@ -49,6 +52,7 @@
     "index.js",
     "index.d.ts",
     "flyt-wingsuit.js",
+    "bin/",
     "lib/",
     "css/",
     "data/airlines.json",
@@ -73,8 +77,8 @@
   },
   "author": "Flyt (https://flyt.com.br)",
   "dependencies": {
-    "flyt-wingsuit-tail": "1.1.1",
-    "flyt-wingsuit-symbol": "1.1.1",
-    "flyt-wingsuit-logo": "1.1.1"
+    "flyt-wingsuit-tail": "1.2.0",
+    "flyt-wingsuit-symbol": "1.2.0",
+    "flyt-wingsuit-logo": "1.2.0"
   }
 }

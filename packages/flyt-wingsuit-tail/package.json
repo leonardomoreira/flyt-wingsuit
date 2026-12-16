@@ -1,6 +1,6 @@
 {
   "name": "flyt-wingsuit-tail",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "description": "Flyt Wingsuit: the tail fins of every airline and virtual airline, as SVG and PNG (logos/tail/<name>.svg|png). Installed with flyt-wingsuit, which finds them by IATA/ICAO code.",
   "keywords": [
     "airline",
