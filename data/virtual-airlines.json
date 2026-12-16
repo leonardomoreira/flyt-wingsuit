@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-16",
   "count": {
-    "IVAO": 279
+    "IVAO": 278
   },
   "note": "Virtual airlines of flight-simulation networks. Their codes are not unique (many copy a real airline), so they are not in the code indexes.",
   "airlines": [
@@ -27,7 +27,6 @@
         "tail": {
           "png": "logos/tail/27th-squadron-ivao.png",
           "svg": "logos/tail/27th-squadron-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -95,7 +94,6 @@
         "tail": {
           "png": "logos/tail/aer-lingus-virtual-airline-alva-ivao.png",
           "svg": "logos/tail/aer-lingus-virtual-airline-alva-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -147,7 +145,6 @@
         "tail": {
           "png": "logos/tail/aeritalia-cargo-virtual-ivao.png",
           "svg": "logos/tail/aeritalia-cargo-virtual-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -199,7 +196,6 @@
         "tail": {
           "png": "logos/tail/aero-consorcio-de-venezuela-ivao.png",
           "svg": "logos/tail/aero-consorcio-de-venezuela-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -208,41 +204,23 @@
           "tail": "logos/thumb/aero-consorcio-de-venezuela-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 2.1,
+        "aspect": 2.931,
         "colors": [
           {
-            "hex": "#036580",
+            "hex": "#005C7D",
             "name": "SteelBlue",
-            "share": 0.48
+            "share": 0.72
           },
           {
-            "hex": "#061434",
+            "hex": "#08101D",
             "name": "Black",
-            "share": 0.18
-          },
-          {
-            "hex": "#054151",
-            "name": "DarkSlateGray",
-            "share": 0.08
-          },
-          {
-            "hex": "#000211",
-            "name": "Black",
-            "share": 0.04
-          },
-          {
-            "hex": "#E2EDF1",
-            "name": "AliceBlue",
-            "share": 0.13,
-            "neutral": true
+            "share": 0.28
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -267,7 +245,6 @@
         "tail": {
           "png": "logos/tail/aero-dreams-ivao.png",
           "svg": "logos/tail/aero-dreams-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -314,7 +291,6 @@
         "tail": {
           "png": "logos/tail/aerobrasil-ivao.png",
           "svg": "logos/tail/aerobrasil-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -323,27 +299,22 @@
           "tail": "logos/thumb/aerobrasil-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 3.571,
+        "aspect": 3.539,
         "colors": [
           {
-            "hex": "#01034F",
+            "hex": "#010353",
             "name": "MidnightBlue",
-            "share": 0.52
+            "share": 0.69
           },
           {
-            "hex": "#FFCD3D",
+            "hex": "#FFCE41",
             "name": "GoldenRod",
-            "share": 0.17
+            "share": 0.19
           },
           {
-            "hex": "#04053A",
-            "name": "MidnightBlue",
-            "share": 0.1
-          },
-          {
-            "hex": "#03813A",
+            "hex": "#008440",
             "name": "SeaGreen",
-            "share": 0.06
+            "share": 0.11
           }
         ],
         "light": false,
@@ -376,7 +347,6 @@
         "tail": {
           "png": "logos/tail/aerocaribbean-cargo-ivao.png",
           "svg": "logos/tail/aerocaribbean-cargo-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -385,35 +355,33 @@
           "tail": "logos/thumb/aerocaribbean-cargo-ivao-tail.webp"
         },
         "vector": false,
-        "aspect": 4.965,
+        "aspect": 1.734,
         "colors": [
           {
-            "hex": "#FECB01",
+            "hex": "#FFCB00",
             "name": "Gold",
-            "share": 0.21
+            "share": 0.28
           },
           {
-            "hex": "#00B9FF",
-            "name": "DeepSkyBlue",
-            "share": 0.16
-          },
-          {
-            "hex": "#005299",
+            "hex": "#00529A",
             "name": "DarkSlateBlue",
+            "share": 0.19
+          },
+          {
+            "hex": "#008DE2",
+            "name": "CornflowerBlue",
             "share": 0.14
           },
           {
-            "hex": "#00027C",
-            "name": "Navy",
-            "share": 0.12
+            "hex": "#FF5D00",
+            "name": "OrangeRed",
+            "share": 0.11
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "bg_removed"
-        ]
+        "flags": []
       }
     },
     {
@@ -438,7 +406,6 @@
         "tail": {
           "png": "logos/tail/aerocaribbean-virtual-ivao.png",
           "svg": "logos/tail/aerocaribbean-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -495,7 +462,6 @@
         "tail": {
           "png": "logos/tail/aerocolombia-ivao.png",
           "svg": "logos/tail/aerocolombia-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -552,12 +518,11 @@
         "symbol": {
           "png": "logos/symbol/aerolegado-esp-ivao.png",
           "svg": "logos/symbol/aerolegado-esp-ivao.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": {
           "png": "logos/tail/aerolegado-esp-ivao.png",
           "svg": "logos/tail/aerolegado-esp-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -566,22 +531,32 @@
           "tail": "logos/thumb/aerolegado-esp-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 3.701,
+        "aspect": 6.874,
         "colors": [
           {
-            "hex": "#003E83",
+            "hex": "#0C2854",
             "name": "DarkSlateBlue",
-            "share": 0.68
+            "share": 0.57
           },
           {
-            "hex": "#FBA901",
+            "hex": "#D01A1C",
+            "name": "FireBrick",
+            "share": 0.29
+          },
+          {
+            "hex": "#FEB704",
             "name": "Orange",
-            "share": 0.17
+            "share": 0.11
           },
           {
-            "hex": "#F47701",
-            "name": "DarkOrange",
-            "share": 0.14
+            "hex": "#F21316",
+            "name": "Red",
+            "share": 0.39
+          },
+          {
+            "hex": "#FF6C00",
+            "name": "OrangeRed",
+            "share": 0.06
           }
         ],
         "light": false,
@@ -614,7 +589,6 @@
         "tail": {
           "png": "logos/tail/aerolineas-argentinas-ivao.png",
           "svg": "logos/tail/aerolineas-argentinas-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -672,7 +646,6 @@
         "tail": {
           "png": "logos/tail/aerolink-ivao.png",
           "svg": "logos/tail/aerolink-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -729,7 +702,6 @@
         "tail": {
           "png": "logos/tail/aeromexico-ivao.png",
           "svg": "logos/tail/aeromexico-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -738,12 +710,17 @@
           "tail": "logos/thumb/aeromexico-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 4.303,
+        "aspect": 5.091,
         "colors": [
           {
-            "hex": "#00285B",
+            "hex": "#031A42",
             "name": "DarkSlateBlue",
-            "share": 1
+            "share": 0.93
+          },
+          {
+            "hex": "#FF007B",
+            "name": "DeepPink",
+            "share": 0.06
           }
         ],
         "light": false,
@@ -776,7 +753,6 @@
         "tail": {
           "png": "logos/tail/aeronaves-tsm-va-ivao.png",
           "svg": "logos/tail/aeronaves-tsm-va-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -823,7 +799,6 @@
         "tail": {
           "png": "logos/tail/aeroperu-ivao.png",
           "svg": "logos/tail/aeroperu-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -885,7 +860,6 @@
         "tail": {
           "png": "logos/tail/aeroplano-the-african-flyer-ivao.png",
           "svg": "logos/tail/aeroplano-the-african-flyer-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -939,7 +913,6 @@
         "tail": {
           "png": "logos/tail/aeropostal-virtual-ivao.png",
           "svg": "logos/tail/aeropostal-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -996,7 +969,6 @@
         "tail": {
           "png": "logos/tail/aerosachs-ivao.png",
           "svg": "logos/tail/aerosachs-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -1054,7 +1026,6 @@
         "tail": {
           "png": "logos/tail/aeroservice-ivao.png",
           "svg": "logos/tail/aeroservice-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -1116,7 +1087,6 @@
         "tail": {
           "png": "logos/tail/aerosky-virtual-ivao.png",
           "svg": "logos/tail/aerosky-virtual-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -1159,12 +1129,11 @@
         "symbol": {
           "png": "logos/symbol/aerowing-ivao.png",
           "svg": "logos/symbol/aerowing-ivao.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": {
           "png": "logos/tail/aerowing-ivao.png",
           "svg": "logos/tail/aerowing-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -1173,20 +1142,23 @@
           "tail": "logos/thumb/aerowing-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 4.022,
+        "aspect": 3.988,
         "colors": [
           {
-            "hex": "#1686C7",
+            "hex": "#0A2440",
+            "name": "Black",
+            "share": 0.55
+          },
+          {
+            "hex": "#1F74B5",
             "name": "SteelBlue",
-            "share": 0.4
+            "share": 0.45
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -1211,7 +1183,6 @@
         "tail": {
           "png": "logos/tail/aigle-azur-ivao.png",
           "svg": "logos/tail/aigle-azur-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -1263,7 +1234,6 @@
         "tail": {
           "png": "logos/tail/air-algerie-virtual-ivao.png",
           "svg": "logos/tail/air-algerie-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -1315,12 +1285,11 @@
         "symbol": {
           "png": "logos/symbol/air-avata-ivao.png",
           "svg": "logos/symbol/air-avata-ivao.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": {
           "png": "logos/tail/air-avata-ivao.png",
           "svg": "logos/tail/air-avata-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -1367,7 +1336,6 @@
         "tail": {
           "png": "logos/tail/air-bilbao-ivao.png",
           "svg": "logos/tail/air-bilbao-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -1419,7 +1387,6 @@
         "tail": {
           "png": "logos/tail/air-brixia-ivao.png",
           "svg": "logos/tail/air-brixia-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -1481,7 +1448,6 @@
         "tail": {
           "png": "logos/tail/air-canada-virtual-ivao.png",
           "svg": "logos/tail/air-canada-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -1533,7 +1499,6 @@
         "tail": {
           "png": "logos/tail/air-chilsung-ivao.png",
           "svg": "logos/tail/air-chilsung-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -1585,7 +1550,6 @@
         "tail": {
           "png": "logos/tail/air-corsica-virtuel-ivao.png",
           "svg": "logos/tail/air-corsica-virtuel-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -1637,7 +1601,6 @@
         "tail": {
           "png": "logos/tail/air-cuba-ivao.png",
           "svg": "logos/tail/air-cuba-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -1646,37 +1609,31 @@
           "tail": "logos/thumb/air-cuba-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 3.546,
+        "aspect": 4.139,
         "colors": [
           {
-            "hex": "#B82224",
-            "name": "FireBrick",
-            "share": 0.1
+            "hex": "#2364B3",
+            "name": "CornflowerBlue",
+            "share": 0.17
           },
           {
-            "hex": "#1D4482",
-            "name": "DarkSlateBlue",
-            "share": 0.09
+            "hex": "#CF132B",
+            "name": "Crimson",
+            "share": 0.15
           },
           {
-            "hex": "#7687AA",
-            "name": "LightSlateGray",
-            "share": 0.04
-          },
-          {
-            "hex": "#36669D",
-            "name": "SteelBlue",
-            "share": 0.04
-          },
-          {
-            "hex": "#CBD4F0",
+            "hex": "#93B3D9",
             "name": "LightSteelBlue",
-            "share": 0.13,
-            "neutral": true
+            "share": 0.05
+          },
+          {
+            "hex": "#5B8BC6",
+            "name": "SteelBlue",
+            "share": 0.02
           }
         ],
-        "light": false,
-        "symbol_light": false,
+        "light": true,
+        "symbol_light": true,
         "background": null,
         "flags": [
           "traced"
@@ -1700,12 +1657,11 @@
         "symbol": {
           "png": "logos/symbol/air-europa-ivao.png",
           "svg": "logos/symbol/air-europa-ivao.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": {
           "png": "logos/tail/air-europa-ivao.png",
           "svg": "logos/tail/air-europa-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -1752,7 +1708,6 @@
         "tail": {
           "png": "logos/tail/air-europe-ivao.png",
           "svg": "logos/tail/air-europe-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -1815,7 +1770,6 @@
         "tail": {
           "png": "logos/tail/air-hispania-ivao.png",
           "svg": "logos/tail/air-hispania-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -1824,25 +1778,20 @@
           "tail": "logos/thumb/air-hispania-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 4.63,
+        "aspect": 4.511,
         "colors": [
           {
-            "hex": "#C51318",
+            "hex": "#C41016",
             "name": "FireBrick",
-            "share": 0.26
+            "share": 0.51
           },
           {
-            "hex": "#045DA3",
-            "name": "SteelBlue",
-            "share": 0.19
+            "hex": "#00579C",
+            "name": "DarkSlateBlue",
+            "share": 0.39
           },
           {
-            "hex": "#3E89C1",
-            "name": "SteelBlue",
-            "share": 0.1
-          },
-          {
-            "hex": "#F0CD0F",
+            "hex": "#F0CC01",
             "name": "Gold",
             "share": 0.09
           }
@@ -1877,7 +1826,6 @@
         "tail": {
           "png": "logos/tail/air-lince-ivao.png",
           "svg": "logos/tail/air-lince-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -1919,12 +1867,11 @@
         "symbol": {
           "png": "logos/symbol/air-nevada-virtual-airlines-ivao.png",
           "svg": "logos/symbol/air-nevada-virtual-airlines-ivao.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": {
           "png": "logos/tail/air-nevada-virtual-airlines-ivao.png",
           "svg": "logos/tail/air-nevada-virtual-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -1933,35 +1880,18 @@
           "tail": "logos/thumb/air-nevada-virtual-airlines-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 6.545,
+        "aspect": 7.38,
         "colors": [
           {
-            "hex": "#055BAC",
-            "name": "DarkSlateBlue",
-            "share": 0.68
-          },
-          {
-            "hex": "#FFD606",
-            "name": "Gold",
-            "share": 0.13
-          },
-          {
-            "hex": "#4488C4",
+            "hex": "#115D91",
             "name": "SteelBlue",
-            "share": 0.09
-          },
-          {
-            "hex": "#EF1D23",
-            "name": "Red",
-            "share": 0.05
+            "share": 1
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -1986,7 +1916,6 @@
         "tail": {
           "png": "logos/tail/air-nubeiro-ivao.png",
           "svg": "logos/tail/air-nubeiro-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -2038,7 +1967,6 @@
         "tail": {
           "png": "logos/tail/air-sicilia-ivao.png",
           "svg": "logos/tail/air-sicilia-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -2095,7 +2023,6 @@
         "tail": {
           "png": "logos/tail/air-similan-ivao.png",
           "svg": "logos/tail/air-similan-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -2142,7 +2069,6 @@
         "tail": {
           "png": "logos/tail/air-spain-ivao.png",
           "svg": "logos/tail/air-spain-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -2204,7 +2130,6 @@
         "tail": {
           "png": "logos/tail/airfrance-virtuel-ivao.png",
           "svg": "logos/tail/airfrance-virtuel-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -2213,17 +2138,17 @@
           "tail": "logos/thumb/airfrance-virtuel-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 11.364,
+        "aspect": 4.436,
         "colors": [
           {
-            "hex": "#243073",
-            "name": "DarkSlateBlue",
-            "share": 0.89
+            "hex": "#1D2B4D",
+            "name": "DarkSlateGray",
+            "share": 0.69
           },
           {
-            "hex": "#EC232D",
-            "name": "Crimson",
-            "share": 0.11
+            "hex": "#A9171B",
+            "name": "FireBrick",
+            "share": 0.31
           }
         ],
         "light": false,
@@ -2256,7 +2181,6 @@
         "tail": {
           "png": "logos/tail/airmed-hub-ivao.png",
           "svg": "logos/tail/airmed-hub-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -2318,7 +2242,6 @@
         "tail": {
           "png": "logos/tail/airone-virtual-ivao.png",
           "svg": "logos/tail/airone-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -2370,7 +2293,6 @@
         "tail": {
           "png": "logos/tail/airtaxi-virtual-airline-ivao.png",
           "svg": "logos/tail/airtaxi-virtual-airline-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -2418,7 +2340,6 @@
         "tail": {
           "png": "logos/tail/al-andalus-airlines-ivao.png",
           "svg": "logos/tail/al-andalus-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -2480,7 +2401,6 @@
         "tail": {
           "png": "logos/tail/al-djazairiya-virtual-airlines-ivao.png",
           "svg": "logos/tail/al-djazairiya-virtual-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -2540,7 +2460,6 @@
         "tail": {
           "png": "logos/tail/alair-virtual-airlines-ivao.png",
           "svg": "logos/tail/alair-virtual-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -2592,7 +2511,6 @@
         "tail": {
           "png": "logos/tail/alitalia-team-virtual-ivao.png",
           "svg": "logos/tail/alitalia-team-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -2644,7 +2562,6 @@
         "tail": {
           "png": "logos/tail/alvand-airlines-ivao.png",
           "svg": "logos/tail/alvand-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -2706,7 +2623,6 @@
         "tail": {
           "png": "logos/tail/amelia-virtual-ivao.png",
           "svg": "logos/tail/amelia-virtual-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -2753,7 +2669,6 @@
         "tail": {
           "png": "logos/tail/anka-airlines-ivao.png",
           "svg": "logos/tail/anka-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -2821,7 +2736,6 @@
         "tail": {
           "png": "logos/tail/anyway-virtual-airlines-ivao.png",
           "svg": "logos/tail/anyway-virtual-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -2873,7 +2787,6 @@
         "tail": {
           "png": "logos/tail/anyways-airlines-ivao.png",
           "svg": "logos/tail/anyways-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -2930,7 +2843,6 @@
         "tail": {
           "png": "logos/tail/aquit-air-ivao.png",
           "svg": "logos/tail/aquit-air-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -2939,17 +2851,17 @@
           "tail": "logos/thumb/aquit-air-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 4.065,
+        "aspect": 4.108,
         "colors": [
           {
             "hex": "#7A1E2C",
             "name": "Brown",
-            "share": 0.56
+            "share": 0.57
           },
           {
             "hex": "#1F3A5F",
             "name": "DarkSlateGray",
-            "share": 0.44
+            "share": 0.43
           }
         ],
         "light": false,
@@ -2982,7 +2894,6 @@
         "tail": {
           "png": "logos/tail/arabia-airways-ivao.png",
           "svg": "logos/tail/arabia-airways-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -3034,7 +2945,6 @@
         "tail": {
           "png": "logos/tail/argentina-elite-pilots-ivao.png",
           "svg": "logos/tail/argentina-elite-pilots-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -3096,7 +3006,6 @@
         "tail": {
           "png": "logos/tail/aserca-airlines-ivao.png",
           "svg": "logos/tail/aserca-airlines-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -3159,7 +3068,6 @@
         "tail": {
           "png": "logos/tail/ati-virtual-airline-ivao.png",
           "svg": "logos/tail/ati-virtual-airline-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -3168,27 +3076,17 @@
           "tail": "logos/thumb/ati-virtual-airline-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 5.102,
+        "aspect": 4.912,
         "colors": [
           {
-            "hex": "#160F2D",
+            "hex": "#17102F",
             "name": "Black",
-            "share": 0.61
+            "share": 0.81
           },
           {
-            "hex": "#2293D2",
+            "hex": "#2595D3",
             "name": "SteelBlue",
-            "share": 0.14
-          },
-          {
-            "hex": "#3A3748",
-            "name": "DarkSlateGray",
-            "share": 0.06
-          },
-          {
-            "hex": "#8DC8E9",
-            "name": "SkyBlue",
-            "share": 0.06
+            "share": 0.19
           }
         ],
         "light": false,
@@ -3221,7 +3119,6 @@
         "tail": {
           "png": "logos/tail/atlasjet-ivao.png",
           "svg": "logos/tail/atlasjet-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -3268,7 +3165,6 @@
         "tail": {
           "png": "logos/tail/avensa-aerovias-venezolanas-s-a-ivao.png",
           "svg": "logos/tail/avensa-aerovias-venezolanas-s-a-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -3277,22 +3173,12 @@
           "tail": "logos/thumb/avensa-aerovias-venezolanas-s-a-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 8.403,
+        "aspect": 7.827,
         "colors": [
           {
-            "hex": "#01317C",
+            "hex": "#00317C",
             "name": "DarkSlateBlue",
-            "share": 0.83
-          },
-          {
-            "hex": "#40659F",
-            "name": "SteelBlue",
-            "share": 0.08
-          },
-          {
-            "hex": "#7B95BC",
-            "name": "SteelBlue",
-            "share": 0.07
+            "share": 1
           }
         ],
         "light": false,
@@ -3325,7 +3211,6 @@
         "tail": {
           "png": "logos/tail/avior-virtual-ivao.png",
           "svg": "logos/tail/avior-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -3378,7 +3263,6 @@
         "tail": {
           "png": "logos/tail/avt-club-virtual-ivao.png",
           "svg": "logos/tail/avt-club-virtual-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -3435,7 +3319,6 @@
         "tail": {
           "png": "logos/tail/axolojet-ivao.png",
           "svg": "logos/tail/axolojet-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -3487,7 +3370,6 @@
         "tail": {
           "png": "logos/tail/azul-virtual-ivao.png",
           "svg": "logos/tail/azul-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -3496,27 +3378,17 @@
           "tail": "logos/thumb/azul-virtual-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 3.745,
+        "aspect": 4.244,
         "colors": [
           {
-            "hex": "#0E2B58",
+            "hex": "#10346A",
             "name": "DarkSlateBlue",
-            "share": 0.71
+            "share": 0.72
           },
           {
-            "hex": "#15B2DF",
-            "name": "DeepSkyBlue",
-            "share": 0.06
-          },
-          {
-            "hex": "#71C7DC",
-            "name": "SkyBlue",
-            "share": 0.05
-          },
-          {
-            "hex": "#4B66AE",
-            "name": "CornflowerBlue",
-            "share": 0.04
+            "hex": "#2385BF",
+            "name": "SteelBlue",
+            "share": 0.28
           }
         ],
         "light": false,
@@ -3549,7 +3421,6 @@
         "tail": {
           "png": "logos/tail/bavaria-fluggesellschaft-ivao.png",
           "svg": "logos/tail/bavaria-fluggesellschaft-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -3597,7 +3468,6 @@
         "tail": {
           "png": "logos/tail/binter-virtual-ivao.png",
           "svg": "logos/tail/binter-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -3606,10 +3476,10 @@
           "tail": "logos/thumb/binter-virtual-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 3.788,
+        "aspect": 3.02,
         "colors": [
           {
-            "hex": "#3DAF29",
+            "hex": "#3EAF29",
             "name": "LimeGreen",
             "share": 1
           }
@@ -3644,7 +3514,6 @@
         "tail": {
           "png": "logos/tail/bluebirdva-ivao.png",
           "svg": "logos/tail/bluebirdva-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -3701,7 +3570,6 @@
         "tail": {
           "png": "logos/tail/bolivian-wings-ivao.png",
           "svg": "logos/tail/bolivian-wings-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -3710,22 +3578,17 @@
           "tail": "logos/thumb/bolivian-wings-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 2.212,
+        "aspect": 2.186,
         "colors": [
           {
-            "hex": "#416173",
-            "name": "DarkSlateGray",
-            "share": 0.46
+            "hex": "#426274",
+            "name": "SlateGray",
+            "share": 0.57
           },
           {
             "hex": "#F26015",
             "name": "OrangeRed",
-            "share": 0.41
-          },
-          {
-            "hex": "#062C45",
-            "name": "DarkSlateGray",
-            "share": 0.08
+            "share": 0.43
           }
         ],
         "light": false,
@@ -3758,7 +3621,6 @@
         "tail": {
           "png": "logos/tail/bom-sucesso-virtual-ivao.png",
           "svg": "logos/tail/bom-sucesso-virtual-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -3767,36 +3629,33 @@
           "tail": "logos/thumb/bom-sucesso-virtual-ivao-tail.webp"
         },
         "vector": false,
-        "aspect": 3.212,
+        "aspect": 1.108,
         "colors": [
           {
-            "hex": "#335566",
+            "hex": "#061A36",
+            "name": "Black",
+            "share": 0.52
+          },
+          {
+            "hex": "#5BABBC",
+            "name": "CadetBlue",
+            "share": 0.14
+          },
+          {
+            "hex": "#134B6C",
             "name": "DarkSlateGray",
-            "share": 0.15
+            "share": 0.08
           },
           {
-            "hex": "#998033",
-            "name": "Olive",
-            "share": 0.1
-          },
-          {
-            "hex": "#665566",
-            "name": "DimGray",
-            "share": 0.07
-          },
-          {
-            "hex": "#335599",
-            "name": "DarkSlateBlue",
-            "share": 0.07
+            "hex": "#346B84",
+            "name": "SlateGray",
+            "share": 0.05
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "low_res",
-          "bg_removed"
-        ]
+        "flags": []
       }
     },
     {
@@ -3821,7 +3680,6 @@
         "tail": {
           "png": "logos/tail/bravo-aviation-ivao.png",
           "svg": "logos/tail/bravo-aviation-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -3884,7 +3742,6 @@
         "tail": {
           "png": "logos/tail/brazilian-support-pilots-group-ivao.png",
           "svg": "logos/tail/brazilian-support-pilots-group-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -3946,7 +3803,6 @@
         "tail": {
           "png": "logos/tail/brazilian-virtual-coast-guard-ivao.png",
           "svg": "logos/tail/brazilian-virtual-coast-guard-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -4008,7 +3864,6 @@
         "tail": {
           "png": "logos/tail/breizh-air-ivao.png",
           "svg": "logos/tail/breizh-air-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -4061,7 +3916,6 @@
         "tail": {
           "png": "logos/tail/brisa-linhas-aereas-ivao.png",
           "svg": "logos/tail/brisa-linhas-aereas-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -4093,8 +3947,8 @@
             "share": 0.12
           }
         ],
-        "light": false,
-        "symbol_light": false,
+        "light": true,
+        "symbol_light": true,
         "background": null,
         "flags": [
           "traced"
@@ -4123,7 +3977,6 @@
         "tail": {
           "png": "logos/tail/bru-virtual-ivao.png",
           "svg": "logos/tail/bru-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -4170,7 +4023,6 @@
         "tail": {
           "png": "logos/tail/bursa-airlines-ivao.png",
           "svg": "logos/tail/bursa-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -4179,32 +4031,22 @@
           "tail": "logos/thumb/bursa-airlines-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 3.175,
+        "aspect": 3.931,
         "colors": [
           {
-            "hex": "#07734E",
-            "name": "SeaGreen",
-            "share": 0.25
+            "hex": "#00674F",
+            "name": "Teal",
+            "share": 0.72
           },
           {
-            "hex": "#054630",
+            "hex": "#003D2F",
             "name": "DarkSlateGray",
-            "share": 0.09
+            "share": 0.15
           },
           {
-            "hex": "#A4CFC1",
-            "name": "PowderBlue",
-            "share": 0.08
-          },
-          {
-            "hex": "#6AAD97",
-            "name": "CadetBlue",
-            "share": 0.07
-          },
-          {
-            "hex": "#BFC2C1",
-            "name": "Silver",
-            "share": 0.18,
+            "hex": "#949494",
+            "name": "Gray",
+            "share": 0.13,
             "neutral": true
           }
         ],
@@ -4238,7 +4080,6 @@
         "tail": {
           "png": "logos/tail/caravailes-ivao.png",
           "svg": "logos/tail/caravailes-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -4247,27 +4088,22 @@
           "tail": "logos/thumb/caravailes-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 3.003,
+        "aspect": 2.998,
         "colors": [
           {
-            "hex": "#9E0B0E",
+            "hex": "#9D090C",
             "name": "DarkRed",
-            "share": 0.37
+            "share": 0.48
           },
           {
-            "hex": "#023562",
+            "hex": "#003663",
             "name": "DarkSlateBlue",
-            "share": 0.34
+            "share": 0.45
           },
           {
-            "hex": "#3A6388",
+            "hex": "#0072BC",
             "name": "SteelBlue",
-            "share": 0.06
-          },
-          {
-            "hex": "#0472BD",
-            "name": "SteelBlue",
-            "share": 0.05
+            "share": 0.07
           }
         ],
         "light": false,
@@ -4295,12 +4131,11 @@
         "symbol": {
           "png": "logos/symbol/carcara-linhas-aereas-virtuais-ivao.png",
           "svg": "logos/symbol/carcara-linhas-aereas-virtuais-ivao.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": {
           "png": "logos/tail/carcara-linhas-aereas-virtuais-ivao.png",
           "svg": "logos/tail/carcara-linhas-aereas-virtuais-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -4309,16 +4144,21 @@
           "tail": "logos/thumb/carcara-linhas-aereas-virtuais-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 3.199,
+        "aspect": 3.066,
         "colors": [
           {
-            "hex": "#0D151F",
+            "hex": "#1D2833",
             "name": "Black",
-            "share": 0.72
+            "share": 0.64
           },
           {
-            "hex": "#18608C",
-            "name": "SteelBlue",
+            "hex": "#00A2E8",
+            "name": "DeepSkyBlue",
+            "share": 0.3
+          },
+          {
+            "hex": "#1DA2D1",
+            "name": "DeepSkyBlue",
             "share": 0.27
           }
         ],
@@ -4352,7 +4192,6 @@
         "tail": {
           "png": "logos/tail/caucasus-flying-club-ivao.png",
           "svg": "logos/tail/caucasus-flying-club-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -4400,7 +4239,6 @@
         "tail": {
           "png": "logos/tail/challenge-air-cargo-ivao.png",
           "svg": "logos/tail/challenge-air-cargo-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -4457,7 +4295,6 @@
         "tail": {
           "png": "logos/tail/china-airlines-virtual-ivao.png",
           "svg": "logos/tail/china-airlines-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -4519,7 +4356,6 @@
         "tail": {
           "png": "logos/tail/climb-virtual-airlines-ivao.png",
           "svg": "logos/tail/climb-virtual-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -4528,22 +4364,17 @@
           "tail": "logos/thumb/climb-virtual-airlines-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 2.519,
+        "aspect": 2.542,
         "colors": [
           {
-            "hex": "#058383",
+            "hex": "#018383",
             "name": "Teal",
-            "share": 0.76
+            "share": 0.88
           },
           {
-            "hex": "#65BCBA",
-            "name": "LightSeaGreen",
-            "share": 0.11
-          },
-          {
-            "hex": "#AAD5DD",
+            "hex": "#A6CDDD",
             "name": "LightBlue",
-            "share": 0.08
+            "share": 0.09
           }
         ],
         "light": false,
@@ -4576,7 +4407,6 @@
         "tail": {
           "png": "logos/tail/cloudsky-airways-ivao.png",
           "svg": "logos/tail/cloudsky-airways-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -4634,7 +4464,6 @@
         "tail": {
           "png": "logos/tail/coljet-ivao.png",
           "svg": "logos/tail/coljet-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -4687,7 +4516,6 @@
         "tail": {
           "png": "logos/tail/condor-ivao.png",
           "svg": "logos/tail/condor-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -4735,7 +4563,6 @@
         "tail": {
           "png": "logos/tail/continental-airlines-virtual-ivao.png",
           "svg": "logos/tail/continental-airlines-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -4803,7 +4630,6 @@
         "tail": {
           "png": "logos/tail/conviasa-ivao.png",
           "svg": "logos/tail/conviasa-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -4850,7 +4676,6 @@
         "tail": {
           "png": "logos/tail/cow-ivao.png",
           "svg": "logos/tail/cow-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -4902,7 +4727,6 @@
         "tail": {
           "png": "logos/tail/croatia-airlines-ivao.png",
           "svg": "logos/tail/croatia-airlines-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -4954,7 +4778,6 @@
         "tail": {
           "png": "logos/tail/cruzeiro-do-sul-virtual-ivao.png",
           "svg": "logos/tail/cruzeiro-do-sul-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -5006,7 +4829,6 @@
         "tail": {
           "png": "logos/tail/cubana-de-aviacion-ivao.png",
           "svg": "logos/tail/cubana-de-aviacion-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -5058,7 +4880,6 @@
         "tail": {
           "png": "logos/tail/cvairline-ivao.png",
           "svg": "logos/tail/cvairline-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -5124,7 +4945,6 @@
         "tail": {
           "png": "logos/tail/cyprus-airways-virtual-ivao.png",
           "svg": "logos/tail/cyprus-airways-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -5181,7 +5001,6 @@
         "tail": {
           "png": "logos/tail/dhalion-air-va-ivao.png",
           "svg": "logos/tail/dhalion-air-va-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -5238,7 +5057,6 @@
         "tail": {
           "png": "logos/tail/domestic-airlines-ivao.png",
           "svg": "logos/tail/domestic-airlines-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -5288,7 +5106,6 @@
         "tail": {
           "png": "logos/tail/dreamsky-virtual-airlines-ivao.png",
           "svg": "logos/tail/dreamsky-virtual-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -5297,18 +5114,22 @@
           "tail": "logos/thumb/dreamsky-virtual-airlines-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 3.378,
+        "aspect": 3.07,
         "colors": [
           {
-            "hex": "#FDE14F",
-            "name": "Gold",
-            "share": 0.09
+            "hex": "#001740",
+            "name": "DarkSlateBlue",
+            "share": 0.44
           },
           {
-            "hex": "#828282",
-            "name": "Gray",
-            "share": 0.46,
-            "neutral": true
+            "hex": "#0080E3",
+            "name": "DodgerBlue",
+            "share": 0.41
+          },
+          {
+            "hex": "#FDA908",
+            "name": "Orange",
+            "share": 0.13
           }
         ],
         "light": false,
@@ -5341,7 +5162,6 @@
         "tail": {
           "png": "logos/tail/dynamic-virtual-ivao.png",
           "svg": "logos/tail/dynamic-virtual-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -5401,7 +5221,6 @@
         "tail": {
           "png": "logos/tail/ecofly-virtual-airlines-ivao.png",
           "svg": "logos/tail/ecofly-virtual-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -5415,22 +5234,22 @@
           {
             "hex": "#FEF401",
             "name": "Yellow",
-            "share": 0.1
+            "share": 0.11
           },
           {
             "hex": "#027402",
             "name": "Green",
-            "share": 0.08
+            "share": 0.1
           },
           {
             "hex": "#53D402",
             "name": "LimeGreen",
-            "share": 0.07
+            "share": 0.08
           },
           {
             "hex": "#012B01",
             "name": "DarkOliveGreen",
-            "share": 0.04
+            "share": 0.06
           }
         ],
         "light": false,
@@ -5463,7 +5282,6 @@
         "tail": {
           "png": "logos/tail/ejercito-del-aire-virtual-ivao.png",
           "svg": "logos/tail/ejercito-del-aire-virtual-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -5515,7 +5333,6 @@
         "tail": {
           "png": "logos/tail/emirates-ivao.png",
           "svg": "logos/tail/emirates-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -5562,7 +5379,6 @@
         "tail": {
           "png": "logos/tail/enter-air-ivao.png",
           "svg": "logos/tail/enter-air-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -5609,7 +5425,6 @@
         "tail": {
           "png": "logos/tail/etihad-airways-virtual-ivao.png",
           "svg": "logos/tail/etihad-airways-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -5656,7 +5471,6 @@
         "tail": {
           "png": "logos/tail/eurofly-ivao.png",
           "svg": "logos/tail/eurofly-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -5708,7 +5522,6 @@
         "tail": {
           "png": "logos/tail/european-airwings-va-ivao.png",
           "svg": "logos/tail/european-airwings-va-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -5770,7 +5583,6 @@
         "tail": {
           "png": "logos/tail/euroskies-ivao.png",
           "svg": "logos/tail/euroskies-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -5832,7 +5644,6 @@
         "tail": {
           "png": "logos/tail/eurowings-virtual-ivao.png",
           "svg": "logos/tail/eurowings-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -5879,7 +5690,6 @@
         "tail": {
           "png": "logos/tail/feel-free-airline-ivao.png",
           "svg": "logos/tail/feel-free-airline-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -5941,7 +5751,6 @@
         "tail": {
           "png": "logos/tail/flaradical-virtual-airlines-ivao.png",
           "svg": "logos/tail/flaradical-virtual-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -5993,7 +5802,6 @@
         "tail": {
           "png": "logos/tail/flight-sim-central-ivao.png",
           "svg": "logos/tail/flight-sim-central-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -6056,7 +5864,6 @@
         "tail": {
           "png": "logos/tail/fly-italy-virtual-ivao.png",
           "svg": "logos/tail/fly-italy-virtual-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -6119,7 +5926,6 @@
         "tail": {
           "png": "logos/tail/fly-linhas-aereas-ivao.png",
           "svg": "logos/tail/fly-linhas-aereas-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -6166,7 +5972,6 @@
         "tail": {
           "png": "logos/tail/flyadeal-virtual-ivao.png",
           "svg": "logos/tail/flyadeal-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -6213,12 +6018,11 @@
         "symbol": {
           "png": "logos/symbol/flyant-cargo-ivao.png",
           "svg": "logos/symbol/flyant-cargo-ivao.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": {
           "png": "logos/tail/flyant-cargo-ivao.png",
           "svg": "logos/tail/flyant-cargo-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -6244,6 +6048,16 @@
             "name": "LightGray",
             "share": 0.1,
             "neutral": true
+          },
+          {
+            "hex": "#288936",
+            "name": "ForestGreen",
+            "share": 0.85
+          },
+          {
+            "hex": "#3CB839",
+            "name": "LimeGreen",
+            "share": 0.15
           }
         ],
         "light": false,
@@ -6276,7 +6090,6 @@
         "tail": {
           "png": "logos/tail/flyeasycol-ivao.png",
           "svg": "logos/tail/flyeasycol-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -6323,53 +6136,6 @@
       }
     },
     {
-      "slug": "flygol-ivao",
-      "name": "FLYGOL",
-      "network": "IVAO",
-      "code": "GLO",
-      "callsign": "GOL",
-      "country": "Brazil",
-      "country_code": "BR",
-      "website": "https://flygol.aero/",
-      "logo": {
-        "full": {
-          "png": "logos/full/flygol-ivao.png",
-          "svg": "logos/full/flygol-ivao.svg"
-        },
-        "symbol": {
-          "png": "logos/symbol/flygol-ivao.png",
-          "svg": "logos/symbol/flygol-ivao.svg",
-          "kind": "logo"
-        },
-        "tail": {
-          "png": "logos/tail/flygol-ivao.png",
-          "svg": "logos/tail/flygol-ivao.svg",
-          "kind": "curated",
-          "fill": null
-        },
-        "thumb": {
-          "full": "logos/thumb/flygol-ivao.webp",
-          "symbol": "logos/thumb/flygol-ivao-symbol.webp",
-          "tail": "logos/thumb/flygol-ivao-tail.webp"
-        },
-        "vector": true,
-        "aspect": 2.463,
-        "colors": [
-          {
-            "hex": "#FF7020",
-            "name": "DarkOrange",
-            "share": 1
-          }
-        ],
-        "light": false,
-        "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
-      }
-    },
-    {
       "slug": "flyholiday-airlines-ivao",
       "name": "FlyHoliday Airlines",
       "network": "IVAO",
@@ -6391,7 +6157,6 @@
         "tail": {
           "png": "logos/tail/flyholiday-airlines-ivao.png",
           "svg": "logos/tail/flyholiday-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -6400,27 +6165,27 @@
           "tail": "logos/thumb/flyholiday-airlines-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 2.024,
+        "aspect": 2.01,
         "colors": [
           {
-            "hex": "#133E6F",
+            "hex": "#133E6E",
             "name": "DarkSlateBlue",
-            "share": 0.46
+            "share": 0.45
           },
           {
             "hex": "#FFF200",
             "name": "Yellow",
-            "share": 0.21
+            "share": 0.22
           },
           {
-            "hex": "#F8B109",
+            "hex": "#F9B10A",
             "name": "Orange",
             "share": 0.14
           },
           {
-            "hex": "#F67D14",
+            "hex": "#F57C14",
             "name": "DarkOrange",
-            "share": 0.09
+            "share": 0.11
           }
         ],
         "light": false,
@@ -6453,7 +6218,6 @@
         "tail": {
           "png": "logos/tail/flymax-cargo-ivao.png",
           "svg": "logos/tail/flymax-cargo-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -6501,7 +6265,6 @@
         "tail": {
           "png": "logos/tail/flymax-virtual-airlines-ivao.png",
           "svg": "logos/tail/flymax-virtual-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -6549,7 +6312,6 @@
         "tail": {
           "png": "logos/tail/flynas-virtual-ivao.png",
           "svg": "logos/tail/flynas-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -6596,7 +6358,6 @@
         "tail": {
           "png": "logos/tail/flywind-ivao.png",
           "svg": "logos/tail/flywind-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -6605,20 +6366,15 @@
           "tail": "logos/thumb/flywind-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 5.917,
+        "aspect": 5.64,
         "colors": [
           {
-            "hex": "#0AC5B9",
-            "name": "MediumTurquoise",
-            "share": 0.72
+            "hex": "#00C1B4",
+            "name": "LightSeaGreen",
+            "share": 0.85
           },
           {
-            "hex": "#84E9E3",
-            "name": "MediumTurquoise",
-            "share": 0.1
-          },
-          {
-            "hex": "#C8C9C9",
+            "hex": "#BDBDBD",
             "name": "Silver",
             "share": 0.15,
             "neutral": true
@@ -6654,7 +6410,6 @@
         "tail": {
           "png": "logos/tail/fun-flyers-ivao.png",
           "svg": "logos/tail/fun-flyers-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -6711,7 +6466,6 @@
         "tail": {
           "png": "logos/tail/gcc-virtual-ivao.png",
           "svg": "logos/tail/gcc-virtual-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -6769,12 +6523,11 @@
         "symbol": {
           "png": "logos/symbol/german-airlines-ivao.png",
           "svg": "logos/symbol/german-airlines-ivao.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": {
           "png": "logos/tail/german-airlines-ivao.png",
           "svg": "logos/tail/german-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -6842,7 +6595,6 @@
         "tail": {
           "png": "logos/tail/gold-virtual-airlines-ivao.png",
           "svg": "logos/tail/gold-virtual-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -6885,7 +6637,7 @@
       "callsign": "GOL",
       "country": "Brazil",
       "country_code": "BR",
-      "website": "https://golvvirtualairlines.com.br/",
+      "website": "https://www.golv.com.br/",
       "logo": {
         "full": {
           "png": "logos/full/golv-virtual-airlines-ivao.png",
@@ -6894,12 +6646,11 @@
         "symbol": {
           "png": "logos/symbol/golv-virtual-airlines-ivao.png",
           "svg": "logos/symbol/golv-virtual-airlines-ivao.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": {
           "png": "logos/tail/golv-virtual-airlines-ivao.png",
           "svg": "logos/tail/golv-virtual-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -6908,36 +6659,29 @@
           "tail": "logos/thumb/golv-virtual-airlines-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 2.89,
+        "aspect": 5.321,
         "colors": [
           {
-            "hex": "#EC7404",
-            "name": "DarkOrange",
-            "share": 0.43
+            "hex": "#252C2F",
+            "name": "DarkSlateGray",
+            "share": 0.49
           },
           {
-            "hex": "#F6AE6B",
-            "name": "SandyBrown",
-            "share": 0.04
+            "hex": "#FB5203",
+            "name": "OrangeRed",
+            "share": 0.2
           },
           {
-            "hex": "#F6983E",
-            "name": "SandyBrown",
-            "share": 0.04
-          },
-          {
-            "hex": "#898989",
-            "name": "Gray",
-            "share": 0.37,
+            "hex": "#969696",
+            "name": "DarkGray",
+            "share": 0.2,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -6962,7 +6706,6 @@
         "tail": {
           "png": "logos/tail/gowair-ivao.png",
           "svg": "logos/tail/gowair-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -7030,7 +6773,6 @@
         "tail": {
           "png": "logos/tail/greeksun-virtual-ivao.png",
           "svg": "logos/tail/greeksun-virtual-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -7081,7 +6823,6 @@
         "tail": {
           "png": "logos/tail/grupo-avianca-ivao.png",
           "svg": "logos/tail/grupo-avianca-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -7128,7 +6869,6 @@
         "tail": {
           "png": "logos/tail/gulf-air-virtual-ivao.png",
           "svg": "logos/tail/gulf-air-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -7180,7 +6920,6 @@
         "tail": {
           "png": "logos/tail/harpia-airlines-ivao.png",
           "svg": "logos/tail/harpia-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -7189,22 +6928,12 @@
           "tail": "logos/thumb/harpia-airlines-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 2.299,
+        "aspect": 2.283,
         "colors": [
           {
-            "hex": "#0A2C53",
+            "hex": "#092C52",
             "name": "DarkSlateBlue",
-            "share": 0.76
-          },
-          {
-            "hex": "#506683",
-            "name": "SlateGray",
-            "share": 0.13
-          },
-          {
-            "hex": "#93A0B2",
-            "name": "LightSlateGray",
-            "share": 0.06
+            "share": 1
           }
         ],
         "light": false,
@@ -7237,7 +6966,6 @@
         "tail": {
           "png": "logos/tail/helios-ivao.png",
           "svg": "logos/tail/helios-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -7251,7 +6979,7 @@
           {
             "hex": "#FFC37C",
             "name": "SandyBrown",
-            "share": 0.32
+            "share": 0.33
           },
           {
             "hex": "#B38D61",
@@ -7261,7 +6989,7 @@
           {
             "hex": "#948474",
             "name": "Gray",
-            "share": 0.15
+            "share": 0.14
           },
           {
             "hex": "#655C52",
@@ -7275,8 +7003,8 @@
             "neutral": true
           }
         ],
-        "light": false,
-        "symbol_light": false,
+        "light": true,
+        "symbol_light": true,
         "background": "#151C22",
         "flags": [
           "plate_removed"
@@ -7305,7 +7033,6 @@
         "tail": {
           "png": "logos/tail/helisim-taxi-aereo-ivao.png",
           "svg": "logos/tail/helisim-taxi-aereo-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -7352,7 +7079,6 @@
         "tail": {
           "png": "logos/tail/hellenic-airlines-ivao.png",
           "svg": "logos/tail/hellenic-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -7414,7 +7140,6 @@
         "tail": {
           "png": "logos/tail/home-cockpits-brasil-ivao.png",
           "svg": "logos/tail/home-cockpits-brasil-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -7423,7 +7148,7 @@
           "tail": "logos/thumb/home-cockpits-brasil-ivao-tail.webp"
         },
         "vector": false,
-        "aspect": 2.762,
+        "aspect": 2.719,
         "colors": [
           {
             "hex": "#5DCA02",
@@ -7477,7 +7202,6 @@
         "tail": {
           "png": "logos/tail/iag-virtual-ivao.png",
           "svg": "logos/tail/iag-virtual-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -7486,12 +7210,12 @@
           "tail": "logos/thumb/iag-virtual-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 2.323,
+        "aspect": 2.307,
         "colors": [
           {
-            "hex": "#58585B",
+            "hex": "#57575A",
             "name": "DimGray",
-            "share": 0.9,
+            "share": 1,
             "neutral": true
           }
         ],
@@ -7525,7 +7249,6 @@
         "tail": {
           "png": "logos/tail/iag-virtual-ivao-2.png",
           "svg": "logos/tail/iag-virtual-ivao-2.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -7534,12 +7257,12 @@
           "tail": "logos/thumb/iag-virtual-ivao-2-tail.webp"
         },
         "vector": true,
-        "aspect": 2.323,
+        "aspect": 2.307,
         "colors": [
           {
-            "hex": "#58585B",
+            "hex": "#57575A",
             "name": "DimGray",
-            "share": 0.9,
+            "share": 1,
             "neutral": true
           }
         ],
@@ -7573,7 +7296,6 @@
         "tail": {
           "png": "logos/tail/iberia-virtual-ivao.png",
           "svg": "logos/tail/iberia-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -7620,12 +7342,11 @@
         "symbol": {
           "png": "logos/symbol/iberoair-ivao.png",
           "svg": "logos/symbol/iberoair-ivao.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": {
           "png": "logos/tail/iberoair-ivao.png",
           "svg": "logos/tail/iberoair-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -7634,15 +7355,15 @@
           "tail": "logos/thumb/iberoair-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 7.042,
+        "aspect": 6.692,
         "colors": [
           {
-            "hex": "#E41D1A",
+            "hex": "#E31D1A",
             "name": "Red",
             "share": 0.91
           },
           {
-            "hex": "#F4C330",
+            "hex": "#F2C230",
             "name": "GoldenRod",
             "share": 0.09
           }
@@ -7650,9 +7371,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -7677,7 +7396,6 @@
         "tail": {
           "png": "logos/tail/ikaros-ivao.png",
           "svg": "logos/tail/ikaros-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -7686,22 +7404,17 @@
           "tail": "logos/thumb/ikaros-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 2.95,
+        "aspect": 2.97,
         "colors": [
           {
-            "hex": "#505888",
+            "hex": "#4F5787",
             "name": "SteelBlue",
-            "share": 0.6
+            "share": 0.81
           },
           {
-            "hex": "#2D387B",
-            "name": "DarkSlateBlue",
-            "share": 0.15
-          },
-          {
-            "hex": "#898EAF",
-            "name": "LightSlateGray",
-            "share": 0.09
+            "hex": "#191958",
+            "name": "MidnightBlue",
+            "share": 0.14
           }
         ],
         "light": false,
@@ -7734,7 +7447,6 @@
         "tail": {
           "png": "logos/tail/indonesia-journey-virtual-ivao.png",
           "svg": "logos/tail/indonesia-journey-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -7743,18 +7455,27 @@
           "tail": "logos/thumb/indonesia-journey-virtual-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 9.081,
+        "aspect": 4.462,
         "colors": [
           {
-            "hex": "#FDCB00",
-            "name": "Gold",
-            "share": 0.45
+            "hex": "#644F61",
+            "name": "DimGray",
+            "share": 0.42
           },
           {
-            "hex": "#020202",
-            "name": "Black",
-            "share": 0.55,
-            "neutral": true
+            "hex": "#0151A1",
+            "name": "DarkSlateBlue",
+            "share": 0.21
+          },
+          {
+            "hex": "#A7AD00",
+            "name": "YellowGreen",
+            "share": 0.14
+          },
+          {
+            "hex": "#439DBC",
+            "name": "CadetBlue",
+            "share": 0.13
           }
         ],
         "light": false,
@@ -7787,7 +7508,6 @@
         "tail": {
           "png": "logos/tail/indonesia-journey-virtual-ivao-2.png",
           "svg": "logos/tail/indonesia-journey-virtual-ivao-2.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -7844,12 +7564,11 @@
         "symbol": {
           "png": "logos/symbol/interjet-virtual-ivao.png",
           "svg": "logos/symbol/interjet-virtual-ivao.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": {
           "png": "logos/tail/interjet-virtual-ivao.png",
           "svg": "logos/tail/interjet-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -7858,25 +7577,23 @@
           "tail": "logos/thumb/interjet-virtual-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 3.861,
+        "aspect": 5.247,
         "colors": [
           {
             "hex": "#00009B",
             "name": "DarkBlue",
-            "share": 0.84
+            "share": 0.91
           },
           {
-            "hex": "#43BBFD",
+            "hex": "#43BAFC",
             "name": "DeepSkyBlue",
-            "share": 0.15
+            "share": 0.09
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -7901,7 +7618,6 @@
         "tail": {
           "png": "logos/tail/istanbul-virtual-airlines-ivao.png",
           "svg": "logos/tail/istanbul-virtual-airlines-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -7910,27 +7626,17 @@
           "tail": "logos/thumb/istanbul-virtual-airlines-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 6.41,
+        "aspect": 5.216,
         "colors": [
           {
-            "hex": "#E70404",
+            "hex": "#E00000",
             "name": "Red",
-            "share": 0.45
+            "share": 0.85
           },
           {
-            "hex": "#E43A3A",
-            "name": "Crimson",
-            "share": 0.11
-          },
-          {
-            "hex": "#E05555",
-            "name": "IndianRed",
-            "share": 0.07
-          },
-          {
-            "hex": "#DB7171",
-            "name": "LightCoral",
-            "share": 0.05
+            "hex": "#282557",
+            "name": "DarkSlateBlue",
+            "share": 0.15
           }
         ],
         "light": false,
@@ -7963,7 +7669,6 @@
         "tail": {
           "png": "logos/tail/italair-virtual-ivao.png",
           "svg": "logos/tail/italair-virtual-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -8031,7 +7736,6 @@
         "tail": {
           "png": "logos/tail/italiani-volanti-ivao.png",
           "svg": "logos/tail/italiani-volanti-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -8058,8 +7762,8 @@
             "share": 0.05
           }
         ],
-        "light": false,
-        "symbol_light": false,
+        "light": true,
+        "symbol_light": true,
         "background": null,
         "flags": []
       }
@@ -8086,7 +7790,6 @@
         "tail": {
           "png": "logos/tail/jazeera-airways-virtual-ivao.png",
           "svg": "logos/tail/jazeera-airways-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -8143,7 +7846,6 @@
         "tail": {
           "png": "logos/tail/jet-fly-ivao.png",
           "svg": "logos/tail/jet-fly-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -8201,7 +7903,6 @@
         "tail": {
           "png": "logos/tail/jet-s-go-portugal-ivao.png",
           "svg": "logos/tail/jet-s-go-portugal-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -8259,7 +7960,6 @@
         "tail": {
           "png": "logos/tail/kafly-ivao.png",
           "svg": "logos/tail/kafly-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -8312,7 +8012,6 @@
         "tail": {
           "png": "logos/tail/kingfisher-business-ivao.png",
           "svg": "logos/tail/kingfisher-business-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -8374,7 +8073,6 @@
         "tail": {
           "png": "logos/tail/kingfisher-virtual-airline-ivao.png",
           "svg": "logos/tail/kingfisher-virtual-airline-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -8436,7 +8134,6 @@
         "tail": {
           "png": "logos/tail/kkw-compagnie-ivao.png",
           "svg": "logos/tail/kkw-compagnie-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -8499,7 +8196,6 @@
         "tail": {
           "png": "logos/tail/klm-ivao.png",
           "svg": "logos/tail/klm-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -8546,7 +8242,6 @@
         "tail": {
           "png": "logos/tail/klm-virtual-ivao.png",
           "svg": "logos/tail/klm-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -8593,7 +8288,6 @@
         "tail": {
           "png": "logos/tail/konfor-virtual-airlines-ivao.png",
           "svg": "logos/tail/konfor-virtual-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -8645,7 +8339,6 @@
         "tail": {
           "png": "logos/tail/kuwait-airways-ivao.png",
           "svg": "logos/tail/kuwait-airways-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -8697,12 +8390,11 @@
         "symbol": {
           "png": "logos/symbol/lapa-lineas-aereas-privadas-argentinas-ivao.png",
           "svg": "logos/symbol/lapa-lineas-aereas-privadas-argentinas-ivao.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": {
           "png": "logos/tail/lapa-lineas-aereas-privadas-argentinas-ivao.png",
           "svg": "logos/tail/lapa-lineas-aereas-privadas-argentinas-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -8733,6 +8425,11 @@
             "name": "Silver",
             "share": 0.35,
             "neutral": true
+          },
+          {
+            "hex": "#FDD116",
+            "name": "Gold",
+            "share": 0.6
           }
         ],
         "light": false,
@@ -8765,7 +8462,6 @@
         "tail": {
           "png": "logos/tail/laridia-airlines-ivao.png",
           "svg": "logos/tail/laridia-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -8833,7 +8529,6 @@
         "tail": {
           "png": "logos/tail/laser-virtual-ivao.png",
           "svg": "logos/tail/laser-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -8891,7 +8586,6 @@
         "tail": {
           "png": "logos/tail/latam-airlines-ivao.png",
           "svg": "logos/tail/latam-airlines-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -8943,7 +8637,6 @@
         "tail": {
           "png": "logos/tail/latam-virtual-airlines-ivao.png",
           "svg": "logos/tail/latam-virtual-airlines-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -9000,7 +8693,6 @@
         "tail": {
           "png": "logos/tail/lebanon-virtual-airline-ivao.png",
           "svg": "logos/tail/lebanon-virtual-airline-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -9009,17 +8701,17 @@
           "tail": "logos/thumb/lebanon-virtual-airline-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 1.611,
+        "aspect": 1.589,
         "colors": [
           {
-            "hex": "#000000",
-            "name": "Black",
+            "hex": "#C53037",
+            "name": "FireBrick",
             "share": 0.5
           },
           {
-            "hex": "#EE1F27",
-            "name": "Crimson",
-            "share": 0.47
+            "hex": "#000000",
+            "name": "Black",
+            "share": 0.49
           }
         ],
         "light": false,
@@ -9052,7 +8744,6 @@
         "tail": {
           "png": "logos/tail/levant-virtual-airlines-ivao.png",
           "svg": "logos/tail/levant-virtual-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -9061,41 +8752,33 @@
           "tail": "logos/thumb/levant-virtual-airlines-ivao-tail.webp"
         },
         "vector": false,
-        "aspect": 2.445,
+        "aspect": 2.538,
         "colors": [
           {
-            "hex": "#FF0200",
-            "name": "Red",
-            "share": 0.26
-          },
-          {
-            "hex": "#006300",
-            "name": "DarkGreen",
-            "share": 0.12
-          },
-          {
-            "hex": "#004C02",
-            "name": "DarkGreen",
-            "share": 0.06
-          },
-          {
-            "hex": "#003D0D",
-            "name": "DarkOliveGreen",
-            "share": 0.04
-          },
-          {
-            "hex": "#000000",
+            "hex": "#000100",
             "name": "Black",
-            "share": 0.33,
-            "neutral": true
+            "share": 0.27
+          },
+          {
+            "hex": "#FE3535",
+            "name": "Tomato",
+            "share": 0.17
+          },
+          {
+            "hex": "#FD0000",
+            "name": "Red",
+            "share": 0.17
+          },
+          {
+            "hex": "#216312",
+            "name": "DarkGreen",
+            "share": 0.15
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "bg_removed"
-        ]
+        "flags": []
       }
     },
     {
@@ -9120,7 +8803,6 @@
         "tail": {
           "png": "logos/tail/ligurian-ivao.png",
           "svg": "logos/tail/ligurian-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -9174,7 +8856,6 @@
         "tail": {
           "png": "logos/tail/lineas-aereas-mexicanas-ivao.png",
           "svg": "logos/tail/lineas-aereas-mexicanas-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -9237,7 +8918,6 @@
         "tail": {
           "png": "logos/tail/lineas-aereas-paraguayas-ivao.png",
           "svg": "logos/tail/lineas-aereas-paraguayas-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -9300,7 +8980,6 @@
         "tail": {
           "png": "logos/tail/littoral-airlines-ivao.png",
           "svg": "logos/tail/littoral-airlines-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -9362,7 +9041,6 @@
         "tail": {
           "png": "logos/tail/lot-polish-virtual-airlines-ivao.png",
           "svg": "logos/tail/lot-polish-virtual-airlines-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -9409,7 +9087,6 @@
         "tail": {
           "png": "logos/tail/lun-air-ivao.png",
           "svg": "logos/tail/lun-air-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -9461,12 +9138,11 @@
         "symbol": {
           "png": "logos/symbol/majula-airlines-ivao.png",
           "svg": "logos/symbol/majula-airlines-ivao.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": {
           "png": "logos/tail/majula-airlines-ivao.png",
           "svg": "logos/tail/majula-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -9508,12 +9184,11 @@
         "symbol": {
           "png": "logos/symbol/manneken-fly-ivao.png",
           "svg": "logos/symbol/manneken-fly-ivao.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": {
           "png": "logos/tail/manneken-fly-ivao.png",
           "svg": "logos/tail/manneken-fly-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -9566,7 +9241,6 @@
         "tail": {
           "png": "logos/tail/mediterranea-virtual-airlines-ivao.png",
           "svg": "logos/tail/mediterranea-virtual-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -9628,7 +9302,6 @@
         "tail": {
           "png": "logos/tail/mermoz-virtual-airlines-ivao.png",
           "svg": "logos/tail/mermoz-virtual-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -9690,7 +9363,6 @@
         "tail": {
           "png": "logos/tail/mexicana-virtual-ivao.png",
           "svg": "logos/tail/mexicana-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -9752,7 +9424,6 @@
         "tail": {
           "png": "logos/tail/millenium-air-ivao.png",
           "svg": "logos/tail/millenium-air-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -9806,7 +9477,6 @@
         "tail": {
           "png": "logos/tail/napulevola-ivao.png",
           "svg": "logos/tail/napulevola-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -9859,7 +9529,6 @@
         "tail": {
           "png": "logos/tail/nexora-air-ivao.png",
           "svg": "logos/tail/nexora-air-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -9921,7 +9590,6 @@
         "tail": {
           "png": "logos/tail/noble-aviation-ivao.png",
           "svg": "logos/tail/noble-aviation-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -9968,7 +9636,6 @@
         "tail": {
           "png": "logos/tail/nordfly-ivao.png",
           "svg": "logos/tail/nordfly-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -9977,26 +9644,19 @@
           "tail": "logos/thumb/nordfly-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 3.73,
+        "aspect": 3.87,
         "colors": [
           {
-            "hex": "#5C678B",
-            "name": "SlateGray",
-            "share": 0.03
-          },
-          {
-            "hex": "#9EA5BC",
-            "name": "LightSteelBlue",
-            "share": 0.05,
+            "hex": "#000000",
+            "name": "Black",
+            "share": 1,
             "neutral": true
           }
         ],
-        "light": true,
-        "symbol_light": true,
+        "light": false,
+        "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -10021,7 +9681,6 @@
         "tail": {
           "png": "logos/tail/nordfly-cargo-ivao.png",
           "svg": "logos/tail/nordfly-cargo-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -10049,8 +9708,8 @@
             "neutral": true
           }
         ],
-        "light": false,
-        "symbol_light": false,
+        "light": true,
+        "symbol_light": true,
         "background": null,
         "flags": [
           "traced"
@@ -10079,7 +9738,6 @@
         "tail": {
           "png": "logos/tail/nori-airlines-ivao.png",
           "svg": "logos/tail/nori-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -10141,7 +9799,6 @@
         "tail": {
           "png": "logos/tail/nova-ivao.png",
           "svg": "logos/tail/nova-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -10193,7 +9850,6 @@
         "tail": {
           "png": "logos/tail/nvirtual-ivao.png",
           "svg": "logos/tail/nvirtual-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -10202,27 +9858,27 @@
           "tail": "logos/thumb/nvirtual-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 3.484,
+        "aspect": 3.374,
         "colors": [
           {
-            "hex": "#FB6605",
+            "hex": "#FF6701",
             "name": "OrangeRed",
-            "share": 0.35
+            "share": 0.6
           },
           {
-            "hex": "#EF9003",
-            "name": "DarkOrange",
+            "hex": "#BC8800",
+            "name": "DarkGoldenRod",
             "share": 0.13
           },
           {
-            "hex": "#F88B3A",
-            "name": "Chocolate",
-            "share": 0.13
-          },
-          {
-            "hex": "#F2D463",
-            "name": "Khaki",
+            "hex": "#DC3301",
+            "name": "OrangeRed",
             "share": 0.1
+          },
+          {
+            "hex": "#FBD766",
+            "name": "Khaki",
+            "share": 0.08
           }
         ],
         "light": false,
@@ -10255,7 +9911,6 @@
         "tail": {
           "png": "logos/tail/oasis-hong-kong-airlines-ivao.png",
           "svg": "logos/tail/oasis-hong-kong-airlines-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -10264,17 +9919,22 @@
           "tail": "logos/thumb/oasis-hong-kong-airlines-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 2.939,
+        "aspect": 6.979,
         "colors": [
           {
-            "hex": "#FE0000",
-            "name": "Red",
-            "share": 0.82
+            "hex": "#FF9900",
+            "name": "Orange",
+            "share": 0.28
           },
           {
-            "hex": "#7E7E7E",
+            "hex": "#FF0000",
+            "name": "Red",
+            "share": 0.25
+          },
+          {
+            "hex": "#888888",
             "name": "Gray",
-            "share": 0.18,
+            "share": 0.46,
             "neutral": true
           }
         ],
@@ -10308,7 +9968,6 @@
         "tail": {
           "png": "logos/tail/oasis-virtual-airlines-ivao.png",
           "svg": "logos/tail/oasis-virtual-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -10370,7 +10029,6 @@
         "tail": {
           "png": "logos/tail/occitanie-airlines-ivao.png",
           "svg": "logos/tail/occitanie-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -10432,7 +10090,6 @@
         "tail": {
           "png": "logos/tail/oceanic-airways-ivao.png",
           "svg": "logos/tail/oceanic-airways-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -10494,7 +10151,6 @@
         "tail": {
           "png": "logos/tail/odysseus-virtual-ivao.png",
           "svg": "logos/tail/odysseus-virtual-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -10547,7 +10203,6 @@
         "tail": {
           "png": "logos/tail/oenia-airlines-ivao.png",
           "svg": "logos/tail/oenia-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -10615,7 +10270,6 @@
         "tail": {
           "png": "logos/tail/oman-air-ivao.png",
           "svg": "logos/tail/oman-air-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -10668,7 +10322,6 @@
         "tail": {
           "png": "logos/tail/pagani-air-cargo-ivao.png",
           "svg": "logos/tail/pagani-air-cargo-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -10716,7 +10369,6 @@
         "tail": {
           "png": "logos/tail/pars-airways-ivao.png",
           "svg": "logos/tail/pars-airways-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -10725,27 +10377,17 @@
           "tail": "logos/thumb/pars-airways-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 1.77,
+        "aspect": 1.759,
         "colors": [
           {
             "hex": "#5F2465",
             "name": "DarkSlateBlue",
-            "share": 0.46
+            "share": 0.77
           },
           {
-            "hex": "#AB89AE",
-            "name": "Plum",
-            "share": 0.15
-          },
-          {
-            "hex": "#C3461D",
+            "hex": "#C34A22",
             "name": "FireBrick",
-            "share": 0.12
-          },
-          {
-            "hex": "#D3755B",
-            "name": "DarkSalmon",
-            "share": 0.06
+            "share": 0.23
           }
         ],
         "light": false,
@@ -10778,7 +10420,6 @@
         "tail": {
           "png": "logos/tail/paulista-ivao.png",
           "svg": "logos/tail/paulista-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -10787,17 +10428,17 @@
           "tail": "logos/thumb/paulista-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 2.95,
+        "aspect": 2.895,
         "colors": [
           {
-            "hex": "#014DE2",
+            "hex": "#004DE2",
             "name": "MediumSlateBlue",
-            "share": 0.26
+            "share": 0.35
           },
           {
-            "hex": "#B7B8B8",
-            "name": "Silver",
-            "share": 0.33,
+            "hex": "#525252",
+            "name": "DimGray",
+            "share": 0.65,
             "neutral": true
           }
         ],
@@ -10831,7 +10472,6 @@
         "tail": {
           "png": "logos/tail/perna-do-vento-virtual-airlines-ivao.png",
           "svg": "logos/tail/perna-do-vento-virtual-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -10889,7 +10529,6 @@
         "tail": {
           "png": "logos/tail/pivico-air-ivao.png",
           "svg": "logos/tail/pivico-air-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -10941,7 +10580,6 @@
         "tail": {
           "png": "logos/tail/potatoes-ivao.png",
           "svg": "logos/tail/potatoes-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -11009,7 +10647,6 @@
         "tail": {
           "png": "logos/tail/qatar-airways-ivao.png",
           "svg": "logos/tail/qatar-airways-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -11061,7 +10698,6 @@
         "tail": {
           "png": "logos/tail/qeshm-airlines-ivao.png",
           "svg": "logos/tail/qeshm-airlines-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -11123,7 +10759,6 @@
         "tail": {
           "png": "logos/tail/quantum-jet-va-ivao.png",
           "svg": "logos/tail/quantum-jet-va-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -11132,27 +10767,22 @@
           "tail": "logos/thumb/quantum-jet-va-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 3.906,
+        "aspect": 3.947,
         "colors": [
           {
-            "hex": "#9C1B03",
+            "hex": "#9A1900",
             "name": "DarkRed",
-            "share": 0.17
+            "share": 0.26
           },
           {
-            "hex": "#076A76",
+            "hex": "#006672",
             "name": "Teal",
-            "share": 0.12
+            "share": 0.22
           },
           {
-            "hex": "#69A7AE",
-            "name": "CadetBlue",
-            "share": 0.07
-          },
-          {
-            "hex": "#040404",
+            "hex": "#000000",
             "name": "Black",
-            "share": 0.27,
+            "share": 0.52,
             "neutral": true
           }
         ],
@@ -11186,7 +10816,6 @@
         "tail": {
           "png": "logos/tail/riyadh-air-virtual-ivao.png",
           "svg": "logos/tail/riyadh-air-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -11233,7 +10862,6 @@
         "tail": {
           "png": "logos/tail/royal-air-maroc-ivao.png",
           "svg": "logos/tail/royal-air-maroc-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -11280,7 +10908,6 @@
         "tail": {
           "png": "logos/tail/rutaca-airlines-ivao.png",
           "svg": "logos/tail/rutaca-airlines-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -11342,7 +10969,6 @@
         "tail": {
           "png": "logos/tail/rutas-aereas-de-venezuela-ivao.png",
           "svg": "logos/tail/rutas-aereas-de-venezuela-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -11394,7 +11020,6 @@
         "tail": {
           "png": "logos/tail/santa-barbara-ivao.png",
           "svg": "logos/tail/santa-barbara-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -11462,7 +11087,6 @@
         "tail": {
           "png": "logos/tail/saudia-virtual-ivao.png",
           "svg": "logos/tail/saudia-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -11509,7 +11133,6 @@
         "tail": {
           "png": "logos/tail/semarv-virtual-mexican-navy-ivao.png",
           "svg": "logos/tail/semarv-virtual-mexican-navy-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -11563,7 +11186,6 @@
         "tail": {
           "png": "logos/tail/shamrock-virtual-ivao.png",
           "svg": "logos/tail/shamrock-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -11610,12 +11232,11 @@
         "symbol": {
           "png": "logos/symbol/sierra-aero-ivao.png",
           "svg": "logos/symbol/sierra-aero-ivao.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": {
           "png": "logos/tail/sierra-aero-ivao.png",
           "svg": "logos/tail/sierra-aero-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -11646,6 +11267,11 @@
             "name": "DimGray",
             "share": 0.37,
             "neutral": true
+          },
+          {
+            "hex": "#002C0A",
+            "name": "DarkSlateGray",
+            "share": 0.55
           }
         ],
         "light": false,
@@ -11678,7 +11304,6 @@
         "tail": {
           "png": "logos/tail/sierra-connection-ivao.png",
           "svg": "logos/tail/sierra-connection-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -11687,7 +11312,7 @@
           "tail": "logos/thumb/sierra-connection-ivao-tail.webp"
         },
         "vector": false,
-        "aspect": 3.861,
+        "aspect": 3.321,
         "colors": [
           {
             "hex": "#1B3115",
@@ -11740,7 +11365,6 @@
         "tail": {
           "png": "logos/tail/sigantara-group-ivao.png",
           "svg": "logos/tail/sigantara-group-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -11749,18 +11373,12 @@
           "tail": "logos/thumb/sigantara-group-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 2.825,
+        "aspect": 2.847,
         "colors": [
           {
-            "hex": "#050505",
+            "hex": "#000000",
             "name": "Black",
-            "share": 0.24,
-            "neutral": true
-          },
-          {
-            "hex": "#666666",
-            "name": "DimGray",
-            "share": 0.13,
+            "share": 1,
             "neutral": true
           }
         ],
@@ -11794,7 +11412,6 @@
         "tail": {
           "png": "logos/tail/simitalia-ivao.png",
           "svg": "logos/tail/simitalia-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -11803,17 +11420,21 @@
           "tail": "logos/thumb/simitalia-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 3.205,
+        "aspect": 3.131,
         "colors": [
           {
-            "hex": "#FFFFFF",
-            "name": "White",
-            "share": 1,
-            "neutral": true
+            "hex": "#004A8A",
+            "name": "DarkSlateBlue",
+            "share": 0.72
+          },
+          {
+            "hex": "#E20613",
+            "name": "Red",
+            "share": 0.25
           }
         ],
-        "light": true,
-        "symbol_light": true,
+        "light": false,
+        "symbol_light": false,
         "background": null,
         "flags": [
           "traced"
@@ -11842,7 +11463,6 @@
         "tail": {
           "png": "logos/tail/sky-club-italia-ivao.png",
           "svg": "logos/tail/sky-club-italia-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -11895,7 +11515,6 @@
         "tail": {
           "png": "logos/tail/sky-colombia-ivao.png",
           "svg": "logos/tail/sky-colombia-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -11963,7 +11582,6 @@
         "tail": {
           "png": "logos/tail/skyelite-airlines-ivao.png",
           "svg": "logos/tail/skyelite-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -12010,7 +11628,6 @@
         "tail": {
           "png": "logos/tail/skylink-ivao.png",
           "svg": "logos/tail/skylink-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -12063,7 +11680,6 @@
         "tail": {
           "png": "logos/tail/skymatix-ivao.png",
           "svg": "logos/tail/skymatix-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -12072,17 +11688,17 @@
           "tail": "logos/thumb/skymatix-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 0.754,
+        "aspect": 3.372,
         "colors": [
           {
             "hex": "#005C8D",
             "name": "SteelBlue",
-            "share": 0.53
+            "share": 0.83
           },
           {
             "hex": "#FBAF17",
             "name": "Orange",
-            "share": 0.45
+            "share": 0.17
           }
         ],
         "light": false,
@@ -12110,12 +11726,11 @@
         "symbol": {
           "png": "logos/symbol/skynova-global-ivao.png",
           "svg": "logos/symbol/skynova-global-ivao.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": {
           "png": "logos/tail/skynova-global-ivao.png",
           "svg": "logos/tail/skynova-global-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -12124,35 +11739,38 @@
           "tail": "logos/thumb/skynova-global-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 2.994,
+        "aspect": 4.274,
         "colors": [
           {
-            "hex": "#4CBCF6",
+            "hex": "#3CACF8",
             "name": "DeepSkyBlue",
-            "share": 0.18
+            "share": 0.22
           },
           {
-            "hex": "#013387",
+            "hex": "#003483",
             "name": "DarkSlateBlue",
-            "share": 0.12
+            "share": 0.13
           },
           {
-            "hex": "#91D7F9",
-            "name": "SkyBlue",
-            "share": 0.1
-          },
-          {
-            "hex": "#9CACBA",
-            "name": "DarkGray",
+            "hex": "#63C4F8",
+            "name": "LightSkyBlue",
             "share": 0.09
+          },
+          {
+            "hex": "#011A4C",
+            "name": "MidnightBlue",
+            "share": 0.08
+          },
+          {
+            "hex": "#8B9BAC",
+            "name": "LightSlateGray",
+            "share": 0.1
           }
         ],
-        "light": false,
+        "light": true,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -12177,7 +11795,6 @@
         "tail": {
           "png": "logos/tail/skyteam-virtual-ivao.png",
           "svg": "logos/tail/skyteam-virtual-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -12224,7 +11841,6 @@
         "tail": {
           "png": "logos/tail/skyward-air-virtual-ivao.png",
           "svg": "logos/tail/skyward-air-virtual-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -12286,7 +11902,6 @@
         "tail": {
           "png": "logos/tail/spritz-air-ivao.png",
           "svg": "logos/tail/spritz-air-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -12338,7 +11953,6 @@
         "tail": {
           "png": "logos/tail/spritz-cargo-ivao.png",
           "svg": "logos/tail/spritz-cargo-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -12390,7 +12004,6 @@
         "tail": {
           "png": "logos/tail/sun-caribbean-airlines-ivao.png",
           "svg": "logos/tail/sun-caribbean-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -12443,7 +12056,6 @@
         "tail": {
           "png": "logos/tail/sunwings-express-ivao.png",
           "svg": "logos/tail/sunwings-express-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -12495,7 +12107,6 @@
         "tail": {
           "png": "logos/tail/superior-ivao.png",
           "svg": "logos/tail/superior-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -12542,7 +12153,6 @@
         "tail": {
           "png": "logos/tail/taca-va-ivao.png",
           "svg": "logos/tail/taca-va-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -12589,7 +12199,6 @@
         "tail": {
           "png": "logos/tail/taesa-ivao.png",
           "svg": "logos/tail/taesa-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -12641,7 +12250,6 @@
         "tail": {
           "png": "logos/tail/tam-virtual-airlines-ivao.png",
           "svg": "logos/tail/tam-virtual-airlines-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -12650,17 +12258,17 @@
           "tail": "logos/thumb/tam-virtual-airlines-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 4.31,
+        "aspect": 2.797,
         "colors": [
           {
-            "hex": "#2A0088",
-            "name": "Navy",
-            "share": 0.9
+            "hex": "#E01E18",
+            "name": "Red",
+            "share": 0.85
           },
           {
-            "hex": "#EE1651",
-            "name": "Crimson",
-            "share": 0.09
+            "hex": "#004D87",
+            "name": "SteelBlue",
+            "share": 0.1
           }
         ],
         "light": false,
@@ -12693,7 +12301,6 @@
         "tail": {
           "png": "logos/tail/tano-airlines-ivao.png",
           "svg": "logos/tail/tano-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -12755,7 +12362,6 @@
         "tail": {
           "png": "logos/tail/tarmac-aero-ivao.png",
           "svg": "logos/tail/tarmac-aero-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -12817,7 +12423,6 @@
         "tail": {
           "png": "logos/tail/tecoloair-va-ivao.png",
           "svg": "logos/tail/tecoloair-va-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -12826,33 +12431,22 @@
           "tail": "logos/thumb/tecoloair-va-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 3.629,
+        "aspect": 1.156,
         "colors": [
           {
-            "hex": "#4A0679",
+            "hex": "#450078",
             "name": "Indigo",
-            "share": 0.26
+            "share": 0.55
           },
           {
-            "hex": "#761AAE",
+            "hex": "#7E1BB5",
             "name": "DarkOrchid",
-            "share": 0.18
+            "share": 0.31
           },
           {
-            "hex": "#3D115B",
+            "hex": "#180035",
             "name": "MidnightBlue",
-            "share": 0.1
-          },
-          {
-            "hex": "#5C3177",
-            "name": "DarkSlateBlue",
-            "share": 0.06
-          },
-          {
-            "hex": "#5C5A60",
-            "name": "DimGray",
-            "share": 0.15,
-            "neutral": true
+            "share": 0.11
           }
         ],
         "light": false,
@@ -12885,7 +12479,6 @@
         "tail": {
           "png": "logos/tail/thai-virtual-air-force-operation-ivao.png",
           "svg": "logos/tail/thai-virtual-air-force-operation-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -12937,7 +12530,6 @@
         "tail": {
           "png": "logos/tail/thai-virtual-pilots-ivao.png",
           "svg": "logos/tail/thai-virtual-pilots-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -13000,7 +12592,6 @@
         "tail": {
           "png": "logos/tail/the-airman-virtual-air-charter-ivao.png",
           "svg": "logos/tail/the-airman-virtual-air-charter-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -13053,7 +12644,6 @@
         "tail": {
           "png": "logos/tail/thor-airlines-ivao.png",
           "svg": "logos/tail/thor-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -13062,27 +12652,12 @@
           "tail": "logos/thumb/thor-airlines-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 3.049,
+        "aspect": 2.982,
         "colors": [
           {
-            "hex": "#021862",
+            "hex": "#001862",
             "name": "MidnightBlue",
-            "share": 0.67
-          },
-          {
-            "hex": "#334684",
-            "name": "DarkSlateBlue",
-            "share": 0.12
-          },
-          {
-            "hex": "#7D8AB2",
-            "name": "LightSlateGray",
-            "share": 0.1
-          },
-          {
-            "hex": "#5B6B9E",
-            "name": "SteelBlue",
-            "share": 0.04
+            "share": 1
           }
         ],
         "light": false,
@@ -13115,7 +12690,6 @@
         "tail": {
           "png": "logos/tail/thunderbird-ivao.png",
           "svg": "logos/tail/thunderbird-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -13132,8 +12706,8 @@
             "share": 0.37
           }
         ],
-        "light": false,
-        "symbol_light": false,
+        "light": true,
+        "symbol_light": true,
         "background": null,
         "flags": [
           "traced"
@@ -13162,7 +12736,6 @@
         "tail": {
           "png": "logos/tail/tigerair-taiwan-ivao.png",
           "svg": "logos/tail/tigerair-taiwan-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -13215,7 +12788,6 @@
         "tail": {
           "png": "logos/tail/transavia-france-ivao.png",
           "svg": "logos/tail/transavia-france-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -13262,7 +12834,6 @@
         "tail": {
           "png": "logos/tail/transbrasil-virtual-ivao.png",
           "svg": "logos/tail/transbrasil-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -13310,7 +12881,6 @@
         "tail": {
           "png": "logos/tail/trinacria-air-va-ivao.png",
           "svg": "logos/tail/trinacria-air-va-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -13319,27 +12889,22 @@
           "tail": "logos/thumb/trinacria-air-va-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 3.096,
+        "aspect": 3.051,
         "colors": [
           {
-            "hex": "#C26C70",
-            "name": "IndianRed",
-            "share": 0.28
-          },
-          {
-            "hex": "#A0191F",
+            "hex": "#9E161B",
             "name": "Brown",
-            "share": 0.23
+            "share": 0.65
           },
           {
-            "hex": "#F9B455",
-            "name": "SandyBrown",
-            "share": 0.11
+            "hex": "#FB9309",
+            "name": "DarkOrange",
+            "share": 0.21
           },
           {
-            "hex": "#E2BCBB",
-            "name": "Pink",
-            "share": 0.1
+            "hex": "#DF6129",
+            "name": "Chocolate",
+            "share": 0.13
           }
         ],
         "light": false,
@@ -13372,7 +12937,6 @@
         "tail": {
           "png": "logos/tail/tropic-air-ivao.png",
           "svg": "logos/tail/tropic-air-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -13381,12 +12945,12 @@
           "tail": "logos/thumb/tropic-air-ivao-tail.webp"
         },
         "vector": false,
-        "aspect": 4.812,
+        "aspect": 4.821,
         "colors": [
           {
             "hex": "#FB6603",
             "name": "OrangeRed",
-            "share": 0.27
+            "share": 0.26
           },
           {
             "hex": "#062B35",
@@ -13397,6 +12961,11 @@
             "hex": "#064C5F",
             "name": "DarkSlateGray",
             "share": 0.08
+          },
+          {
+            "hex": "#042715",
+            "name": "DarkSlateGray",
+            "share": 0.04
           },
           {
             "hex": "#9C9D96",
@@ -13435,7 +13004,6 @@
         "tail": {
           "png": "logos/tail/turkish-airlines-ivao.png",
           "svg": "logos/tail/turkish-airlines-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -13488,7 +13056,6 @@
         "tail": {
           "png": "logos/tail/turpial-virtual-airlines-ivao.png",
           "svg": "logos/tail/turpial-virtual-airlines-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -13541,7 +13108,6 @@
         "tail": {
           "png": "logos/tail/uniforce-virtual-ivao.png",
           "svg": "logos/tail/uniforce-virtual-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -13603,7 +13169,6 @@
         "tail": {
           "png": "logos/tail/united-airlines-ivao.png",
           "svg": "logos/tail/united-airlines-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -13655,7 +13220,6 @@
         "tail": {
           "png": "logos/tail/up-linhas-aereas-ivao.png",
           "svg": "logos/tail/up-linhas-aereas-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -13664,22 +13228,17 @@
           "tail": "logos/thumb/up-linhas-aereas-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 3.413,
+        "aspect": 1.261,
         "colors": [
           {
-            "hex": "#006F02",
+            "hex": "#336106",
             "name": "DarkGreen",
-            "share": 0.83
+            "share": 0.72
           },
           {
-            "hex": "#FFCE03",
+            "hex": "#FECF01",
             "name": "Gold",
-            "share": 0.12
-          },
-          {
-            "hex": "#05934A",
-            "name": "MediumSeaGreen",
-            "share": 0.05
+            "share": 0.28
           }
         ],
         "light": false,
@@ -13712,7 +13271,6 @@
         "tail": {
           "png": "logos/tail/v-bird-va-ivao.png",
           "svg": "logos/tail/v-bird-va-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -13774,7 +13332,6 @@
         "tail": {
           "png": "logos/tail/va-bird-ivao.png",
           "svg": "logos/tail/va-bird-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -13831,7 +13388,6 @@
         "tail": {
           "png": "logos/tail/va-bird-cargo-ivao.png",
           "svg": "logos/tail/va-bird-cargo-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -13881,7 +13437,6 @@
         "tail": {
           "png": "logos/tail/va-flyingfriends-ivao.png",
           "svg": "logos/tail/va-flyingfriends-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -13939,7 +13494,6 @@
         "tail": {
           "png": "logos/tail/valhalla-tactical-ivao.png",
           "svg": "logos/tail/valhalla-tactical-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -13987,7 +13541,6 @@
         "tail": {
           "png": "logos/tail/vasp-ivao.png",
           "svg": "logos/tail/vasp-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -14044,7 +13597,6 @@
         "tail": {
           "png": "logos/tail/ventus-virtual-airlines-ivao.png",
           "svg": "logos/tail/ventus-virtual-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -14107,7 +13659,6 @@
         "tail": {
           "png": "logos/tail/vexs-ivao.png",
           "svg": "logos/tail/vexs-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -14154,7 +13705,6 @@
         "tail": {
           "png": "logos/tail/vezy-ivao.png",
           "svg": "logos/tail/vezy-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -14201,7 +13751,6 @@
         "tail": {
           "png": "logos/tail/vholar-ivao.png",
           "svg": "logos/tail/vholar-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -14259,7 +13808,6 @@
         "tail": {
           "png": "logos/tail/viasa-virtual-airlines-ivao.png",
           "svg": "logos/tail/viasa-virtual-airlines-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -14321,7 +13869,6 @@
         "tail": {
           "png": "logos/tail/virtual-cargo-international-ivao.png",
           "svg": "logos/tail/virtual-cargo-international-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -14368,7 +13915,6 @@
         "tail": {
           "png": "logos/tail/virtual-ministry-of-defence-ivao.png",
           "svg": "logos/tail/virtual-ministry-of-defence-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -14436,7 +13982,6 @@
         "tail": {
           "png": "logos/tail/virtual-numidia-air-alliance-ivao.png",
           "svg": "logos/tail/virtual-numidia-air-alliance-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -14498,7 +14043,6 @@
         "tail": {
           "png": "logos/tail/virtual-pilots-ivao.png",
           "svg": "logos/tail/virtual-pilots-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -14555,7 +14099,6 @@
         "tail": {
           "png": "logos/tail/virtual-qantas-ivao.png",
           "svg": "logos/tail/virtual-qantas-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -14613,7 +14156,6 @@
         "tail": {
           "png": "logos/tail/virtual-volotea-ivao.png",
           "svg": "logos/tail/virtual-volotea-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -14622,17 +14164,17 @@
           "tail": "logos/thumb/virtual-volotea-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 3.333,
+        "aspect": 3.326,
         "colors": [
           {
-            "hex": "#432129",
+            "hex": "#452325",
             "name": "Black",
-            "share": 0.78
+            "share": 0.73
           },
           {
-            "hex": "#EF164A",
+            "hex": "#E10D48",
             "name": "Crimson",
-            "share": 0.22
+            "share": 0.17
           }
         ],
         "light": false,
@@ -14665,7 +14207,6 @@
         "tail": {
           "png": "logos/tail/virtual-wings-ivao.png",
           "svg": "logos/tail/virtual-wings-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -14725,7 +14266,6 @@
         "tail": {
           "png": "logos/tail/virtuel-air-alsace-ivao.png",
           "svg": "logos/tail/virtuel-air-alsace-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -14793,7 +14333,6 @@
         "tail": {
           "png": "logos/tail/viva-aerobus-ivao.png",
           "svg": "logos/tail/viva-aerobus-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -14802,22 +14341,17 @@
           "tail": "logos/thumb/viva-aerobus-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 1.934,
+        "aspect": 1.922,
         "colors": [
           {
             "hex": "#38AC49",
             "name": "ForestGreen",
-            "share": 0.7
+            "share": 0.78
           },
           {
-            "hex": "#E22A27",
+            "hex": "#E02927",
             "name": "Crimson",
-            "share": 0.09
-          },
-          {
-            "hex": "#79CA86",
-            "name": "MediumSeaGreen",
-            "share": 0.05
+            "share": 0.13
           }
         ],
         "light": false,
@@ -14850,7 +14384,6 @@
         "tail": {
           "png": "logos/tail/viva-air-ivao.png",
           "svg": "logos/tail/viva-air-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -14859,27 +14392,22 @@
           "tail": "logos/thumb/viva-air-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 4.425,
+        "aspect": 4.36,
         "colors": [
           {
-            "hex": "#CD1111",
+            "hex": "#CC1212",
             "name": "FireBrick",
-            "share": 0.29
+            "share": 0.39
           },
           {
-            "hex": "#050F7F",
+            "hex": "#04107F",
             "name": "Navy",
-            "share": 0.26
+            "share": 0.36
           },
           {
             "hex": "#FCD722",
             "name": "Gold",
-            "share": 0.21
-          },
-          {
-            "hex": "#E06565",
-            "name": "IndianRed",
-            "share": 0.04
+            "share": 0.25
           }
         ],
         "light": false,
@@ -14912,7 +14440,6 @@
         "tail": {
           "png": "logos/tail/viva-virtual-airlines-ivao.png",
           "svg": "logos/tail/viva-virtual-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -14969,7 +14496,6 @@
         "tail": {
           "png": "logos/tail/vlm-sabena-virtual-ivao.png",
           "svg": "logos/tail/vlm-sabena-virtual-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -14978,27 +14504,27 @@
           "tail": "logos/thumb/vlm-sabena-virtual-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 3.067,
+        "aspect": 3.018,
         "colors": [
           {
-            "hex": "#2E3689",
+            "hex": "#2F3789",
             "name": "DarkSlateBlue",
-            "share": 0.31
+            "share": 0.39
           },
           {
-            "hex": "#0D4F7C",
+            "hex": "#005280",
             "name": "SteelBlue",
-            "share": 0.22
+            "share": 0.25
           },
           {
-            "hex": "#7294C1",
+            "hex": "#6596CC",
             "name": "SteelBlue",
-            "share": 0.21
+            "share": 0.23
           },
           {
-            "hex": "#837640",
+            "hex": "#917E48",
             "name": "DarkOliveGreen",
-            "share": 0.07
+            "share": 0.1
           }
         ],
         "light": false,
@@ -15031,7 +14557,6 @@
         "tail": {
           "png": "logos/tail/volar-virtual-airlines-ivao.png",
           "svg": "logos/tail/volar-virtual-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -15088,7 +14613,6 @@
         "tail": {
           "png": "logos/tail/vsagroup-ivao.png",
           "svg": "logos/tail/vsagroup-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -15141,12 +14665,11 @@
         "symbol": {
           "png": "logos/symbol/wave-air-ivao.png",
           "svg": "logos/symbol/wave-air-ivao.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": {
           "png": "logos/tail/wave-air-ivao.png",
           "svg": "logos/tail/wave-air-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -15171,6 +14694,16 @@
             "hex": "#335599",
             "name": "DarkSlateBlue",
             "share": 0.09
+          },
+          {
+            "hex": "#3B547E",
+            "name": "SteelBlue",
+            "share": 0.5
+          },
+          {
+            "hex": "#179CDF",
+            "name": "DeepSkyBlue",
+            "share": 0.31
           }
         ],
         "light": false,
@@ -15203,7 +14736,6 @@
         "tail": {
           "png": "logos/tail/webjet-virtual-airlines-ivao.png",
           "svg": "logos/tail/webjet-virtual-airlines-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -15260,7 +14792,6 @@
         "tail": {
           "png": "logos/tail/wings-of-israel-ivao.png",
           "svg": "logos/tail/wings-of-israel-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -15317,7 +14848,6 @@
         "tail": {
           "png": "logos/tail/wizz-air-virtual-airline-ivao.png",
           "svg": "logos/tail/wizz-air-virtual-airline-ivao.svg",
-          "kind": "curated",
           "fill": null
         },
         "thumb": {
@@ -15374,7 +14904,6 @@
         "tail": {
           "png": "logos/tail/world-pilot-virtual-ivao.png",
           "svg": "logos/tail/world-pilot-virtual-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -15436,7 +14965,6 @@
         "tail": {
           "png": "logos/tail/worldwings-ivao.png",
           "svg": "logos/tail/worldwings-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -15484,7 +15012,6 @@
         "tail": {
           "png": "logos/tail/x-airways-ivao.png",
           "svg": "logos/tail/x-airways-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -15493,27 +15020,17 @@
           "tail": "logos/thumb/x-airways-ivao-tail.webp"
         },
         "vector": true,
-        "aspect": 6.329,
+        "aspect": 6.255,
         "colors": [
           {
-            "hex": "#6F0101",
+            "hex": "#6E0000",
             "name": "Maroon",
-            "share": 0.47
+            "share": 0.76
           },
           {
-            "hex": "#0A2749",
+            "hex": "#0A284A",
             "name": "Black",
-            "share": 0.14
-          },
-          {
-            "hex": "#C7A2A2",
-            "name": "RosyBrown",
-            "share": 0.08
-          },
-          {
-            "hex": "#995252",
-            "name": "IndianRed",
-            "share": 0.07
+            "share": 0.24
           }
         ],
         "light": false,
@@ -15546,7 +15063,6 @@
         "tail": {
           "png": "logos/tail/xm-virtual-airlines-ivao.png",
           "svg": "logos/tail/xm-virtual-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -15614,7 +15130,6 @@
         "tail": {
           "png": "logos/tail/xu-badgers-ivao.png",
           "svg": "logos/tail/xu-badgers-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {
@@ -15672,7 +15187,6 @@
         "tail": {
           "png": "logos/tail/zirve-virtual-airlines-ivao.png",
           "svg": "logos/tail/zirve-virtual-airlines-ivao.svg",
-          "kind": "original",
           "fill": null
         },
         "thumb": {

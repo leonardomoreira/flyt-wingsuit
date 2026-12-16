@@ -17,9 +17,9 @@ const DIR = { tail: 'tail', symbol: 'symbol', logo: 'full', full: 'full' };
 export const PACKAGES = Object.freeze({ tail: 'flyt-wingsuit-tail', symbol: 'flyt-wingsuit-symbol', logo: 'flyt-wingsuit-logo' });
 const PACKAGE_OF_DIR = { tail: PACKAGES.tail, symbol: PACKAGES.symbol, full: PACKAGES.logo };
 
-// flags: 1 logo svg · 2 symbol svg · 4 tail svg · 8 real symbol · 16 real tail · 32 light artwork · 64 has logo · 128 has tail · 256 featured · 512 original livery
+// flags: 1 logo svg · 2 symbol svg · 4 tail svg · 8 real symbol · 32 light artwork · 64 has logo · 128 has tail · 256 featured
 const entry = (base, f) => Object.freeze({
-  ...base, featured: !!(f & 256), hasLogo: !!(f & 64), hasTail: !!(f & 128), light: !!(f & 32), realSymbol: !!(f & 8), realTail: !!(f & 16), originalTail: !!(f & 512),
+  ...base, featured: !!(f & 256), hasLogo: !!(f & 64), hasTail: !!(f & 128), light: !!(f & 32), realSymbol: !!(f & 8),
   svg: Object.freeze({ logo: !!(f & 1), symbol: !!(f & 2), tail: !!(f & 4) }),
 });
 
