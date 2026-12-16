@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "count": {
     "manufacturer/systems": 43,
     "services/other": 27,
@@ -608,18 +608,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.475,
+        "aspect": 2.516,
         "colors": [
           {
-            "hex": "#0A0806",
+            "hex": "#121212",
             "name": "Black",
-            "share": 0.43,
-            "neutral": true
-          },
-          {
-            "hex": "#96948C",
-            "name": "Gray",
-            "share": 0.11,
+            "share": 1,
             "neutral": true
           }
         ],
@@ -3431,17 +3425,13 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.752,
+        "aspect": 5.674,
         "colors": [
           {
-            "hex": "#FBD7C6",
-            "name": "PeachPuff",
-            "share": 0.21
-          },
-          {
-            "hex": "#7DA0A7",
-            "name": "CadetBlue",
-            "share": 0.05
+            "hex": "#FFFFFF",
+            "name": "White",
+            "share": 1,
+            "neutral": true
           }
         ],
         "light": true,
@@ -3721,21 +3711,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 10.355,
+        "aspect": 6.161,
         "colors": [
           {
-            "hex": "#FFFFFF",
-            "name": "White",
-            "share": 1,
-            "neutral": true
+            "hex": "#FF0033",
+            "name": "Crimson",
+            "share": 0.77
           }
         ],
-        "light": true,
-        "symbol_light": true,
+        "light": false,
+        "symbol_light": false,
         "background": "#FF0033",
-        "flags": [
-          "plate_removed"
-        ]
+        "flags": []
       }
     },
     {
@@ -3768,21 +3755,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.154,
+        "aspect": 1.006,
         "colors": [
           {
-            "hex": "#FFFFFF",
-            "name": "White",
-            "share": 1,
-            "neutral": true
+            "hex": "#4CADC7",
+            "name": "SkyBlue",
+            "share": 0.81
           }
         ],
-        "light": true,
-        "symbol_light": true,
+        "light": false,
+        "symbol_light": false,
         "background": "#4CADC7",
-        "flags": [
-          "plate_removed"
-        ]
+        "flags": []
       }
     },
     {
@@ -5018,18 +5002,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.859,
+        "aspect": 3.866,
         "colors": [
           {
-            "hex": "#252525",
+            "hex": "#161616",
             "name": "Black",
-            "share": 0.21,
-            "neutral": true
-          },
-          {
-            "hex": "#595959",
-            "name": "DimGray",
-            "share": 0.19,
+            "share": 1,
             "neutral": true
           }
         ],
@@ -6155,15 +6133,13 @@
           {
             "hex": "#213381",
             "name": "DarkSlateBlue",
-            "share": 0.93
+            "share": 0.95
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": "#213381",
-        "flags": [
-          "plate_removed"
-        ]
+        "flags": []
       }
     },
     {
@@ -7897,22 +7873,12 @@
           {
             "hex": "#2A499C",
             "name": "DarkSlateBlue",
-            "share": 0.65
+            "share": 0.73
           },
           {
             "hex": "#7786AA",
             "name": "LightSlateGray",
-            "share": 0.11
-          },
-          {
-            "hex": "#B7C9E3",
-            "name": "LightSteelBlue",
-            "share": 0.07
-          },
-          {
-            "hex": "#324984",
-            "name": "DarkSlateBlue",
-            "share": 0.04
+            "share": 0.2
           }
         ],
         "light": false,
@@ -7920,7 +7886,7 @@
         "background": null,
         "flags": [
           "low_res",
-          "plate_removed"
+          "bg_removed"
         ]
       }
     },
@@ -8295,22 +8261,17 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.399,
+        "aspect": 1.387,
         "colors": [
           {
-            "hex": "#ED181F",
-            "name": "Red",
-            "share": 0.12
+            "hex": "#F02E26",
+            "name": "Tomato",
+            "share": 0.26
           },
           {
-            "hex": "#F47376",
-            "name": "LightCoral",
-            "share": 0.04
-          },
-          {
-            "hex": "#060505",
+            "hex": "#111111",
             "name": "Black",
-            "share": 0.25,
+            "share": 0.74,
             "neutral": true
           }
         ],
@@ -12241,18 +12202,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.564,
+        "aspect": 2.519,
         "colors": [
           {
-            "hex": "#030303",
+            "hex": "#010101",
             "name": "Black",
-            "share": 0.46,
-            "neutral": true
-          },
-          {
-            "hex": "#8E8E8E",
-            "name": "Gray",
-            "share": 0.17,
+            "share": 1,
             "neutral": true
           }
         ],
@@ -14158,21 +14113,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.208,
+        "aspect": 3.77,
         "colors": [
           {
-            "hex": "#FFFFFF",
-            "name": "White",
-            "share": 1,
-            "neutral": true
+            "hex": "#3465CB",
+            "name": "RoyalBlue",
+            "share": 0.57
           }
         ],
-        "light": true,
-        "symbol_light": true,
+        "light": false,
+        "symbol_light": false,
         "background": "#3465CB",
-        "flags": [
-          "plate_removed"
-        ]
+        "flags": []
       }
     },
     {
@@ -15149,27 +15101,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.425,
+        "aspect": 4.273,
         "colors": [
           {
-            "hex": "#042457",
+            "hex": "#032459",
             "name": "DarkSlateBlue",
-            "share": 0.67
-          },
-          {
-            "hex": "#506381",
-            "name": "SlateGray",
-            "share": 0.09
-          },
-          {
-            "hex": "#1C2F4E",
-            "name": "DarkSlateGray",
-            "share": 0.09
-          },
-          {
-            "hex": "#9DACC3",
-            "name": "LightSteelBlue",
-            "share": 0.08
+            "share": 1
           }
         ],
         "light": false,
@@ -18419,35 +18356,19 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.496,
+        "aspect": 2.5,
         "colors": [
           {
-            "hex": "#BAA286",
-            "name": "Tan",
-            "share": 0.05
-          },
-          {
-            "hex": "#7590A9",
-            "name": "LightSlateGray",
-            "share": 0.04
-          },
-          {
-            "hex": "#0B1732",
+            "hex": "#000000",
             "name": "Black",
-            "share": 0.03
-          },
-          {
-            "hex": "#7A7A7B",
-            "name": "Gray",
-            "share": 0.05,
+            "share": 0.73,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
-        "background": "#010101",
+        "background": "#000000",
         "flags": [
-          "plate_removed",
           "traced"
         ]
       }
@@ -25570,12 +25491,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.292,
+        "aspect": 4.187,
         "colors": [
           {
-            "hex": "#010101",
+            "hex": "#000000",
             "name": "Black",
-            "share": 0.77,
+            "share": 1,
             "neutral": true
           }
         ],
@@ -25913,22 +25834,17 @@
           {
             "hex": "#004A8F",
             "name": "DarkSlateBlue",
-            "share": 0.36
+            "share": 0.81
           },
           {
-            "hex": "#7FA4C7",
-            "name": "LightSteelBlue",
-            "share": 0.15
+            "hex": "#F09006",
+            "name": "DarkOrange",
+            "share": 0.06
           },
           {
-            "hex": "#3F77AB",
-            "name": "SteelBlue",
-            "share": 0.09
-          },
-          {
-            "hex": "#BFD2E3",
-            "name": "LightSteelBlue",
-            "share": 0.3,
+            "hex": "#C5C3C4",
+            "name": "Silver",
+            "share": 0.14,
             "neutral": true
           }
         ],
@@ -29073,22 +28989,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 13.333,
+        "aspect": 12.28,
         "colors": [
           {
-            "hex": "#3B408F",
+            "hex": "#3A3F8E",
             "name": "DarkSlateBlue",
-            "share": 0.65
-          },
-          {
-            "hex": "#6165A3",
-            "name": "DarkSlateBlue",
-            "share": 0.16
-          },
-          {
-            "hex": "#7E81B2",
-            "name": "SteelBlue",
-            "share": 0.06
+            "share": 1
           }
         ],
         "light": false,
@@ -29247,17 +29153,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.505,
+        "aspect": 4.363,
         "colors": [
           {
-            "hex": "#2E519E",
+            "hex": "#2D519F",
             "name": "DarkSlateBlue",
-            "share": 0.83
-          },
-          {
-            "hex": "#435A8B",
-            "name": "SteelBlue",
-            "share": 0.12
+            "share": 1
           }
         ],
         "light": false,
@@ -29298,27 +29199,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.333,
+        "aspect": 5.259,
         "colors": [
           {
-            "hex": "#06306D",
+            "hex": "#022A68",
             "name": "DarkSlateBlue",
-            "share": 0.5
-          },
-          {
-            "hex": "#31517F",
-            "name": "SteelBlue",
-            "share": 0.18
-          },
-          {
-            "hex": "#A8BBD2",
-            "name": "LightSteelBlue",
-            "share": 0.15
-          },
-          {
-            "hex": "#637EA2",
-            "name": "SteelBlue",
-            "share": 0.06
+            "share": 1
           }
         ],
         "light": false,

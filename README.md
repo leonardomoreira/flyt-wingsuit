@@ -207,5 +207,6 @@ The `logo` paths are inside the logo packages (`logos/full/…` in `flyt-wingsui
 - **Logos:** they are trademarks of their owners, here only to identify them. This project gives no licence to use them: check each owner's brand guidelines before commercial use. See [LICENSE](LICENSE).
 - **Not affiliated:** Flyt Wingsuit is not affiliated with, sponsored or endorsed by any airline or other organisation it shows.
 - **Brand owners:** to have a logo removed or corrected, write to [hello@flyt.com.br](mailto:hello@flyt.com.br) or [open an issue](https://github.com/leonardomoreira/flyt-wingsuit/issues). Requests are handled promptly.
+- **Terms:** using the site, the packages or the logos means accepting the [terms of use](https://wingsuit.flyt.com.br/terms-of-use/) (no licence to the logos, not for operational aviation use, no warranty). Privacy: [privacy policy](https://wingsuit.flyt.com.br/privacy-policy/) and [cookie policy](https://wingsuit.flyt.com.br/cookies-policy/) (the site sets no cookies).
 - Image files carry no metadata (no text, dates, EXIF/XMP or editor data).
 - The website fonts (Plus Jakarta Sans, JetBrains Mono) are OFL.
