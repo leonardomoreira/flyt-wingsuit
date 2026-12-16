@@ -16,6 +16,7 @@
 | Show logos on a web page | [CSS classes](#css-classes) or the [`<airline-logo>` tag](#the-airline-logo-tag) |
 | Find airlines and logos in code | The [JavaScript API](#javascript) |
 | Skip installing | The same files on the [CDN](#cdn-no-install) |
+| Put only some files in my site | [`npx flyt-wingsuit copy`](#copy-only-the-files-you-need) |
 
 Each entry has three versions:
 
@@ -41,10 +42,10 @@ Also `yarn add`, `pnpm add` or `bun add`. ES module with TypeScript types (`requ
 | --- | --- | --- |
 | `flyt-wingsuit` | The JavaScript API, the `<airline-logo>` tag, the CSS classes and the data | 10 MB |
 | `flyt-wingsuit-tail` | `logos/tail/`: every tail, SVG and PNG | 39 MB |
-| `flyt-wingsuit-symbol` | `logos/symbol/`: every symbol, SVG and PNG | 77 MB |
-| `flyt-wingsuit-logo` | `logos/full/`: every full logo, SVG and PNG | 101 MB |
+| `flyt-wingsuit-symbol` | `logos/symbol/`: every symbol, SVG and PNG | 74 MB |
+| `flyt-wingsuit-logo` | `logos/full/`: every full logo, SVG and PNG | 98 MB |
 
-Only want the image files of one version? Install just that package, for example `npm install flyt-wingsuit-tail`. Your visitors only download the files your pages show.
+Only want the image files of one version? Install just that package, for example `npm install flyt-wingsuit-tail`. Your visitors only download the files your pages show. To put only some of the files in your own site, [copy just those](#copy-only-the-files-you-need).
 
 ### CDN (no install)
 
@@ -131,21 +132,36 @@ export function AirlineTail({ code, size = 32 }) {
 
 ### With Vite, webpack and other bundlers
 
-Bundlers move the code away from the images. Copy the `logos/` folder of each logo package into one folder of your public files (they do not overlap: together they make `logos/tail`, `logos/symbol` and `logos/full`) and tell the package where it is. The `<airline-logo>` tag uses the same setting, or its own `base` attribute.
+Bundlers move the code away from the images. Copy the logos into one folder of your public files with the package's command, and tell the package where it is. The `<airline-logo>` tag uses the same setting, or its own `base` attribute.
 
 ```
-mkdir -p public/flyt-wingsuit
-cp -r node_modules/flyt-wingsuit-*/logos public/flyt-wingsuit/
+npx flyt-wingsuit copy public/flyt-wingsuit
 ```
-
-With pnpm, add the logo packages to your own dependencies so they sit at the top of `node_modules`: `pnpm add flyt-wingsuit flyt-wingsuit-tail flyt-wingsuit-symbol flyt-wingsuit-logo` (keep them at the same version).
 
 ```js
 import { setBase } from 'flyt-wingsuit';
 setBase('/flyt-wingsuit/');   // the folder that has logos/ inside
 ```
 
-Straight from `node_modules` or the CDN, nothing to set: each image is found in its package, next to `flyt-wingsuit`. In Node, `logoUrl()` gives a `file://` URL. Copying the packages yourself? Keep the four folders side by side, with their names, and nothing needs setting either.
+Run it again after updating the package. Straight from `node_modules` or the CDN, nothing to set: each image is found in its package, next to `flyt-wingsuit`. In Node, `logoUrl()` gives a `file://` URL. Copying the packages yourself? Keep the four folders side by side, with their names, and nothing needs setting either.
+
+### Copy only the files you need
+
+`npx flyt-wingsuit copy <folder>` writes `<folder>/logos/tail`, `logos/symbol` and `logos/full`, every file by default. Copy only what your pages use:
+
+| Option | Copies |
+| --- | --- |
+| `--variant tail` | Only the tails. Also `symbol` or `logo`, or a list: `--variant tail,symbol` |
+| `--format auto` | The SVG of each logo, or its PNG when it has no SVG: what `logoUrl()` and the tag load by default |
+| `--format svg` | SVG files only. The few logos without an SVG are left out |
+| `--format png` | PNG files only. Then ask for PNG: `logoUrl(code, { format: 'png' })` or `<airline-logo format="png">` |
+
+```
+# only the tails, as the API loads them: about 25 MB instead of 39 MB
+npx flyt-wingsuit copy public/flyt-wingsuit --variant tail --format auto
+```
+
+It copies into the folder and never deletes, so after changing the options, empty the folder first. With pnpm, run it as `pnpm exec flyt-wingsuit copy …`; with Yarn, `yarn flyt-wingsuit copy …`. `npx flyt-wingsuit --help` lists the options. In a `postinstall` script, leave out `npx`: `"postinstall": "flyt-wingsuit copy public/flyt-wingsuit --format auto"`.
 
 ## Image files
 
