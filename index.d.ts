@@ -27,10 +27,6 @@ export interface Airline {
   readonly light: boolean;
   /** symbol is the brand's real icon (otherwise the full logo fitted to a square) */
   readonly realSymbol: boolean;
-  /** The tail depicts a real airline livery. */
-  readonly realTail: boolean;
-  /** The tail is an original design inspired by the airline’s branding. */
-  readonly originalTail: boolean;
   /** Which variants exist as SVG; the others are PNG only */
   readonly svg: { readonly logo: boolean; readonly symbol: boolean; readonly tail: boolean };
 }

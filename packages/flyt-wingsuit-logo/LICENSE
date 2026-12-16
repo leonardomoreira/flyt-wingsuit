@@ -2,7 +2,7 @@ Flyt Wingsuit is made of two kinds of material, which are licensed differently.
 
 1. Code and compiled data
    The source code (index.js, index.d.ts, flyt-wingsuit.js, lib/, css/ and the catalogue site:
-   index.html, catalog/, examples/) and the compiled airline data (data/) are licensed under the
+   index.html, catalog/, how-to-use/) and the compiled airline data (data/) are licensed under the
    MIT License below. The data is compiled from Wikidata (CC0), Wikipedia infoboxes (CC BY-SA),
    OpenFlights (ODbL) and IVAO; those sources keep their own terms. The fonts in catalog/fonts are
    licensed under the SIL Open Font License; their licence files are in the same folder.

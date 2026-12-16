@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "count": {
     "manufacturer/systems": 43,
     "services/other": 27,
@@ -39,7 +39,7 @@
         "symbol": {
           "png": "logos/symbol/aai-corporation.png",
           "svg": "logos/symbol/aai-corporation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -48,30 +48,23 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.35,
+        "aspect": 1.349,
         "colors": [
           {
-            "hex": "#025697",
-            "name": "SteelBlue",
-            "share": 0.74
+            "hex": "#005394",
+            "name": "DarkSlateBlue",
+            "share": 0.84
           },
           {
-            "hex": "#251A08",
+            "hex": "#211606",
             "name": "Black",
-            "share": 0.11
-          },
-          {
-            "hex": "#7AA7CA",
-            "name": "LightSteelBlue",
-            "share": 0.04
+            "share": 0.16
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -95,7 +88,7 @@
         "symbol": {
           "png": "logos/symbol/aar-corp.png",
           "svg": "logos/symbol/aar-corp.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -104,25 +97,24 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.571,
+        "aspect": 3.563,
         "colors": [
           {
-            "hex": "#073E6C",
+            "hex": "#003B67",
             "name": "DarkSlateBlue",
-            "share": 0.79
+            "share": 0.85
           },
           {
-            "hex": "#1294D8",
-            "name": "SteelBlue",
-            "share": 0.21
+            "hex": "#A1A9B5",
+            "name": "DarkGray",
+            "share": 0.15,
+            "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -195,7 +187,7 @@
         "symbol": {
           "png": "logos/symbol/adam-aircraft-industries.png",
           "svg": "logos/symbol/adam-aircraft-industries.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -204,25 +196,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.016,
+        "aspect": 4.952,
         "colors": [
           {
-            "hex": "#C9D7F3",
-            "name": "LightSteelBlue",
-            "share": 0.09
-          },
-          {
-            "hex": "#919FBC",
-            "name": "LightSlateGray",
-            "share": 0.03
+            "hex": "#191D25",
+            "name": "Black",
+            "share": 1
           }
         ],
-        "light": true,
-        "symbol_light": true,
+        "light": false,
+        "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -246,7 +231,7 @@
         "symbol": {
           "png": "logos/symbol/aena.png",
           "svg": "logos/symbol/aena.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -304,11 +289,11 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.465,
+        "aspect": 3.647,
         "colors": [
           {
-            "hex": "#F15D22",
-            "name": "Tomato",
+            "hex": "#0A285F",
+            "name": "DarkSlateBlue",
             "share": 1
           }
         ],
@@ -339,7 +324,7 @@
         "symbol": {
           "png": "logos/symbol/aeritalia.png",
           "svg": "logos/symbol/aeritalia.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -348,27 +333,19 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.497,
+        "aspect": 3.448,
         "colors": [
           {
-            "hex": "#030303",
+            "hex": "#121219",
             "name": "Black",
-            "share": 0.53,
-            "neutral": true
-          },
-          {
-            "hex": "#343434",
-            "name": "DarkSlateGray",
-            "share": 0.1,
+            "share": 1,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -392,7 +369,7 @@
         "symbol": {
           "png": "logos/symbol/aermacchi.png",
           "svg": "logos/symbol/aermacchi.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -401,41 +378,23 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.761,
+        "aspect": 2.377,
         "colors": [
           {
-            "hex": "#191B2F",
-            "name": "Black",
-            "share": 0.23
-          },
-          {
-            "hex": "#897D5D",
-            "name": "Gray",
-            "share": 0.11
-          },
-          {
-            "hex": "#262E5F",
+            "hex": "#303974",
             "name": "DarkSlateBlue",
-            "share": 0.09
+            "share": 0.92
           },
           {
-            "hex": "#676353",
-            "name": "DimGray",
-            "share": 0.06
-          },
-          {
-            "hex": "#D3D4D4",
-            "name": "LightGray",
-            "share": 0.28,
-            "neutral": true
+            "hex": "#069BC1",
+            "name": "SteelBlue",
+            "share": 0.08
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -459,7 +418,7 @@
         "symbol": {
           "png": "logos/symbol/aero-commander.png",
           "svg": "logos/symbol/aero-commander.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -468,21 +427,25 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 9.901,
+        "aspect": 9.769,
         "colors": [
           {
-            "hex": "#C7C7C7",
-            "name": "Silver",
-            "share": 0.69,
+            "hex": "#72767B",
+            "name": "Gray",
+            "share": 0.88,
+            "neutral": true
+          },
+          {
+            "hex": "#313638",
+            "name": "DarkSlateGray",
+            "share": 0.73,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -506,7 +469,7 @@
         "symbol": {
           "png": "logos/symbol/aero-vodochody.png",
           "svg": "logos/symbol/aero-vodochody.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -608,27 +571,19 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.475,
+        "aspect": 2.521,
         "colors": [
           {
-            "hex": "#0A0806",
+            "hex": "#17171B",
             "name": "Black",
-            "share": 0.43,
-            "neutral": true
-          },
-          {
-            "hex": "#96948C",
-            "name": "Gray",
-            "share": 0.11,
+            "share": 1,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -661,10 +616,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.558,
+        "aspect": 2.525,
         "colors": [
           {
-            "hex": "#007FBB",
+            "hex": "#007FBA",
             "name": "SteelBlue",
             "share": 1
           }
@@ -672,9 +627,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -707,26 +660,24 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.457,
+        "aspect": 2.444,
         "colors": [
           {
-            "hex": "#0580FF",
+            "hex": "#0680FF",
             "name": "RoyalBlue",
-            "share": 0.16
+            "share": 0.15
           },
           {
-            "hex": "#161718",
+            "hex": "#15171A",
             "name": "Black",
-            "share": 0.84,
+            "share": 0.85,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -805,7 +756,7 @@
         "symbol": {
           "png": "logos/symbol/agencia-bolivariana-para-actividades-espaciales.png",
           "svg": "logos/symbol/agencia-bolivariana-para-actividades-espaciales.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -814,30 +765,33 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.632,
+        "aspect": 2.635,
         "colors": [
           {
-            "hex": "#153D6C",
+            "hex": "#093561",
             "name": "DarkSlateBlue",
-            "share": 0.46
+            "share": 0.68
           },
           {
-            "hex": "#476589",
-            "name": "SteelBlue",
-            "share": 0.26
+            "hex": "#534B6B",
+            "name": "DimGray",
+            "share": 0.09
           },
           {
-            "hex": "#F8AC46",
-            "name": "GoldenRod",
+            "hex": "#C61322",
+            "name": "FireBrick",
+            "share": 0.06
+          },
+          {
+            "hex": "#7B3B53",
+            "name": "PaleVioletRed",
             "share": 0.05
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -861,7 +815,7 @@
         "symbol": {
           "png": "logos/symbol/agencia-boliviana-espacial.png",
           "svg": "logos/symbol/agencia-boliviana-espacial.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -911,7 +865,7 @@
         "symbol": {
           "png": "logos/symbol/agusta.png",
           "svg": "logos/symbol/agusta.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -920,41 +874,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.293,
+        "aspect": 3.382,
         "colors": [
           {
-            "hex": "#1938A0",
-            "name": "MidnightBlue",
-            "share": 0.26
-          },
-          {
-            "hex": "#5B6BAD",
-            "name": "SteelBlue",
-            "share": 0.16
-          },
-          {
-            "hex": "#7781B3",
-            "name": "SteelBlue",
-            "share": 0.1
-          },
-          {
-            "hex": "#3853A7",
+            "hex": "#19378E",
             "name": "DarkSlateBlue",
-            "share": 0.09
-          },
-          {
-            "hex": "#A8A5BA",
-            "name": "DarkGray",
-            "share": 0.2,
-            "neutral": true
+            "share": 1
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -978,7 +909,7 @@
         "symbol": {
           "png": "logos/symbol/agustawestland.png",
           "svg": "logos/symbol/agustawestland.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -1483,7 +1414,7 @@
         "symbol": {
           "png": "logos/symbol/air-tractor.png",
           "svg": "logos/symbol/air-tractor.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -1615,7 +1546,7 @@
         "symbol": {
           "png": "logos/symbol/aircastle.png",
           "svg": "logos/symbol/aircastle.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -1641,14 +1572,17 @@
             "name": "Black",
             "share": 0.47,
             "neutral": true
+          },
+          {
+            "hex": "#55B9DF",
+            "name": "SkyBlue",
+            "share": 1
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "has_text"
-        ]
+        "flags": []
       }
     },
     {
@@ -1672,7 +1606,7 @@
         "symbol": {
           "png": "logos/symbol/airports-council-international.png",
           "svg": "logos/symbol/airports-council-international.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -1681,17 +1615,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 0.805,
+        "aspect": 1.778,
         "colors": [
           {
-            "hex": "#244BA6",
+            "hex": "#003A8C",
             "name": "DarkSlateBlue",
-            "share": 0.51
-          },
-          {
-            "hex": "#588ED2",
-            "name": "SteelBlue",
-            "share": 0.32
+            "share": 1
           }
         ],
         "light": false,
@@ -1730,17 +1659,17 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.548,
+        "aspect": 2.719,
         "colors": [
           {
-            "hex": "#00AAE7",
-            "name": "DeepSkyBlue",
-            "share": 0.55
+            "hex": "#61D6F4",
+            "name": "SkyBlue",
+            "share": 0.56
           },
           {
-            "hex": "#517891",
-            "name": "SlateGray",
-            "share": 0.45
+            "hex": "#06255B",
+            "name": "DarkSlateBlue",
+            "share": 0.44
           }
         ],
         "light": false,
@@ -1779,31 +1708,19 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.961,
+        "aspect": 1.971,
         "colors": [
           {
-            "hex": "#3B4249",
-            "name": "DarkSlateGray",
-            "share": 0.07
-          },
-          {
-            "hex": "#6B7580",
-            "name": "SlateGray",
-            "share": 0.05
-          },
-          {
-            "hex": "#030304",
+            "hex": "#11151A",
             "name": "Black",
-            "share": 0.84,
+            "share": 1,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -1980,7 +1897,7 @@
         "symbol": {
           "png": "logos/symbol/alenia-aeronautica.png",
           "svg": "logos/symbol/alenia-aeronautica.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -2187,35 +2104,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.688,
+        "aspect": 2.644,
         "colors": [
           {
-            "hex": "#EB5041",
+            "hex": "#ED423C",
             "name": "Tomato",
-            "share": 0.62
-          },
-          {
-            "hex": "#ED766C",
-            "name": "Salmon",
-            "share": 0.17
-          },
-          {
-            "hex": "#F29A92",
-            "name": "DarkSalmon",
-            "share": 0.09
-          },
-          {
-            "hex": "#F7C9C4",
-            "name": "Pink",
-            "share": 0.06
+            "share": 1
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -2342,7 +2242,7 @@
         "symbol": {
           "png": "logos/symbol/antonov.png",
           "svg": "logos/symbol/antonov.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -2386,7 +2286,7 @@
         "symbol": {
           "png": "logos/symbol/arca-space.png",
           "svg": "logos/symbol/arca-space.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -2514,9 +2414,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "has_text"
-        ]
+        "flags": []
       }
     },
     {
@@ -2742,7 +2640,7 @@
       "logo": {
         "full": {
           "png": "logos/full/army-air-corps.png",
-          "svg": null
+          "svg": "logos/full/army-air-corps.svg"
         },
         "symbol": {
           "png": "logos/symbol/army-air-corps.png",
@@ -2755,43 +2653,35 @@
           "symbol": "logos/thumb/army-air-corps-symbol.webp",
           "tail": null
         },
-        "vector": false,
+        "vector": true,
         "aspect": 0.838,
         "colors": [
           {
-            "hex": "#53742C",
-            "name": "DarkOliveGreen",
-            "share": 0.14
+            "hex": "#00753C",
+            "name": "SeaGreen",
+            "share": 0.25
           },
           {
-            "hex": "#4C6333",
-            "name": "DarkOliveGreen",
-            "share": 0.06
-          },
-          {
-            "hex": "#7C9C53",
-            "name": "OliveDrab",
-            "share": 0.03
-          },
-          {
-            "hex": "#939394",
-            "name": "Gray",
-            "share": 0.15,
+            "hex": "#101515",
+            "name": "Black",
+            "share": 0.35,
             "neutral": true
           },
           {
             "hex": "#00247D",
             "name": "MidnightBlue",
             "share": 0.75
+          },
+          {
+            "hex": "#CE1126",
+            "name": "Crimson",
+            "share": 0.25
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "low_res",
-          "bg_removed"
-        ]
+        "flags": []
       }
     },
     {
@@ -2815,7 +2705,7 @@
         "symbol": {
           "png": "logos/symbol/astrobotic-technology.png",
           "svg": "logos/symbol/astrobotic-technology.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -3161,30 +3051,19 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.802,
+        "aspect": 3.927,
         "colors": [
           {
-            "hex": "#0B0904",
+            "hex": "#181512",
             "name": "Black",
-            "share": 0.43
-          },
-          {
-            "hex": "#2D2917",
-            "name": "Black",
-            "share": 0.26
-          },
-          {
-            "hex": "#59533B",
-            "name": "DimGray",
-            "share": 0.04
+            "share": 1,
+            "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -3208,7 +3087,7 @@
         "symbol": {
           "png": "logos/symbol/aviadvigatel.png",
           "svg": "logos/symbol/aviadvigatel.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -3217,30 +3096,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.907,
+        "aspect": 4,
         "colors": [
           {
-            "hex": "#044784",
+            "hex": "#004481",
             "name": "DarkSlateBlue",
-            "share": 0.62
-          },
-          {
-            "hex": "#4579A7",
-            "name": "SteelBlue",
-            "share": 0.27
-          },
-          {
-            "hex": "#96B4CD",
-            "name": "LightSteelBlue",
-            "share": 0.06
+            "share": 1
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -3422,7 +3289,7 @@
         "symbol": {
           "png": "logos/symbol/avioane-craiova.png",
           "svg": "logos/symbol/avioane-craiova.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -3431,25 +3298,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.752,
+        "aspect": 5.69,
         "colors": [
           {
-            "hex": "#FBD7C6",
-            "name": "PeachPuff",
-            "share": 0.21
-          },
-          {
-            "hex": "#7DA0A7",
-            "name": "CadetBlue",
-            "share": 0.05
+            "hex": "#191E2E",
+            "name": "Black",
+            "share": 1
           }
         ],
-        "light": true,
-        "symbol_light": true,
+        "light": false,
+        "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -3616,7 +3476,7 @@
         "symbol": {
           "png": "logos/symbol/azercosmos.png",
           "svg": "logos/symbol/azercosmos.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -3625,26 +3485,24 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.608,
+        "aspect": 4.438,
         "colors": [
           {
-            "hex": "#005EB8",
+            "hex": "#1B7BF2",
             "name": "RoyalBlue",
-            "share": 0.32
+            "share": 0.33
           },
           {
-            "hex": "#272727",
+            "hex": "#111111",
             "name": "Black",
-            "share": 0.68,
+            "share": 0.67,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -3668,7 +3526,7 @@
         "symbol": {
           "png": "logos/symbol/babcock-international.png",
           "svg": "logos/symbol/babcock-international.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -3721,21 +3579,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 10.355,
+        "aspect": 6.161,
         "colors": [
           {
-            "hex": "#FFFFFF",
-            "name": "White",
-            "share": 1,
-            "neutral": true
+            "hex": "#FF0033",
+            "name": "Crimson",
+            "share": 0.77
           }
         ],
-        "light": true,
-        "symbol_light": true,
+        "light": false,
+        "symbol_light": false,
         "background": "#FF0033",
-        "flags": [
-          "plate_removed"
-        ]
+        "flags": []
       }
     },
     {
@@ -3768,21 +3623,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.154,
+        "aspect": 1.006,
         "colors": [
           {
-            "hex": "#FFFFFF",
-            "name": "White",
-            "share": 1,
-            "neutral": true
+            "hex": "#4CADC7",
+            "name": "SkyBlue",
+            "share": 0.81
           }
         ],
-        "light": true,
-        "symbol_light": true,
+        "light": false,
+        "symbol_light": false,
         "background": "#4CADC7",
-        "flags": [
-          "plate_removed"
-        ]
+        "flags": []
       }
     },
     {
@@ -4428,30 +4280,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.082,
+        "aspect": 4.089,
         "colors": [
           {
-            "hex": "#2D2C1A",
+            "hex": "#211E19",
             "name": "Black",
-            "share": 0.66
-          },
-          {
-            "hex": "#080700",
-            "name": "Black",
-            "share": 0.21
-          },
-          {
-            "hex": "#62604D",
-            "name": "DimGray",
-            "share": 0.05
+            "share": 1
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -4519,7 +4359,7 @@
         "symbol": {
           "png": "logos/symbol/boeing.png",
           "svg": "logos/symbol/boeing.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -4729,7 +4569,7 @@
         "symbol": {
           "png": "logos/symbol/boom-technology.png",
           "svg": "logos/symbol/boom-technology.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -4823,7 +4663,7 @@
       "logo": {
         "full": {
           "png": "logos/full/brazilian-army-aviation.png",
-          "svg": null
+          "svg": "logos/full/brazilian-army-aviation.svg"
         },
         "symbol": {
           "png": "logos/symbol/brazilian-army-aviation.png",
@@ -4836,28 +4676,28 @@
           "symbol": "logos/thumb/brazilian-army-aviation-symbol.webp",
           "tail": null
         },
-        "vector": false,
-        "aspect": 0.99,
+        "vector": true,
+        "aspect": 1,
         "colors": [
           {
-            "hex": "#B5CCDB",
-            "name": "LightSteelBlue",
-            "share": 0.25
+            "hex": "#8DDAFE",
+            "name": "SkyBlue",
+            "share": 0.3
           },
           {
-            "hex": "#FDCB44",
-            "name": "GoldenRod",
-            "share": 0.15
+            "hex": "#E1BF00",
+            "name": "Gold",
+            "share": 0.28
           },
           {
-            "hex": "#E31302",
+            "hex": "#DE0000",
             "name": "Red",
-            "share": 0.1
+            "share": 0.07
           },
           {
-            "hex": "#BC1302",
-            "name": "FireBrick",
-            "share": 0.04
+            "hex": "#1554A1",
+            "name": "DarkSlateBlue",
+            "share": 0.05
           },
           {
             "hex": "#006C3B",
@@ -4868,9 +4708,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "bg_removed"
-        ]
+        "flags": []
       }
     },
     {
@@ -4889,7 +4727,7 @@
       "logo": {
         "full": {
           "png": "logos/full/brazilian-naval-aviation.png",
-          "svg": null
+          "svg": "logos/full/brazilian-naval-aviation.svg"
         },
         "symbol": {
           "png": "logos/symbol/brazilian-naval-aviation.png",
@@ -4902,8 +4740,8 @@
           "symbol": "logos/thumb/brazilian-naval-aviation-symbol.webp",
           "tail": null
         },
-        "vector": false,
-        "aspect": 0.664,
+        "vector": true,
+        "aspect": 0.667,
         "colors": [
           {
             "hex": "#395294",
@@ -4921,8 +4759,8 @@
             "share": 0.1
           },
           {
-            "hex": "#E2CD8D",
-            "name": "PaleGoldenRod",
+            "hex": "#DAC485",
+            "name": "BurlyWood",
             "share": 0.05
           },
           {
@@ -4934,9 +4772,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "svg_fallback"
-        ]
+        "flags": []
       }
     },
     {
@@ -5018,27 +4854,19 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.859,
+        "aspect": 3.862,
         "colors": [
           {
-            "hex": "#252525",
+            "hex": "#1B1B1C",
             "name": "Black",
-            "share": 0.21,
-            "neutral": true
-          },
-          {
-            "hex": "#595959",
-            "name": "DimGray",
-            "share": 0.19,
+            "share": 1,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -5071,10 +4899,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.584,
+        "aspect": 2.586,
         "colors": [
           {
-            "hex": "#000000",
+            "hex": "#141414",
             "name": "Black",
             "share": 1,
             "neutral": true
@@ -5083,9 +4911,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -5305,7 +5131,7 @@
         "symbol": {
           "png": "logos/symbol/cae-inc.png",
           "svg": "logos/symbol/cae-inc.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -5502,7 +5328,7 @@
         "symbol": {
           "png": "logos/symbol/casa.png",
           "svg": "logos/symbol/casa.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -6034,7 +5860,7 @@
         "symbol": {
           "png": "logos/symbol/cirrus-aircraft.png",
           "svg": "logos/symbol/cirrus-aircraft.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -6043,27 +5869,19 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.367,
+        "aspect": 4.793,
         "colors": [
           {
-            "hex": "#030303",
+            "hex": "#000000",
             "name": "Black",
-            "share": 0.41,
-            "neutral": true
-          },
-          {
-            "hex": "#8D8D8D",
-            "name": "Gray",
-            "share": 0.12,
+            "share": 1,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -6150,20 +5968,33 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 0.777,
+        "aspect": 0.764,
         "colors": [
           {
-            "hex": "#213381",
+            "hex": "#1A2B69",
             "name": "DarkSlateBlue",
-            "share": 0.93
+            "share": 0.27
+          },
+          {
+            "hex": "#1D83B3",
+            "name": "SteelBlue",
+            "share": 0.23
+          },
+          {
+            "hex": "#1B4B84",
+            "name": "DarkSlateBlue",
+            "share": 0.14
+          },
+          {
+            "hex": "#1FB5DD",
+            "name": "DeepSkyBlue",
+            "share": 0.12
           }
         ],
         "light": false,
         "symbol_light": false,
-        "background": "#213381",
-        "flags": [
-          "plate_removed"
-        ]
+        "background": null,
+        "flags": []
       }
     },
     {
@@ -6341,7 +6172,7 @@
         "symbol": {
           "png": "logos/symbol/cnes.png",
           "svg": "logos/symbol/cnes.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -6704,7 +6535,7 @@
         "symbol": {
           "png": "logos/symbol/comac.png",
           "svg": "logos/symbol/comac.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -6841,11 +6672,11 @@
       "logo": {
         "full": {
           "png": "logos/full/consolidated-aircraft.png",
-          "svg": null
+          "svg": "logos/full/consolidated-aircraft.svg"
         },
         "symbol": {
           "png": "logos/symbol/consolidated-aircraft.png",
-          "svg": null,
+          "svg": "logos/symbol/consolidated-aircraft.svg",
           "kind": "logo"
         },
         "tail": null,
@@ -6854,22 +6685,20 @@
           "symbol": "logos/thumb/consolidated-aircraft-symbol.webp",
           "tail": null
         },
-        "vector": false,
+        "vector": true,
         "aspect": 1.047,
         "colors": [
           {
-            "hex": "#141414",
+            "hex": "#181719",
             "name": "Black",
-            "share": 0.29,
+            "share": 1,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "bg_removed"
-        ]
+        "flags": []
       }
     },
     {
@@ -7251,30 +7080,23 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.463,
+        "aspect": 2.959,
         "colors": [
           {
-            "hex": "#013164",
+            "hex": "#082E59",
             "name": "DarkSlateBlue",
-            "share": 0.74
+            "share": 0.88
           },
           {
-            "hex": "#B5091D",
+            "hex": "#BA1024",
             "name": "FireBrick",
-            "share": 0.11
-          },
-          {
-            "hex": "#42678F",
-            "name": "SteelBlue",
-            "share": 0.1
+            "share": 0.12
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -7298,7 +7120,7 @@
         "symbol": {
           "png": "logos/symbol/czechoslovak-group.png",
           "svg": "logos/symbol/czechoslovak-group.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -7347,7 +7169,7 @@
         "symbol": {
           "png": "logos/symbol/dasa.png",
           "svg": "logos/symbol/dasa.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -7397,7 +7219,7 @@
         "symbol": {
           "png": "logos/symbol/dassault-aviation.png",
           "svg": "logos/symbol/dassault-aviation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -7442,7 +7264,7 @@
         "symbol": {
           "png": "logos/symbol/deutsche-flugsicherung.png",
           "svg": "logos/symbol/deutsche-flugsicherung.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -7535,7 +7357,7 @@
         "symbol": {
           "png": "logos/symbol/diamond-aircraft-industries.png",
           "svg": "logos/symbol/diamond-aircraft-industries.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -7791,10 +7613,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.241,
+        "aspect": 1.244,
         "colors": [
           {
-            "hex": "#000000",
+            "hex": "#111111",
             "name": "Black",
             "share": 1,
             "neutral": true
@@ -7803,9 +7625,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -7878,12 +7698,12 @@
       "logo": {
         "full": {
           "png": "logos/full/dowty-rotol.png",
-          "svg": null
+          "svg": "logos/full/dowty-rotol.svg"
         },
         "symbol": {
           "png": "logos/symbol/dowty-rotol.png",
-          "svg": null,
-          "kind": "logo"
+          "svg": "logos/symbol/dowty-rotol.svg",
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -7891,37 +7711,19 @@
           "symbol": "logos/thumb/dowty-rotol-symbol.webp",
           "tail": null
         },
-        "vector": false,
-        "aspect": 4.213,
+        "vector": true,
+        "aspect": 4.268,
         "colors": [
           {
-            "hex": "#2A499C",
+            "hex": "#254795",
             "name": "DarkSlateBlue",
-            "share": 0.65
-          },
-          {
-            "hex": "#7786AA",
-            "name": "LightSlateGray",
-            "share": 0.11
-          },
-          {
-            "hex": "#B7C9E3",
-            "name": "LightSteelBlue",
-            "share": 0.07
-          },
-          {
-            "hex": "#324984",
-            "name": "DarkSlateBlue",
-            "share": 0.04
+            "share": 1
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "low_res",
-          "plate_removed"
-        ]
+        "flags": []
       }
     },
     {
@@ -7940,7 +7742,7 @@
       "logo": {
         "full": {
           "png": "logos/full/dutch-naval-aviation-service.png",
-          "svg": null
+          "svg": "logos/full/dutch-naval-aviation-service.svg"
         },
         "symbol": {
           "png": "logos/symbol/dutch-naval-aviation-service.png",
@@ -7953,41 +7755,40 @@
           "symbol": "logos/thumb/dutch-naval-aviation-service-symbol.webp",
           "tail": null
         },
-        "vector": false,
-        "aspect": 0.863,
+        "vector": true,
+        "aspect": 0.878,
         "colors": [
           {
-            "hex": "#322584",
+            "hex": "#29247C",
             "name": "MidnightBlue",
-            "share": 0.14
+            "share": 0.28
           },
           {
-            "hex": "#332B6C",
-            "name": "DarkSlateBlue",
+            "hex": "#078736",
+            "name": "ForestGreen",
+            "share": 0.1
+          },
+          {
+            "hex": "#D7A83A",
+            "name": "GoldenRod",
+            "share": 0.1
+          },
+          {
+            "hex": "#03699C",
+            "name": "SteelBlue",
             "share": 0.08
           },
           {
-            "hex": "#BC9B2C",
-            "name": "DarkGoldenRod",
-            "share": 0.05
-          },
-          {
-            "hex": "#004B14",
-            "name": "DarkGreen",
-            "share": 0.05
-          },
-          {
-            "hex": "#21468B",
-            "name": "DarkSlateBlue",
-            "share": 0.31
+            "hex": "#11111B",
+            "name": "Black",
+            "share": 0.28,
+            "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "bg_removed"
-        ]
+        "flags": []
       }
     },
     {
@@ -8130,7 +7931,7 @@
         "symbol": {
           "png": "logos/symbol/ecuadorian-civilian-space-agency.png",
           "svg": "logos/symbol/ecuadorian-civilian-space-agency.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -8139,21 +7940,34 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 0.941,
+        "aspect": 1.041,
         "colors": [
           {
-            "hex": "#010101",
-            "name": "Black",
-            "share": 0.78,
+            "hex": "#F5D106",
+            "name": "Gold",
+            "share": 0.1
+          },
+          {
+            "hex": "#153E93",
+            "name": "DarkSlateBlue",
+            "share": 0.08
+          },
+          {
+            "hex": "#DB1D2B",
+            "name": "Crimson",
+            "share": 0.05
+          },
+          {
+            "hex": "#9B9EA4",
+            "name": "DarkGray",
+            "share": 0.23,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
-        "background": "#010101",
-        "flags": [
-          "traced"
-        ]
+        "background": null,
+        "flags": []
       }
     },
     {
@@ -8295,22 +8109,17 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.399,
+        "aspect": 1.387,
         "colors": [
           {
-            "hex": "#ED181F",
-            "name": "Red",
-            "share": 0.12
+            "hex": "#F02E26",
+            "name": "Tomato",
+            "share": 0.26
           },
           {
-            "hex": "#F47376",
-            "name": "LightCoral",
-            "share": 0.04
-          },
-          {
-            "hex": "#060505",
+            "hex": "#111111",
             "name": "Black",
-            "share": 0.25,
+            "share": 0.74,
             "neutral": true
           }
         ],
@@ -8388,7 +8197,7 @@
         "symbol": {
           "png": "logos/symbol/embraer.png",
           "svg": "logos/symbol/embraer.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -8490,17 +8299,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.435,
+        "aspect": 5.138,
         "colors": [
           {
-            "hex": "#EE1C24",
+            "hex": "#ED1C24",
             "name": "Red",
-            "share": 0.91
-          },
-          {
-            "hex": "#F42D52",
-            "name": "Crimson",
-            "share": 0.04
+            "share": 1
           }
         ],
         "light": false,
@@ -8581,7 +8385,7 @@
         "symbol": {
           "png": "logos/symbol/enav.png",
           "svg": "logos/symbol/enav.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -9041,7 +8845,7 @@
         "symbol": {
           "png": "logos/symbol/eurocontrol.png",
           "svg": "logos/symbol/eurocontrol.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -9050,16 +8854,16 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 0.99,
+        "aspect": 0.989,
         "colors": [
           {
-            "hex": "#00426C",
-            "name": "SteelBlue",
+            "hex": "#003366",
+            "name": "DarkSlateBlue",
             "share": 0.74
           },
           {
-            "hex": "#008DBB",
-            "name": "SteelBlue",
+            "hex": "#2990EA",
+            "name": "CornflowerBlue",
             "share": 0.26
           }
         ],
@@ -9193,7 +8997,7 @@
         "symbol": {
           "png": "logos/symbol/european-space-agency.png",
           "svg": "logos/symbol/european-space-agency.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -9286,7 +9090,7 @@
         "symbol": {
           "png": "logos/symbol/european-union-aviation-safety-agency.png",
           "svg": "logos/symbol/european-union-aviation-safety-agency.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -9335,7 +9139,7 @@
         "symbol": {
           "png": "logos/symbol/fabrica-argentina-de-aviones.png",
           "svg": "logos/symbol/fabrica-argentina-de-aviones.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -9429,7 +9233,7 @@
         "symbol": {
           "png": "logos/symbol/federal-aviation-administration.png",
           "svg": "logos/symbol/federal-aviation-administration.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -9438,27 +9242,27 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 3.393,
         "colors": [
           {
             "hex": "#091F62",
             "name": "MidnightBlue",
-            "share": 0.38
+            "share": 0.55
           },
           {
             "hex": "#D4B76A",
             "name": "DarkKhaki",
-            "share": 0.19
+            "share": 0.12
           },
           {
             "hex": "#0A6826",
             "name": "DarkGreen",
-            "share": 0.18
+            "share": 0.11
           },
           {
             "hex": "#A87B00",
             "name": "DarkGoldenRod",
-            "share": 0.1
+            "share": 0.07
           }
         ],
         "light": false,
@@ -9488,7 +9292,7 @@
         "symbol": {
           "png": "logos/symbol/fiat-aviazione.png",
           "svg": "logos/symbol/fiat-aviazione.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -9497,12 +9301,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.062,
+        "aspect": 2.049,
         "colors": [
           {
-            "hex": "#020202",
+            "hex": "#010101",
             "name": "Black",
-            "share": 0.76,
+            "share": 1,
             "neutral": true
           }
         ],
@@ -9639,7 +9443,7 @@
         "symbol": {
           "png": "logos/symbol/fl-technics.png",
           "svg": "logos/symbol/fl-technics.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -9648,25 +9452,19 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.817,
+        "aspect": 6.461,
         "colors": [
           {
-            "hex": "#000E18",
+            "hex": "#000000",
             "name": "Black",
-            "share": 0.64
-          },
-          {
-            "hex": "#2E3292",
-            "name": "MidnightBlue",
-            "share": 0.36
+            "share": 1,
+            "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -9690,7 +9488,7 @@
         "symbol": {
           "png": "logos/symbol/flightaware.png",
           "svg": "logos/symbol/flightaware.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -9739,7 +9537,7 @@
         "symbol": {
           "png": "logos/symbol/flightradar24.png",
           "svg": "logos/symbol/flightradar24.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -9840,7 +9638,7 @@
         "symbol": {
           "png": "logos/symbol/focke-wulf.png",
           "svg": "logos/symbol/focke-wulf.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -10000,7 +9798,7 @@
         "symbol": {
           "png": "logos/symbol/fraport.png",
           "svg": "logos/symbol/fraport.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -10304,7 +10102,7 @@
         "symbol": {
           "png": "logos/symbol/gategroup.png",
           "svg": "logos/symbol/gategroup.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -10348,7 +10146,7 @@
         "symbol": {
           "png": "logos/symbol/ge-aerospace.png",
           "svg": "logos/symbol/ge-aerospace.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -10392,7 +10190,7 @@
         "symbol": {
           "png": "logos/symbol/general-atomics.png",
           "svg": "logos/symbol/general-atomics.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -10437,7 +10235,7 @@
         "symbol": {
           "png": "logos/symbol/general-atomics-aeronautical-systems.png",
           "svg": "logos/symbol/general-atomics-aeronautical-systems.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -10629,7 +10427,7 @@
         "symbol": {
           "png": "logos/symbol/german-aerospace-center.png",
           "svg": "logos/symbol/german-aerospace-center.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -10936,25 +10734,23 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.611,
+        "aspect": 2.606,
         "colors": [
           {
-            "hex": "#E00134",
-            "name": "Crimson",
-            "share": 0.8
+            "hex": "#E2001A",
+            "name": "Red",
+            "share": 0.94
           },
           {
-            "hex": "#ED3C64",
-            "name": "Crimson",
-            "share": 0.04
+            "hex": "#130817",
+            "name": "Black",
+            "share": 0.06
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -11036,27 +10832,19 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.045,
+        "aspect": 1.044,
         "colors": [
           {
-            "hex": "#020202",
+            "hex": "#121212",
             "name": "Black",
-            "share": 0.51,
-            "neutral": true
-          },
-          {
-            "hex": "#808080",
-            "name": "Gray",
-            "share": 0.11,
+            "share": 0.62,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -11080,7 +10868,7 @@
         "symbol": {
           "png": "logos/symbol/grob-aircraft.png",
           "svg": "logos/symbol/grob-aircraft.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -11125,7 +10913,7 @@
         "symbol": {
           "png": "logos/symbol/groupe-adp.png",
           "svg": "logos/symbol/groupe-adp.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -11484,30 +11272,19 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.748,
+        "aspect": 1.783,
         "colors": [
           {
-            "hex": "#29261A",
+            "hex": "#1B1510",
             "name": "Black",
-            "share": 0.36
-          },
-          {
-            "hex": "#5D5B4D",
-            "name": "DimGray",
-            "share": 0.17
-          },
-          {
-            "hex": "#060400",
-            "name": "Black",
-            "share": 0.15
+            "share": 1,
+            "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -11576,7 +11353,7 @@
         "symbol": {
           "png": "logos/symbol/hanwha-aerospace.png",
           "svg": "logos/symbol/hanwha-aerospace.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -11631,7 +11408,7 @@
         "symbol": {
           "png": "logos/symbol/harbin-aircraft-manufacturing-corporation.png",
           "svg": "logos/symbol/harbin-aircraft-manufacturing-corporation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -11640,30 +11417,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 8.772,
+        "aspect": 6.667,
         "colors": [
           {
-            "hex": "#5BACD6",
-            "name": "LightSkyBlue",
-            "share": 0.52
-          },
-          {
-            "hex": "#1484C0",
+            "hex": "#0082C1",
             "name": "SteelBlue",
-            "share": 0.36
-          },
-          {
-            "hex": "#A4D1E7",
-            "name": "LightBlue",
-            "share": 0.12
+            "share": 1
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -11687,7 +11452,7 @@
         "symbol": {
           "png": "logos/symbol/heart-aerospace.png",
           "svg": "logos/symbol/heart-aerospace.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -11732,7 +11497,7 @@
         "symbol": {
           "png": "logos/symbol/heathrow-airport-holdings.png",
           "svg": "logos/symbol/heathrow-airport-holdings.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -11791,31 +11556,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.348,
+        "aspect": 6.953,
         "colors": [
           {
-            "hex": "#32335E",
+            "hex": "#163966",
             "name": "DarkSlateBlue",
-            "share": 0.28
-          },
-          {
-            "hex": "#58608F",
-            "name": "SteelBlue",
-            "share": 0.22
-          },
-          {
-            "hex": "#8C8B9B",
-            "name": "LightSlateGray",
-            "share": 0.16,
-            "neutral": true
+            "share": 1
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -11976,7 +11728,7 @@
         "symbol": {
           "png": "logos/symbol/hispano-suiza.png",
           "svg": "logos/symbol/hispano-suiza.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -12171,7 +11923,7 @@
         "symbol": {
           "png": "logos/symbol/hongdu.png",
           "svg": "logos/symbol/hongdu.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -12180,35 +11932,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.861,
+        "aspect": 3.98,
         "colors": [
           {
-            "hex": "#1286CA",
+            "hex": "#0082C1",
             "name": "SteelBlue",
-            "share": 0.51
-          },
-          {
-            "hex": "#64AEDB",
-            "name": "LightSkyBlue",
-            "share": 0.33
-          },
-          {
-            "hex": "#A8D1EA",
-            "name": "LightBlue",
-            "share": 0.1
-          },
-          {
-            "hex": "#2084A9",
-            "name": "SteelBlue",
-            "share": 0.06
+            "share": 1
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -12241,27 +11976,19 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.564,
+        "aspect": 2.529,
         "colors": [
           {
-            "hex": "#030303",
+            "hex": "#161616",
             "name": "Black",
-            "share": 0.46,
-            "neutral": true
-          },
-          {
-            "hex": "#8E8E8E",
-            "name": "Gray",
-            "share": 0.17,
+            "share": 1,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -12285,7 +12012,7 @@
         "symbol": {
           "png": "logos/symbol/hughes-helicopters.png",
           "svg": "logos/symbol/hughes-helicopters.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -12294,17 +12021,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 6.271,
+        "aspect": 6.69,
         "colors": [
           {
             "hex": "#234498",
             "name": "DarkSlateBlue",
-            "share": 0.2
-          },
-          {
-            "hex": "#7A8EC1",
-            "name": "SteelBlue",
-            "share": 0.02
+            "share": 1
           }
         ],
         "light": false,
@@ -12446,7 +12168,7 @@
         "symbol": {
           "png": "logos/symbol/icon-aircraft.png",
           "svg": "logos/symbol/icon-aircraft.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -12698,31 +12420,19 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 0.994,
+        "aspect": 1,
         "colors": [
           {
-            "hex": "#120505",
+            "hex": "#151313",
             "name": "Black",
-            "share": 0.27
-          },
-          {
-            "hex": "#46393A",
-            "name": "DarkSlateGray",
-            "share": 0.04
-          },
-          {
-            "hex": "#84797A",
-            "name": "Gray",
-            "share": 0.07,
+            "share": 1,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -12746,7 +12456,7 @@
         "symbol": {
           "png": "logos/symbol/infraero.png",
           "svg": "logos/symbol/infraero.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -12809,30 +12519,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.541,
+        "aspect": 2.737,
         "colors": [
           {
-            "hex": "#063160",
+            "hex": "#003968",
             "name": "DarkSlateBlue",
-            "share": 0.49
-          },
-          {
-            "hex": "#5A758E",
-            "name": "SlateGray",
-            "share": 0.17
-          },
-          {
-            "hex": "#869BAD",
-            "name": "LightSlateGray",
-            "share": 0.14
+            "share": 1
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -12856,7 +12554,7 @@
         "symbol": {
           "png": "logos/symbol/international-aero-engines.png",
           "svg": "logos/symbol/international-aero-engines.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -12906,7 +12604,7 @@
         "symbol": {
           "png": "logos/symbol/international-air-transport-association.png",
           "svg": "logos/symbol/international-air-transport-association.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -12915,11 +12613,11 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.56,
+        "aspect": 1.58,
         "colors": [
           {
-            "hex": "#004E81",
-            "name": "SteelBlue",
+            "hex": "#1E32FA",
+            "name": "MediumBlue",
             "share": 1
           }
         ],
@@ -12950,7 +12648,7 @@
         "symbol": {
           "png": "logos/symbol/international-airlines-group.png",
           "svg": "logos/symbol/international-airlines-group.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -13435,7 +13133,7 @@
         "symbol": {
           "png": "logos/symbol/isavia.png",
           "svg": "logos/symbol/isavia.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -13641,9 +13339,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "has_text"
-        ]
+        "flags": []
       }
     },
     {
@@ -13711,12 +13407,12 @@
       "logo": {
         "full": {
           "png": "logos/full/israel-aerospace-industries.png",
-          "svg": null
+          "svg": "logos/full/israel-aerospace-industries.svg"
         },
         "symbol": {
           "png": "logos/symbol/israel-aerospace-industries.png",
-          "svg": null,
-          "kind": "logo"
+          "svg": "logos/symbol/israel-aerospace-industries.svg",
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -13724,19 +13420,13 @@
           "symbol": "logos/thumb/israel-aerospace-industries-symbol.webp",
           "tail": null
         },
-        "vector": false,
-        "aspect": 2.284,
+        "vector": true,
+        "aspect": 2.236,
         "colors": [
           {
-            "hex": "#0374FB",
-            "name": "RoyalBlue",
-            "share": 0.09
-          },
-          {
-            "hex": "#DCDBDB",
-            "name": "Gainsboro",
-            "share": 0.4,
-            "neutral": true
+            "hex": "#1275B9",
+            "name": "SteelBlue",
+            "share": 1
           }
         ],
         "light": false,
@@ -14099,7 +13789,7 @@
         "symbol": {
           "png": "logos/symbol/jeppesen.png",
           "svg": "logos/symbol/jeppesen.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -14119,6 +13809,17 @@
             "hex": "#000000",
             "name": "Black",
             "share": 0.67,
+            "neutral": true
+          },
+          {
+            "hex": "#003369",
+            "name": "DarkSlateBlue",
+            "share": 0.12
+          },
+          {
+            "hex": "#C7C8CA",
+            "name": "Silver",
+            "share": 0.29,
             "neutral": true
           }
         ],
@@ -14149,7 +13850,7 @@
         "symbol": {
           "png": "logos/symbol/kaman-corporation.png",
           "svg": "logos/symbol/kaman-corporation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -14158,21 +13859,24 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.208,
+        "aspect": 6.347,
         "colors": [
           {
-            "hex": "#FFFFFF",
-            "name": "White",
-            "share": 1,
+            "hex": "#F05329",
+            "name": "Tomato",
+            "share": 0.23
+          },
+          {
+            "hex": "#000000",
+            "name": "Black",
+            "share": 0.77,
             "neutral": true
           }
         ],
-        "light": true,
-        "symbol_light": true,
-        "background": "#3465CB",
-        "flags": [
-          "plate_removed"
-        ]
+        "light": false,
+        "symbol_light": false,
+        "background": null,
+        "flags": []
       }
     },
     {
@@ -14205,10 +13909,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.232,
+        "aspect": 1.225,
         "colors": [
           {
-            "hex": "#A70632",
+            "hex": "#A80631",
             "name": "Brown",
             "share": 1
           }
@@ -14216,9 +13920,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -14389,25 +14091,19 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.843,
+        "aspect": 3.867,
         "colors": [
           {
-            "hex": "#171609",
+            "hex": "#171411",
             "name": "Black",
-            "share": 0.83
-          },
-          {
-            "hex": "#363320",
-            "name": "DarkSlateGray",
-            "share": 0.15
+            "share": 1,
+            "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -14481,11 +14177,11 @@
       "logo": {
         "full": {
           "png": "logos/full/kenya-army-aviation.png",
-          "svg": null
+          "svg": "logos/full/kenya-army-aviation.svg"
         },
         "symbol": {
           "png": "logos/symbol/kenya-army-aviation.png",
-          "svg": null,
+          "svg": "logos/symbol/kenya-army-aviation.svg",
           "kind": "logo"
         },
         "tail": null,
@@ -14494,28 +14190,34 @@
           "symbol": "logos/thumb/kenya-army-aviation-symbol.webp",
           "tail": null
         },
-        "vector": false,
-        "aspect": 0.897,
+        "vector": true,
+        "aspect": 0.898,
         "colors": [
           {
-            "hex": "#F3C424",
-            "name": "Gold",
-            "share": 0.09
+            "hex": "#CE9446",
+            "name": "Peru",
+            "share": 0.17
           },
           {
-            "hex": "#F4E394",
+            "hex": "#FDDA63",
             "name": "Khaki",
-            "share": 0.05
+            "share": 0.13
           },
           {
-            "hex": "#DCC344",
-            "name": "GoldenRod",
-            "share": 0.05
+            "hex": "#BA2828",
+            "name": "FireBrick",
+            "share": 0.07
           },
           {
-            "hex": "#008202",
-            "name": "Green",
-            "share": 0.05
+            "hex": "#008124",
+            "name": "ForestGreen",
+            "share": 0.06
+          },
+          {
+            "hex": "#151718",
+            "name": "Black",
+            "share": 0.23,
+            "neutral": true
           }
         ],
         "light": false,
@@ -14545,7 +14247,7 @@
         "symbol": {
           "png": "logos/symbol/keystone-aircraft.png",
           "svg": "logos/symbol/keystone-aircraft.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -14554,26 +14256,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.755,
+        "aspect": 2.486,
         "colors": [
           {
-            "hex": "#3D3C2F",
-            "name": "DarkSlateGray",
-            "share": 0.13
-          },
-          {
-            "hex": "#19180D",
+            "hex": "#25221F",
             "name": "Black",
-            "share": 0.52,
-            "neutral": true
+            "share": 1
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -14642,7 +14336,7 @@
         "symbol": {
           "png": "logos/symbol/klimov.png",
           "svg": "logos/symbol/klimov.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -14651,25 +14345,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 10,
+        "aspect": 9.954,
         "colors": [
           {
-            "hex": "#2B4E97",
+            "hex": "#2A4D99",
             "name": "DarkSlateBlue",
-            "share": 0.88
-          },
-          {
-            "hex": "#445B8A",
-            "name": "SteelBlue",
-            "share": 0.11
+            "share": 1
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -14693,7 +14380,7 @@
         "symbol": {
           "png": "logos/symbol/kongsberg-defence-and-aerospace.png",
           "svg": "logos/symbol/kongsberg-defence-and-aerospace.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -14702,22 +14389,22 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.01,
+        "aspect": 5.254,
         "colors": [
           {
-            "hex": "#D71539",
-            "name": "Crimson",
-            "share": 0.77
-          },
-          {
-            "hex": "#FFF572",
-            "name": "Khaki",
-            "share": 0.12
-          },
-          {
-            "hex": "#001639",
+            "hex": "#15263A",
             "name": "Black",
-            "share": 0.1
+            "share": 0.53
+          },
+          {
+            "hex": "#D71E3A",
+            "name": "Crimson",
+            "share": 0.38
+          },
+          {
+            "hex": "#FCF17A",
+            "name": "Khaki",
+            "share": 0.05
           }
         ],
         "light": false,
@@ -14747,7 +14434,7 @@
         "symbol": {
           "png": "logos/symbol/korea-aerospace-administration.png",
           "svg": "logos/symbol/korea-aerospace-administration.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -14796,7 +14483,7 @@
         "symbol": {
           "png": "logos/symbol/korea-aerospace-industries.png",
           "svg": "logos/symbol/korea-aerospace-industries.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -14997,7 +14684,7 @@
         "symbol": {
           "png": "logos/symbol/l3harris-technologies.png",
           "svg": "logos/symbol/l3harris-technologies.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -15149,27 +14836,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.425,
+        "aspect": 4.273,
         "colors": [
           {
-            "hex": "#042457",
+            "hex": "#032459",
             "name": "DarkSlateBlue",
-            "share": 0.67
-          },
-          {
-            "hex": "#506381",
-            "name": "SlateGray",
-            "share": 0.09
-          },
-          {
-            "hex": "#1C2F4E",
-            "name": "DarkSlateGray",
-            "share": 0.09
-          },
-          {
-            "hex": "#9DACC3",
-            "name": "LightSteelBlue",
-            "share": 0.08
+            "share": 1
           }
         ],
         "light": false,
@@ -15648,10 +15320,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.632,
+        "aspect": 2.596,
         "colors": [
           {
-            "hex": "#000000",
+            "hex": "#111115",
             "name": "Black",
             "share": 1,
             "neutral": true
@@ -15660,9 +15332,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -15783,35 +15453,28 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.695,
+        "aspect": 1.684,
         "colors": [
           {
-            "hex": "#060668",
+            "hex": "#0A0F66",
             "name": "MidnightBlue",
-            "share": 0.54
+            "share": 0.66
           },
           {
-            "hex": "#C7D3F5",
+            "hex": "#C8D0EF",
             "name": "LightSteelBlue",
-            "share": 0.2
+            "share": 0.22
           },
           {
-            "hex": "#D63D33",
-            "name": "FireBrick",
-            "share": 0.07
-          },
-          {
-            "hex": "#3C3D82",
-            "name": "DarkSlateBlue",
-            "share": 0.06
+            "hex": "#DD3230",
+            "name": "Crimson",
+            "share": 0.1
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -15879,7 +15542,7 @@
         "symbol": {
           "png": "logos/symbol/lufthansa-technik.png",
           "svg": "logos/symbol/lufthansa-technik.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -15888,20 +15551,23 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.811,
+        "aspect": 9.182,
         "colors": [
           {
-            "hex": "#F49F0E",
-            "name": "Orange",
+            "hex": "#0A2E52",
+            "name": "DarkSlateGray",
+            "share": 1
+          },
+          {
+            "hex": "#05205B",
+            "name": "MidnightBlue",
             "share": 1
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "plate_removed"
-        ]
+        "flags": []
       }
     },
     {
@@ -15925,7 +15591,7 @@
         "symbol": {
           "png": "logos/symbol/luftschiffbau-zeppelin.png",
           "svg": "logos/symbol/luftschiffbau-zeppelin.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -15969,7 +15635,7 @@
         "symbol": {
           "png": "logos/symbol/lycoming.png",
           "svg": "logos/symbol/lycoming.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -16290,7 +15956,7 @@
         "symbol": {
           "png": "logos/symbol/maritime-launch-services.png",
           "svg": "logos/symbol/maritime-launch-services.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -16354,21 +16020,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 19.205,
+        "aspect": 19.56,
         "colors": [
           {
-            "hex": "#FFFFFF",
-            "name": "White",
-            "share": 1,
-            "neutral": true
+            "hex": "#191E2E",
+            "name": "Black",
+            "share": 1
           }
         ],
-        "light": true,
-        "symbol_light": true,
-        "background": "#000000",
-        "flags": [
-          "plate_removed"
-        ]
+        "light": false,
+        "symbol_light": false,
+        "background": null,
+        "flags": []
       }
     },
     {
@@ -16392,7 +16055,7 @@
         "symbol": {
           "png": "logos/symbol/martin-baker.png",
           "svg": "logos/symbol/martin-baker.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -16401,35 +16064,23 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.891,
+        "aspect": 11.364,
         "colors": [
           {
-            "hex": "#0F127D",
-            "name": "Navy",
-            "share": 0.47
+            "hex": "#1B2692",
+            "name": "MidnightBlue",
+            "share": 0.72
           },
           {
-            "hex": "#3C3D8B",
-            "name": "DarkSlateBlue",
-            "share": 0.09
-          },
-          {
-            "hex": "#6B6DA3",
-            "name": "SteelBlue",
-            "share": 0.06
-          },
-          {
-            "hex": "#FC1712",
-            "name": "Red",
-            "share": 0.04
+            "hex": "#E70022",
+            "name": "Crimson",
+            "share": 0.03
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -16462,21 +16113,19 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 1.288,
         "colors": [
           {
             "hex": "#000000",
             "name": "Black",
-            "share": 0.19,
+            "share": 1,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -16563,20 +16212,19 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 6.579,
+        "aspect": 6.508,
         "colors": [
           {
-            "hex": "#030301",
+            "hex": "#141414",
             "name": "Black",
-            "share": 1
+            "share": 1,
+            "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -16650,7 +16298,7 @@
         "symbol": {
           "png": "logos/symbol/md-helicopters.png",
           "svg": "logos/symbol/md-helicopters.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -16695,7 +16343,7 @@
         "symbol": {
           "png": "logos/symbol/mda-space.png",
           "svg": "logos/symbol/mda-space.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -16704,21 +16352,19 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 2.706,
         "colors": [
           {
-            "hex": "#101920",
+            "hex": "#000000",
             "name": "Black",
-            "share": 0.78,
+            "share": 1,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
-        "background": "#101920",
-        "flags": [
-          "traced"
-        ]
+        "background": null,
+        "flags": []
       }
     },
     {
@@ -16786,7 +16432,7 @@
         "symbol": {
           "png": "logos/symbol/menzies-aviation.png",
           "svg": "logos/symbol/menzies-aviation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -17093,9 +16739,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -17173,7 +16817,7 @@
         "symbol": {
           "png": "logos/symbol/mitsubishi-heavy-industries.png",
           "svg": "logos/symbol/mitsubishi-heavy-industries.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -17620,7 +17264,7 @@
         "symbol": {
           "png": "logos/symbol/mu-space.png",
           "svg": "logos/symbol/mu-space.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -17990,25 +17634,23 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 8.333,
+        "aspect": 7.005,
         "colors": [
           {
-            "hex": "#00B1EC",
+            "hex": "#08B3E7",
             "name": "DeepSkyBlue",
-            "share": 0.53
+            "share": 0.5
           },
           {
-            "hex": "#0069B4",
+            "hex": "#046CAE",
             "name": "SteelBlue",
-            "share": 0.47
+            "share": 0.5
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -18032,7 +17674,7 @@
         "symbol": {
           "png": "logos/symbol/national-institute-of-aeronautics-and-space.png",
           "svg": "logos/symbol/national-institute-of-aeronautics-and-space.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -18091,7 +17733,7 @@
         "symbol": {
           "png": "logos/symbol/national-space-development-agency.png",
           "svg": "logos/symbol/national-space-development-agency.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -18100,27 +17742,17 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 6.173,
+        "aspect": 6.095,
         "colors": [
           {
-            "hex": "#26569F",
+            "hex": "#25559E",
             "name": "DarkSlateBlue",
-            "share": 0.59
+            "share": 0.77
           },
           {
-            "hex": "#6E8CBB",
-            "name": "SteelBlue",
-            "share": 0.12
-          },
-          {
-            "hex": "#DF2622",
+            "hex": "#E22423",
             "name": "Crimson",
-            "share": 0.06
-          },
-          {
-            "hex": "#E05D56",
-            "name": "IndianRed",
-            "share": 0.04
+            "share": 0.12
           }
         ],
         "light": false,
@@ -18419,37 +18051,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.496,
+        "aspect": 4.569,
         "colors": [
           {
-            "hex": "#BAA286",
-            "name": "Tan",
-            "share": 0.05
-          },
-          {
-            "hex": "#7590A9",
-            "name": "LightSlateGray",
-            "share": 0.04
-          },
-          {
-            "hex": "#0B1732",
+            "hex": "#191E2E",
             "name": "Black",
-            "share": 0.03
-          },
-          {
-            "hex": "#7A7A7B",
-            "name": "Gray",
-            "share": 0.05,
-            "neutral": true
+            "share": 1
           }
         ],
         "light": false,
         "symbol_light": false,
-        "background": "#010101",
-        "flags": [
-          "plate_removed",
-          "traced"
-        ]
+        "background": null,
+        "flags": []
       }
     },
     {
@@ -18522,7 +18135,7 @@
         "symbol": {
           "png": "logos/symbol/netherlands-space-agency.png",
           "svg": "logos/symbol/netherlands-space-agency.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -18531,30 +18144,28 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.368,
+        "aspect": 1.425,
         "colors": [
           {
             "hex": "#005A92",
             "name": "SteelBlue",
-            "share": 0.83
+            "share": 0.85
           },
           {
-            "hex": "#91D3F4",
-            "name": "SkyBlue",
-            "share": 0.09
-          },
-          {
-            "hex": "#BA0166",
+            "hex": "#B90066",
             "name": "MediumVioletRed",
-            "share": 0.09
+            "share": 0.08
+          },
+          {
+            "hex": "#92D2F4",
+            "name": "SkyBlue",
+            "share": 0.08
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -18722,9 +18333,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "has_text"
-        ]
+        "flags": []
       }
     },
     {
@@ -18778,9 +18387,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "embedded_raster"
-        ]
+        "flags": []
       }
     },
     {
@@ -18908,10 +18515,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.848,
+        "aspect": 5.573,
         "colors": [
           {
-            "hex": "#181515",
+            "hex": "#141414",
             "name": "Black",
             "share": 1,
             "neutral": true
@@ -18920,9 +18527,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -18990,7 +18595,7 @@
         "symbol": {
           "png": "logos/symbol/norwegian-space-agency.png",
           "svg": "logos/symbol/norwegian-space-agency.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -18999,7 +18604,7 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.968,
+        "aspect": 3.839,
         "colors": [
           {
             "hex": "#231F20",
@@ -19011,9 +18616,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -19145,7 +18748,7 @@
         "symbol": {
           "png": "logos/symbol/otrag.png",
           "svg": "logos/symbol/otrag.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -19242,25 +18845,23 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.792,
+        "aspect": 1.787,
         "colors": [
           {
             "hex": "#006CA7",
             "name": "SteelBlue",
-            "share": 0.58
+            "share": 0.6
           },
           {
-            "hex": "#CBA302",
+            "hex": "#D7AC00",
             "name": "GoldenRod",
-            "share": 0.31
+            "share": 0.3
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -19397,31 +18998,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.067,
+        "aspect": 6.126,
         "colors": [
           {
-            "hex": "#848BA4",
-            "name": "LightSlateGray",
-            "share": 0.41
-          },
-          {
-            "hex": "#495478",
-            "name": "SlateGray",
-            "share": 0.27
-          },
-          {
-            "hex": "#BBBFCD",
-            "name": "Silver",
-            "share": 0.23,
-            "neutral": true
+            "hex": "#1D2E4B",
+            "name": "DarkSlateGray",
+            "share": 1
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -19485,9 +19073,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "has_text"
-        ]
+        "flags": []
       }
     },
     {
@@ -19555,7 +19141,7 @@
       "logo": {
         "full": {
           "png": "logos/full/paraguayan-naval-aviation.png",
-          "svg": null
+          "svg": "logos/full/paraguayan-naval-aviation.svg"
         },
         "symbol": {
           "png": "logos/symbol/paraguayan-naval-aviation.png",
@@ -19568,28 +19154,29 @@
           "symbol": "logos/thumb/paraguayan-naval-aviation-symbol.webp",
           "tail": null
         },
-        "vector": false,
-        "aspect": 0.695,
+        "vector": true,
+        "aspect": 0.688,
         "colors": [
           {
-            "hex": "#CC241A",
+            "hex": "#EBD011",
+            "name": "Gold",
+            "share": 0.22
+          },
+          {
+            "hex": "#CC2B1D",
             "name": "FireBrick",
-            "share": 0.15
+            "share": 0.2
           },
           {
-            "hex": "#FDF201",
-            "name": "Yellow",
-            "share": 0.15
-          },
-          {
-            "hex": "#271373",
+            "hex": "#25176B",
             "name": "MidnightBlue",
-            "share": 0.12
+            "share": 0.16
           },
           {
-            "hex": "#2C2300",
+            "hex": "#16151C",
             "name": "Black",
-            "share": 0.05
+            "share": 0.26,
+            "neutral": true
           },
           {
             "hex": "#0038A8",
@@ -19600,9 +19187,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "bg_removed"
-        ]
+        "flags": []
       }
     },
     {
@@ -19848,10 +19433,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "has_text",
-          "embedded_raster"
-        ]
+        "flags": []
       }
     },
     {
@@ -20116,7 +19698,7 @@
         "symbol": {
           "png": "logos/symbol/philippine-space-agency.png",
           "svg": "logos/symbol/philippine-space-agency.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -20142,6 +19724,11 @@
             "name": "Black",
             "share": 0.62,
             "neutral": true
+          },
+          {
+            "hex": "#5A84AA",
+            "name": "SteelBlue",
+            "share": 0.04
           }
         ],
         "light": false,
@@ -20171,7 +19758,7 @@
         "symbol": {
           "png": "logos/symbol/piaggio-aerospace.png",
           "svg": "logos/symbol/piaggio-aerospace.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -20180,33 +19767,22 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.061,
+        "aspect": 6.056,
         "colors": [
           {
-            "hex": "#006C9C",
-            "name": "SteelBlue",
-            "share": 0.26
+            "hex": "#0A3F66",
+            "name": "DarkSlateGray",
+            "share": 0.63
           },
           {
-            "hex": "#011842",
-            "name": "DarkSlateBlue",
-            "share": 0.25
-          },
-          {
-            "hex": "#00ACEE",
+            "hex": "#12A5DE",
             "name": "DeepSkyBlue",
-            "share": 0.12
+            "share": 0.2
           },
           {
-            "hex": "#004D7A",
+            "hex": "#0E73A4",
             "name": "SteelBlue",
-            "share": 0.07
-          },
-          {
-            "hex": "#7E858B",
-            "name": "Gray",
-            "share": 0.24,
-            "neutral": true
+            "share": 0.17
           }
         ],
         "light": false,
@@ -20236,7 +19812,7 @@
         "symbol": {
           "png": "logos/symbol/piasecki-helicopter-corporation.png",
           "svg": "logos/symbol/piasecki-helicopter-corporation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -20245,36 +19821,24 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 9.6,
+        "aspect": 10.473,
         "colors": [
           {
-            "hex": "#9B0B32",
+            "hex": "#8B1030",
             "name": "Brown",
-            "share": 0.18
+            "share": 0.35
           },
           {
-            "hex": "#690212",
-            "name": "Maroon",
-            "share": 0.11
-          },
-          {
-            "hex": "#A95B64",
-            "name": "IndianRed",
-            "share": 0.05
-          },
-          {
-            "hex": "#050503",
+            "hex": "#131417",
             "name": "Black",
-            "share": 0.56,
+            "share": 0.63,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -20397,7 +19961,7 @@
         "symbol": {
           "png": "logos/symbol/pivdenmash.png",
           "svg": "logos/symbol/pivdenmash.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -20448,7 +20012,7 @@
         "symbol": {
           "png": "logos/symbol/pivdenne-design-office.png",
           "svg": "logos/symbol/pivdenne-design-office.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -20457,27 +20021,17 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.165,
+        "aspect": 3.192,
         "colors": [
           {
-            "hex": "#4E6BAF",
+            "hex": "#4C68AD",
             "name": "SteelBlue",
-            "share": 0.4
+            "share": 0.76
           },
           {
-            "hex": "#8A9ECD",
-            "name": "SteelBlue",
-            "share": 0.17
-          },
-          {
-            "hex": "#B8C3DD",
-            "name": "LightSteelBlue",
-            "share": 0.09
-          },
-          {
-            "hex": "#696E71",
+            "hex": "#686D70",
             "name": "DimGray",
-            "share": 0.14,
+            "share": 0.24,
             "neutral": true
           }
         ],
@@ -20510,7 +20064,7 @@
         "symbol": {
           "png": "logos/symbol/pld-space.png",
           "svg": "logos/symbol/pld-space.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -20724,7 +20278,7 @@
         "symbol": {
           "png": "logos/symbol/polish-space-agency.png",
           "svg": "logos/symbol/polish-space-agency.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -20733,35 +20287,28 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.297,
+        "aspect": 3.287,
         "colors": [
           {
-            "hex": "#284D9A",
+            "hex": "#2A4B96",
             "name": "DarkSlateBlue",
-            "share": 0.36
+            "share": 0.66
           },
           {
-            "hex": "#2E7FBD",
+            "hex": "#3283BC",
             "name": "SteelBlue",
-            "share": 0.29
+            "share": 0.28
           },
           {
-            "hex": "#465F92",
-            "name": "SteelBlue",
-            "share": 0.15
-          },
-          {
-            "hex": "#8AA3C9",
-            "name": "LightSteelBlue",
-            "share": 0.1
+            "hex": "#F04032",
+            "name": "Tomato",
+            "share": 0.05
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -20785,7 +20332,7 @@
         "symbol": {
           "png": "logos/symbol/portugal-space.png",
           "svg": "logos/symbol/portugal-space.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -20889,7 +20436,7 @@
         "symbol": {
           "png": "logos/symbol/potez.png",
           "svg": "logos/symbol/potez.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -20898,27 +20445,19 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.205,
+        "aspect": 1.202,
         "colors": [
           {
-            "hex": "#595856",
+            "hex": "#4C4945",
             "name": "DimGray",
-            "share": 0.64,
-            "neutral": true
-          },
-          {
-            "hex": "#7E7D7A",
-            "name": "Gray",
-            "share": 0.21,
+            "share": 1,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -20942,7 +20481,7 @@
         "symbol": {
           "png": "logos/symbol/pratt-and-whitney.png",
           "svg": "logos/symbol/pratt-and-whitney.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -21004,27 +20543,15 @@
         "aspect": 0.8,
         "colors": [
           {
-            "hex": "#B60E0B",
+            "hex": "#B3161C",
             "name": "FireBrick",
-            "share": 0.83
-          },
-          {
-            "hex": "#E10712",
-            "name": "Red",
-            "share": 0.08
-          },
-          {
-            "hex": "#BD3A3C",
-            "name": "Brown",
-            "share": 0.05
+            "share": 1
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -21194,21 +20721,19 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.188,
+        "aspect": 1.187,
         "colors": [
           {
-            "hex": "#010101",
+            "hex": "#17181D",
             "name": "Black",
-            "share": 0.75,
+            "share": 1,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -21505,7 +21030,7 @@
         "symbol": {
           "png": "logos/symbol/robinson-helicopter-company.png",
           "svg": "logos/symbol/robinson-helicopter-company.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -21514,12 +21039,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 7.631,
+        "aspect": 2.459,
         "colors": [
           {
-            "hex": "#263376",
-            "name": "DarkSlateBlue",
-            "share": 1
+            "hex": "#FDBE56",
+            "name": "GoldenRod",
+            "share": 0.44
+          },
+          {
+            "hex": "#000000",
+            "name": "Black",
+            "share": 0.56,
+            "neutral": true
           }
         ],
         "light": false,
@@ -21549,7 +21080,7 @@
         "symbol": {
           "png": "logos/symbol/rocket-lab.png",
           "svg": "logos/symbol/rocket-lab.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -21644,7 +21175,7 @@
         "symbol": {
           "png": "logos/symbol/rockwell-international.png",
           "svg": "logos/symbol/rockwell-international.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -21887,26 +21418,24 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 0.999,
+        "aspect": 1,
         "colors": [
           {
             "hex": "#ED1941",
             "name": "Crimson",
-            "share": 0.34
+            "share": 0.47
           },
           {
-            "hex": "#4D4D4D",
-            "name": "DimGray",
-            "share": 0.37,
+            "hex": "#48484A",
+            "name": "DarkSlateGray",
+            "share": 0.53,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -22399,7 +21928,7 @@
         "symbol": {
           "png": "logos/symbol/royal-flying-doctor-service.png",
           "svg": "logos/symbol/royal-flying-doctor-service.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -23083,7 +22612,7 @@
         "symbol": {
           "png": "logos/symbol/rtx-manufacturer.png",
           "svg": "logos/symbol/rtx-manufacturer.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -23241,7 +22770,7 @@
         "symbol": {
           "png": "logos/symbol/russian-helicopters.png",
           "svg": "logos/symbol/russian-helicopters.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -23463,7 +22992,7 @@
         "symbol": {
           "png": "logos/symbol/s7-space.png",
           "svg": "logos/symbol/s7-space.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -23484,6 +23013,16 @@
             "name": "Gray",
             "share": 0.34,
             "neutral": true
+          },
+          {
+            "hex": "#D6E66C",
+            "name": "Khaki",
+            "share": 0.04
+          },
+          {
+            "hex": "#EEF4BF",
+            "name": "LemonChiffon",
+            "share": 0.03
           }
         ],
         "light": false,
@@ -23603,7 +23142,7 @@
         "symbol": {
           "png": "logos/symbol/safran.png",
           "svg": "logos/symbol/safran.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -23751,7 +23290,7 @@
         "symbol": {
           "png": "logos/symbol/schempp-hirth.png",
           "svg": "logos/symbol/schempp-hirth.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -23963,7 +23502,7 @@
         "symbol": {
           "png": "logos/symbol/shield-ai.png",
           "svg": "logos/symbol/shield-ai.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -24008,7 +23547,7 @@
         "symbol": {
           "png": "logos/symbol/sia-engineering-company.png",
           "svg": "logos/symbol/sia-engineering-company.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -24194,7 +23733,7 @@
         "symbol": {
           "png": "logos/symbol/skyguide.png",
           "svg": "logos/symbol/skyguide.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -24243,7 +23782,7 @@
         "symbol": {
           "png": "logos/symbol/skyroot-aerospace.png",
           "svg": "logos/symbol/skyroot-aerospace.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -24252,12 +23791,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.508,
+        "aspect": 4.994,
         "colors": [
           {
-            "hex": "#000000",
+            "hex": "#232021",
             "name": "Black",
-            "share": 1,
+            "share": 0.86,
+            "neutral": true
+          },
+          {
+            "hex": "#6D6E6F",
+            "name": "DimGray",
+            "share": 0.14,
             "neutral": true
           }
         ],
@@ -24430,7 +23975,7 @@
         "symbol": {
           "png": "logos/symbol/smbc-aviation-capital.png",
           "svg": "logos/symbol/smbc-aviation-capital.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -24479,7 +24024,7 @@
         "symbol": {
           "png": "logos/symbol/sncase.png",
           "svg": "logos/symbol/sncase.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -24544,9 +24089,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "embedded_raster"
-        ]
+        "flags": []
       }
     },
     {
@@ -24626,24 +24169,16 @@
         "aspect": 1,
         "colors": [
           {
-            "hex": "#767676",
-            "name": "Gray",
-            "share": 0.18,
-            "neutral": true
-          },
-          {
-            "hex": "#191919",
+            "hex": "#17181D",
             "name": "Black",
-            "share": 0.1,
+            "share": 1,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -24825,7 +24360,7 @@
         "symbol": {
           "png": "logos/symbol/space-one.png",
           "svg": "logos/symbol/space-one.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -25055,9 +24590,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "has_text"
-        ]
+        "flags": []
       }
     },
     {
@@ -25081,7 +24614,7 @@
         "symbol": {
           "png": "logos/symbol/spanish-aviation-safety-and-security-agency.png",
           "svg": "logos/symbol/spanish-aviation-safety-and-security-agency.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -25090,15 +24623,15 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.484,
+        "aspect": 3.764,
         "colors": [
           {
-            "hex": "#004A74",
+            "hex": "#005080",
             "name": "SteelBlue",
             "share": 0.67
           },
           {
-            "hex": "#00A0E4",
+            "hex": "#009FDB",
             "name": "DeepSkyBlue",
             "share": 0.33
           }
@@ -25106,9 +24639,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -25197,7 +24728,7 @@
         "symbol": {
           "png": "logos/symbol/spanish-space-agency.png",
           "svg": "logos/symbol/spanish-space-agency.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -25206,35 +24737,33 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.155,
+        "aspect": 5.117,
         "colors": [
           {
-            "hex": "#FECD00",
+            "hex": "#FFCD00",
             "name": "Gold",
-            "share": 0.72
+            "share": 0.75
           },
           {
-            "hex": "#7B610C",
-            "name": "Olive",
+            "hex": "#211815",
+            "name": "Black",
+            "share": 0.06
+          },
+          {
+            "hex": "#AF1220",
+            "name": "FireBrick",
             "share": 0.04
           },
           {
-            "hex": "#154194",
+            "hex": "#164193",
             "name": "DarkSlateBlue",
-            "share": 0.04
-          },
-          {
-            "hex": "#BE9A09",
-            "name": "GoldenRod",
             "share": 0.04
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -25302,7 +24831,7 @@
         "symbol": {
           "png": "logos/symbol/spirit-aerosystems.png",
           "svg": "logos/symbol/spirit-aerosystems.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -25414,7 +24943,7 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.843,
+        "aspect": 5.84,
         "colors": [
           {
             "hex": "#000000",
@@ -25462,7 +24991,7 @@
         "symbol": {
           "png": "logos/symbol/state-aviation-administration-of-ukraine.png",
           "svg": "logos/symbol/state-aviation-administration-of-ukraine.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -25570,21 +25099,19 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.292,
+        "aspect": 4.225,
         "colors": [
           {
-            "hex": "#010101",
+            "hex": "#111318",
             "name": "Black",
-            "share": 0.77,
+            "share": 1,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -25746,7 +25273,7 @@
         "symbol": {
           "png": "logos/symbol/sukhoi.png",
           "svg": "logos/symbol/sukhoi.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -25894,11 +25421,11 @@
       "logo": {
         "full": {
           "png": "logos/full/surrey-satellite-technology.png",
-          "svg": null
+          "svg": "logos/full/surrey-satellite-technology.svg"
         },
         "symbol": {
           "png": "logos/symbol/surrey-satellite-technology.png",
-          "svg": null,
+          "svg": "logos/symbol/surrey-satellite-technology.svg",
           "kind": "logo"
         },
         "tail": null,
@@ -25907,38 +25434,26 @@
           "symbol": "logos/thumb/surrey-satellite-technology-symbol.webp",
           "tail": null
         },
-        "vector": false,
-        "aspect": 4.083,
+        "vector": true,
+        "aspect": 3.129,
         "colors": [
           {
-            "hex": "#004A8F",
-            "name": "DarkSlateBlue",
-            "share": 0.36
+            "hex": "#909090",
+            "name": "Gray",
+            "share": 0.81,
+            "neutral": true
           },
           {
-            "hex": "#7FA4C7",
-            "name": "LightSteelBlue",
-            "share": 0.15
-          },
-          {
-            "hex": "#3F77AB",
-            "name": "SteelBlue",
-            "share": 0.09
-          },
-          {
-            "hex": "#BFD2E3",
-            "name": "LightSteelBlue",
-            "share": 0.3,
+            "hex": "#D4D2D1",
+            "name": "LightGray",
+            "share": 0.16,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "low_res",
-          "bg_removed"
-        ]
+        "flags": []
       }
     },
     {
@@ -26011,7 +25526,7 @@
         "symbol": {
           "png": "logos/symbol/swedish-national-space-agency.png",
           "svg": "logos/symbol/swedish-national-space-agency.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -26164,7 +25679,7 @@
         "symbol": {
           "png": "logos/symbol/swissport.png",
           "svg": "logos/symbol/swissport.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -26349,9 +25864,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "has_text"
-        ]
+        "flags": []
       }
     },
     {
@@ -26395,9 +25908,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "embedded_raster"
-        ]
+        "flags": []
       }
     },
     {
@@ -26466,7 +25977,7 @@
         "symbol": {
           "png": "logos/symbol/tecnam.png",
           "svg": "logos/symbol/tecnam.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -26510,7 +26021,7 @@
         "symbol": {
           "png": "logos/symbol/terma-a-s.png",
           "svg": "logos/symbol/terma-a-s.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -26519,21 +26030,19 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.268,
+        "aspect": 3.749,
         "colors": [
           {
-            "hex": "#000000",
+            "hex": "#111218",
             "name": "Black",
-            "share": 0.92,
+            "share": 1,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -26645,7 +26154,7 @@
         "symbol": {
           "png": "logos/symbol/the-aerospace-corporation.png",
           "svg": "logos/symbol/the-aerospace-corporation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -26955,7 +26464,7 @@
         "symbol": {
           "png": "logos/symbol/transport-canada.png",
           "svg": "logos/symbol/transport-canada.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -27005,7 +26514,7 @@
         "symbol": {
           "png": "logos/symbol/travelport.png",
           "svg": "logos/symbol/travelport.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -27187,7 +26696,7 @@
         "symbol": {
           "png": "logos/symbol/turkish-aerospace-industries.png",
           "svg": "logos/symbol/turkish-aerospace-industries.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -27499,7 +27008,7 @@
         "symbol": {
           "png": "logos/symbol/uk-space-agency.png",
           "svg": "logos/symbol/uk-space-agency.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -27508,25 +27017,23 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.451,
+        "aspect": 3.502,
         "colors": [
           {
-            "hex": "#00477F",
+            "hex": "#173E80",
             "name": "DarkSlateBlue",
-            "share": 0.84
+            "share": 0.68
           },
           {
-            "hex": "#DC0025",
+            "hex": "#DB092F",
             "name": "Crimson",
-            "share": 0.16
+            "share": 0.32
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -27718,7 +27225,7 @@
         "symbol": {
           "png": "logos/symbol/united-airlines-holdings.png",
           "svg": "logos/symbol/united-airlines-holdings.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -27811,7 +27318,7 @@
         "symbol": {
           "png": "logos/symbol/united-arab-emirates-space-agency.png",
           "svg": "logos/symbol/united-arab-emirates-space-agency.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -27836,6 +27343,11 @@
             "hex": "#DC4B4D",
             "name": "IndianRed",
             "share": 0.04
+          },
+          {
+            "hex": "#AE8C5B",
+            "name": "Tan",
+            "share": 0.05
           }
         ],
         "light": false,
@@ -27865,7 +27377,7 @@
         "symbol": {
           "png": "logos/symbol/united-launch-alliance.png",
           "svg": "logos/symbol/united-launch-alliance.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -27925,7 +27437,7 @@
         "symbol": {
           "png": "logos/symbol/united-nations-office-for-outer-space-affairs.png",
           "svg": "logos/symbol/united-nations-office-for-outer-space-affairs.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -28028,41 +27540,33 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.587,
+        "aspect": 6.1,
         "colors": [
           {
-            "hex": "#B48F53",
-            "name": "BurlyWood",
+            "hex": "#9D1516",
+            "name": "FireBrick",
+            "share": 0.71
+          },
+          {
+            "hex": "#9C763D",
+            "name": "Peru",
             "share": 0.12
           },
           {
-            "hex": "#960D0D",
-            "name": "DarkRed",
-            "share": 0.1
-          },
-          {
-            "hex": "#420908",
-            "name": "Black",
+            "hex": "#D2B379",
+            "name": "BurlyWood",
             "share": 0.08
           },
           {
-            "hex": "#6C0D0D",
-            "name": "Maroon",
-            "share": 0.06
-          },
-          {
-            "hex": "#ADA69E",
-            "name": "DarkGray",
-            "share": 0.26,
-            "neutral": true
+            "hex": "#1A1E3B",
+            "name": "Black",
+            "share": 0.61
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -28449,12 +27953,12 @@
       "logo": {
         "full": {
           "png": "logos/full/vector-space-systems.png",
-          "svg": null
+          "svg": "logos/full/vector-space-systems.svg"
         },
         "symbol": {
           "png": "logos/symbol/vector-space-systems.png",
-          "svg": null,
-          "kind": "logo"
+          "svg": "logos/symbol/vector-space-systems.svg",
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -28462,23 +27966,13 @@
           "symbol": "logos/thumb/vector-space-systems-symbol.webp",
           "tail": null
         },
-        "vector": false,
-        "aspect": 5.85,
+        "vector": true,
+        "aspect": 6.113,
         "colors": [
           {
-            "hex": "#C56B2A",
+            "hex": "#D56525",
             "name": "Chocolate",
-            "share": 0.46
-          },
-          {
-            "hex": "#DF8B62",
-            "name": "DarkSalmon",
-            "share": 0.34
-          },
-          {
-            "hex": "#A55028",
-            "name": "Sienna",
-            "share": 0.2
+            "share": 1
           }
         ],
         "light": false,
@@ -28824,7 +28318,7 @@
         "symbol": {
           "png": "logos/symbol/vinci-airports.png",
           "svg": "logos/symbol/vinci-airports.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -28968,7 +28462,7 @@
         "symbol": {
           "png": "logos/symbol/virgin-orbit.png",
           "svg": "logos/symbol/virgin-orbit.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -28977,25 +28471,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 0.923,
+        "aspect": 0.924,
         "colors": [
           {
             "hex": "#E10A0A",
             "name": "Red",
-            "share": 0.79
-          },
-          {
-            "hex": "#B60A0A",
-            "name": "FireBrick",
-            "share": 0.03
+            "share": 1
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -29019,7 +28506,7 @@
         "symbol": {
           "png": "logos/symbol/volocopter.png",
           "svg": "logos/symbol/volocopter.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -29073,30 +28560,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 13.333,
+        "aspect": 12.344,
         "colors": [
           {
-            "hex": "#3B408F",
+            "hex": "#343B89",
             "name": "DarkSlateBlue",
-            "share": 0.65
-          },
-          {
-            "hex": "#6165A3",
-            "name": "DarkSlateBlue",
-            "share": 0.16
-          },
-          {
-            "hex": "#7E81B2",
-            "name": "SteelBlue",
-            "share": 0.06
+            "share": 1
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -29115,11 +28590,11 @@
       "logo": {
         "full": {
           "png": "logos/full/vought.png",
-          "svg": null
+          "svg": "logos/full/vought.svg"
         },
         "symbol": {
           "png": "logos/symbol/vought.png",
-          "svg": null,
+          "svg": "logos/symbol/vought.svg",
           "kind": "logo"
         },
         "tail": null,
@@ -29128,31 +28603,20 @@
           "symbol": "logos/thumb/vought-symbol.webp",
           "tail": null
         },
-        "vector": false,
-        "aspect": 4.983,
+        "vector": true,
+        "aspect": 4.981,
         "colors": [
           {
-            "hex": "#030200",
+            "hex": "#17161A",
             "name": "Black",
-            "share": 0.32
-          },
-          {
-            "hex": "#2B2413",
-            "name": "Black",
-            "share": 0.16
-          },
-          {
-            "hex": "#646254",
-            "name": "DimGray",
-            "share": 0.03
+            "share": 1,
+            "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
-        "background": "#EBE2C5",
-        "flags": [
-          "plate_removed"
-        ]
+        "background": null,
+        "flags": []
       }
     },
     {
@@ -29185,36 +28649,19 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.65,
+        "aspect": 6.168,
         "colors": [
           {
-            "hex": "#858266",
-            "name": "Gray",
-            "share": 0.16
-          },
-          {
-            "hex": "#383623",
-            "name": "DarkSlateGray",
-            "share": 0.1
-          },
-          {
-            "hex": "#5C5A42",
-            "name": "DimGray",
-            "share": 0.04
-          },
-          {
-            "hex": "#EEEDDE",
-            "name": "OldLace",
-            "share": 0.33,
+            "hex": "#242120",
+            "name": "Black",
+            "share": 1,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -29247,17 +28694,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.505,
+        "aspect": 4.363,
         "colors": [
           {
-            "hex": "#2E519E",
+            "hex": "#2D519F",
             "name": "DarkSlateBlue",
-            "share": 0.83
-          },
-          {
-            "hex": "#435A8B",
-            "name": "SteelBlue",
-            "share": 0.12
+            "share": 1
           }
         ],
         "light": false,
@@ -29298,27 +28740,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.333,
+        "aspect": 5.259,
         "colors": [
           {
-            "hex": "#06306D",
+            "hex": "#022A68",
             "name": "DarkSlateBlue",
-            "share": 0.5
-          },
-          {
-            "hex": "#31517F",
-            "name": "SteelBlue",
-            "share": 0.18
-          },
-          {
-            "hex": "#A8BBD2",
-            "name": "LightSteelBlue",
-            "share": 0.15
-          },
-          {
-            "hex": "#637EA2",
-            "name": "SteelBlue",
-            "share": 0.06
+            "share": 1
           }
         ],
         "light": false,
@@ -29350,7 +28777,7 @@
         "symbol": {
           "png": "logos/symbol/williams-international.png",
           "svg": "logos/symbol/williams-international.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -29403,30 +28830,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.087,
+        "aspect": 5.088,
         "colors": [
           {
-            "hex": "#ED1554",
+            "hex": "#ED1555",
             "name": "Crimson",
-            "share": 0.72
-          },
-          {
-            "hex": "#F26B8D",
-            "name": "PaleVioletRed",
-            "share": 0.06
-          },
-          {
-            "hex": "#F9C5D0",
-            "name": "Pink",
-            "share": 0.03
+            "share": 1
           }
         ],
         "light": false,
         "symbol_light": false,
-        "background": "#ED1554",
-        "flags": [
-          "traced"
-        ]
+        "background": null,
+        "flags": []
       }
     },
     {
@@ -29665,7 +29080,7 @@
         "symbol": {
           "png": "logos/symbol/zodiac-aerospace.png",
           "svg": "logos/symbol/zodiac-aerospace.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -29696,6 +29111,11 @@
             "name": "DimGray",
             "share": 0.38,
             "neutral": true
+          },
+          {
+            "hex": "#3395BC",
+            "name": "SteelBlue",
+            "share": 0.03
           }
         ],
         "light": false,

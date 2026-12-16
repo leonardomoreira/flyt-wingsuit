@@ -1,6 +1,6 @@
 {
   "name": "flyt-wingsuit-symbol",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Flyt Wingsuit: the symbols of every airline and aviation brand, as SVG and PNG (logos/symbol/<name>.svg|png). Installed with flyt-wingsuit, which finds them by IATA/ICAO code.",
   "keywords": [
     "airline",

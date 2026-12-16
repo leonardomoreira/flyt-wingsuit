@@ -1,10 +1,10 @@
 # Flyt Wingsuit
 
-**Every airline logo, ready to use.** Free logos for 3,000+ airlines: the **tail**, the **symbol** and the **full logo**, as SVG and PNG, with IATA / ICAO codes and brand colours. Also virtual airlines, aircraft and engine manufacturers, air forces, alliances, airports and more. By [Flyt](https://flyt.com.br).
+**Every airline logo, ready to use.** Free logos for 3,000+ airlines: the **tail**, the **symbol** and the **full logo**, as SVG and PNG, with IATA / ICAO codes and brand colours. Also virtual airlines, aircraft and engine manufacturers, air forces, alliances, airport operators and more. By [Flyt](https://flyt.com.br).
 
-![Flyt Wingsuit: tail logos of Emirates, LATAM, Lufthansa, Qantas, KLM, Turkish Airlines, Delta, Japan Airlines and British Airways](https://wingsuit.flyt.com.br/catalog/brand/og-image.png)
+![Flyt Wingsuit: tail logos of Hawaiian Airlines, Qantas, JetBlue, LATAM, Air New Zealand, Avianca, EVA Air, Delta and Alaska Airlines](https://wingsuit.flyt.com.br/catalog/brand/og-image.png)
 
-- 🔎 **Browse and download:** [wingsuit.flyt.com.br](https://wingsuit.flyt.com.br)- 📖 **Full guide:** [wingsuit.flyt.com.br/examples](https://wingsuit.flyt.com.br/how-to-use/)- 🐞 **Wrong logo or code?** [Open an issue](https://github.com/leonardomoreira/flyt-wingsuit/issues) or write to [hello@flyt.com.br](mailto:hello@flyt.com.br)
+- 🔎 **Browse and download:** [wingsuit.flyt.com.br](https://wingsuit.flyt.com.br)- 📖 **Full guide:** [wingsuit.flyt.com.br/how-to-use](https://wingsuit.flyt.com.br/how-to-use/)- 🐞 **Wrong logo or code?** [Open an issue](https://github.com/leonardomoreira/flyt-wingsuit/issues) or write to [hello@flyt.com.br](mailto:hello@flyt.com.br)
 
 ## What do you want to do?
 
@@ -19,7 +19,7 @@ Each entry has three versions:
 
 | Version | What it is | Size |
 | --- | --- | --- |
-| `tail` | A tail fin in the brand colours with the symbol on it | 512×512 |
+| `tail` | The tail fin in the airline's livery | 512×512 |
 | `symbol` | The brand symbol (for air forces, the roundel) | 512×512, transparent |
 | `logo` | The full logo | up to 900 px wide |
 
@@ -37,10 +37,10 @@ Also `yarn add`, `pnpm add` or `bun add`. ES module with TypeScript types (`requ
 
 | Package | What is in it | Size |
 | --- | --- | --- |
-| `flyt-wingsuit` | The JavaScript API, the `<airline-logo>` tag, the CSS classes and the data | 11 MB |
-| `flyt-wingsuit-tail` | `logos/tail/`: every tail, SVG and PNG | 47 MB |
-| `flyt-wingsuit-symbol` | `logos/symbol/`: every symbol, SVG and PNG | 91 MB |
-| `flyt-wingsuit-logo` | `logos/full/`: every full logo, SVG and PNG | 113 MB |
+| `flyt-wingsuit` | The JavaScript API, the `<airline-logo>` tag, the CSS classes and the data | 10 MB |
+| `flyt-wingsuit-tail` | `logos/tail/`: every tail, SVG and PNG | 39 MB |
+| `flyt-wingsuit-symbol` | `logos/symbol/`: every symbol, SVG and PNG | 77 MB |
+| `flyt-wingsuit-logo` | `logos/full/`: every full logo, SVG and PNG | 101 MB |
 
 Only want the image files of one version? Install just that package, for example `npm install flyt-wingsuit-tail`. Your visitors only download the files your pages show.
 
@@ -166,15 +166,14 @@ Find the name in the [catalogue](https://wingsuit.flyt.com.br), or from a code i
 
 - **Shared codes.** Airlines reuse IATA codes over the years, and some ICAO codes are shared. A code always gives the **active airline that has a logo**; `findAll(code)` lists them all.
 - **Virtual airlines** often copy a real airline's code, so they are never found by code: use their name.
-- **No SVG?** A few logos exist only as PNG: their `svg` is `null`, and `format: 'auto'` picks the PNG.
-- **Tails.** A `realTail` depicts a documented livery. An `originalTail` is a concept inspired by the brand, used when a livery could not be confirmed or a virtual airline has its own design. Virtual airlines can also share a real airline’s tail. Both flags are false for generated fallback badges.
+- **No SVG?** A few logos exist only as PNG: their `svg` path is `null` in the data and `svg.logo` (or `.symbol`, `.tail`) is `false` in the API, and `format: 'auto'` picks the PNG.
 
 ## Data
 
 | File | What is in it |
 | --- | --- |
 | [data/airlines.json](data/airlines.json) ([CSV](data/airlines.csv)) | Airlines: codes, callsign, country, status, dates, alliance, hubs, website, logo files, colours |
-| [data/organizations.json](data/organizations.json) | Manufacturers, air forces, alliances, authorities, groups, airports, space agencies |
+| [data/organizations.json](data/organizations.json) | Manufacturers, air forces, alliances, authorities, airline groups, aircraft lessors, aviation services (airport operators, maintenance, booking systems…), space agencies |
 | [data/virtual-airlines.json](data/virtual-airlines.json) | Virtual airlines, by network |
 | [data/by-iata.json](data/by-iata.json), [data/by-icao.json](data/by-icao.json) | Code → name of the files |
 
@@ -191,7 +190,7 @@ One airline:
   "logo": {
     "full":   { "png": "logos/full/jetstar-jst.png",   "svg": "logos/full/jetstar-jst.svg" },
     "symbol": { "png": "logos/symbol/jetstar-jst.png", "svg": "logos/symbol/jetstar-jst.svg", "kind": "icon" },
-    "tail":   { "png": "logos/tail/jetstar-jst.png",   "svg": "logos/tail/jetstar-jst.svg",   "kind": "generated", "fill": "#FF5111" },
+    "tail":   { "png": "logos/tail/jetstar-jst.png",   "svg": "logos/tail/jetstar-jst.svg" },
     "colors": [{ "hex": "#FF5111", "name": "OrangeRed", "brand": true }]
   }
 }
@@ -203,9 +202,10 @@ The `logo` paths are inside the logo packages (`logos/full/…` in `flyt-wingsui
 
 ## Licence and trademarks
 
-- **Code and data:** MIT. The data comes from Wikidata (CC0), Wikipedia (CC BY-SA), OpenFlights (ODbL) and IVAO.
+- **Code and data:** MIT. The data is compiled from Wikidata (CC0), Wikipedia (CC BY-SA), OpenFlights (ODbL) and IVAO; those sources keep their own terms.
 - **Logos:** they are trademarks of their owners, here only to identify them. This project gives no licence to use them: check each owner's brand guidelines before commercial use. See [LICENSE](LICENSE).
 - **Not affiliated:** Flyt Wingsuit is not affiliated with, sponsored or endorsed by any airline or other organisation it shows.
-- **Brand owners:** to have a logo removed or corrected, write to [hello@flyt.com.br](mailto:hello@flyt.com.br) or [open an issue](https://github.com/leonardomoreira/flyt-wingsuit/issues). Requests are handled promptly.
+- **Brand owners:** if you would like a logo removed or corrected, please [open an issue](https://github.com/leonardomoreira/flyt-wingsuit/issues) and we will take care of it promptly.
+- **Terms:** using the site, the packages or the logos means accepting the [terms of use](https://wingsuit.flyt.com.br/terms-of-use/) (no licence to the logos, not for operational aviation use, no warranty). Privacy: [privacy policy](https://wingsuit.flyt.com.br/privacy-policy/) and [cookie policy](https://wingsuit.flyt.com.br/cookies-policy/) (the site sets no cookies).
 - Image files carry no metadata (no text, dates, EXIF/XMP or editor data).
 - The website fonts (Plus Jakarta Sans, JetBrains Mono) are OFL.
