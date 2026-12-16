@@ -2,9 +2,11 @@
 
 **Every airline logo, ready to use.** Free logos for 3,000+ airlines: the **tail**, the **symbol** and the **full logo**, as SVG and PNG, with IATA / ICAO codes and brand colours. Also virtual airlines, aircraft and engine manufacturers, air forces, alliances, airport operators and more. By [Flyt](https://flyt.com.br).
 
-![Flyt Wingsuit: tail logos of Hawaiian Airlines, Qantas, JetBlue, LATAM, Air New Zealand, Avianca, EVA Air, Delta and Alaska Airlines](https://wingsuit.flyt.com.br/catalog/brand/og-image.png)
+![Flyt Wingsuit: tail logos of Hawaiian Airlines, Qantas, JetBlue, LATAM, Air New Zealand, Avianca, EVA Air, Delta and Alaska Airlines](https://wingsuit.flyt.com.br/catalog/brand/og-image.png?v=885cb4cd)
 
-- 🔎 **Browse and download:** [wingsuit.flyt.com.br](https://wingsuit.flyt.com.br)- 📖 **Full guide:** [wingsuit.flyt.com.br/how-to-use](https://wingsuit.flyt.com.br/how-to-use/)- 🐞 **Wrong logo or code?** [Open an issue](https://github.com/leonardomoreira/flyt-wingsuit/issues) or write to [hello@flyt.com.br](mailto:hello@flyt.com.br)
+- 🔎 **Browse and download:** [wingsuit.flyt.com.br](https://wingsuit.flyt.com.br)
+- 📖 **Full guide:** [wingsuit.flyt.com.br/how-to-use](https://wingsuit.flyt.com.br/how-to-use/)
+- 🐞 **Wrong logo or code?** [Open an issue](https://github.com/leonardomoreira/flyt-wingsuit/issues) or write to [hello@flyt.com.br](mailto:hello@flyt.com.br)
 
 ## What do you want to do?
 
@@ -162,6 +164,7 @@ Every file is at `logos/<tail|symbol|full>/<name>.<svg|png>`, in its package:
 With a bundler, import the file: `import tail from 'flyt-wingsuit-tail/logos/tail/jetstar-jst.svg'` (with pnpm, add `flyt-wingsuit-tail` to your own dependencies first: pnpm only lets a project import its direct dependencies).
 
 Find the name in the [catalogue](https://wingsuit.flyt.com.br), or from a code in [data/by-iata.json](data/by-iata.json) and [data/by-icao.json](data/by-icao.json).
+
 ## Good to know
 
 - **Shared codes.** Airlines reuse IATA codes over the years, and some ICAO codes are shared. A code always gives the **active airline that has a logo**; `findAll(code)` lists them all.
