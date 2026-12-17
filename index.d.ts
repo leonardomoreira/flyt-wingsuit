@@ -44,7 +44,7 @@ export const airlines: readonly Airline[];
 /** The featured airlines: the main airlines of every country, the largest in the world and the active members of Star Alliance, oneworld and SkyTeam (not their subsidiaries that fly under the parent's brand). */
 export const featured: readonly Airline[];
 export type OrganizationCategory = 'manufacturer' | 'airforce' | 'alliance' | 'authority' | 'group' | 'services' | 'space';
-/** Manufacturers, air forces, alliances and other aviation brands: logo and symbol only, no codes, no tail. */
+/** Other aviation brands have a logo and symbol, plus an ICAO designator where assigned. */
 export interface Organization extends Airline { readonly category: OrganizationCategory }
 export const organizations: readonly Organization[];
 /** Virtual airlines of flight-simulation networks. Found by slug or name, never by code. */
@@ -52,6 +52,7 @@ export interface VirtualAirline extends Airline { readonly category: 'virtual'; 
 export const virtualAirlines: readonly VirtualAirline[];
 export function findAirline(query: string | Airline): Airline | null;
 export const find: typeof findAirline;
+/** Includes alternate designators and historic holders, with the indexed entry first. */
 export function findAll(code: string): Airline[];
 /** Path of the file inside its package (see PACKAGES), e.g. 'logos/tail/jetstar-jst.svg'. */
 export function logoPath(query: string | Airline, options?: LogoOptions): string | null;

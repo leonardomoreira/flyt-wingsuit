@@ -1,6 +1,6 @@
 # Flyt Wingsuit
 
-**Every airline logo, ready to use.** Free logos for 3,000+ airlines: the **tail**, the **symbol** and the **full logo**, as SVG and PNG, with IATA / ICAO codes and brand colours. Also virtual airlines, aircraft and engine manufacturers, air forces, alliances, airport operators and more. By [Flyt](https://flyt.com.br).
+**Every airline logo, ready to use.** Download full logos and symbols in SVG and PNG for airlines, virtual airlines, aircraft and engine manufacturers, air forces, alliances, airport operators and more. Airlines and virtual airlines also include tail designs. Search by name, IATA or ICAO code. By [Flyt](https://flyt.com.br).
 
 ![Flyt Wingsuit: tail logos of Hawaiian Airlines, Qantas, JetBlue, LATAM, Air New Zealand, Avianca, EVA Air, Delta and Alaska Airlines](https://wingsuit.flyt.com.br/catalog/brand/og-image.png?v=885cb4cd)
 
@@ -41,9 +41,9 @@ Also `yarn add`, `pnpm add` or `bun add`. ES module with TypeScript types (`requ
 | Package | What is in it | Size |
 | --- | --- | --- |
 | `flyt-wingsuit` | The JavaScript API, the `<airline-logo>` tag, the CSS classes and the data | 10 MB |
-| `flyt-wingsuit-tail` | `logos/tail/`: every tail, SVG and PNG | 39 MB |
-| `flyt-wingsuit-symbol` | `logos/symbol/`: every symbol, SVG and PNG | 74 MB |
-| `flyt-wingsuit-logo` | `logos/full/`: every full logo, SVG and PNG | 98 MB |
+| `flyt-wingsuit-tail` | `logos/tail/`: every tail, SVG and PNG | 38 MB |
+| `flyt-wingsuit-symbol` | `logos/symbol/`: every symbol, SVG and PNG | 77 MB |
+| `flyt-wingsuit-logo` | `logos/full/`: every full logo, SVG and PNG | 128 MB |
 
 Only want the image files of one version? Install just that package, for example `npm install flyt-wingsuit-tail`. Your visitors only download the files your pages show. To put only some of the files in your own site, [copy just those](#copy-only-the-files-you-need).
 
@@ -153,11 +153,11 @@ Run it again after updating the package. Straight from `node_modules` or the CDN
 | --- | --- |
 | `--variant tail` | Only the tails. Also `symbol` or `logo`, or a list: `--variant tail,symbol` |
 | `--format auto` | The SVG of each logo, or its PNG when it has no SVG: what `logoUrl()` and the tag load by default |
-| `--format svg` | SVG files only. The few logos without an SVG are left out |
+| `--format svg` | SVG files only. |
 | `--format png` | PNG files only. Then ask for PNG: `logoUrl(code, { format: 'png' })` or `<airline-logo format="png">` |
 
 ```
-# only the tails, as the API loads them: about 25 MB instead of 39 MB
+# copy only the SVG tails
 npx flyt-wingsuit copy public/flyt-wingsuit --variant tail --format auto
 ```
 
@@ -183,9 +183,10 @@ Find the name in the [catalogue](https://wingsuit.flyt.com.br), or from a code i
 
 ## Good to know
 
-- **Shared codes.** Airlines reuse IATA codes over the years, and some ICAO codes are shared. A code always gives the **active airline that has a logo**; `findAll(code)` lists them all.
+- **Shared codes.** A primary assignment takes precedence over an alternate. Active holders come first within each group. The catalogue, CSS and `findAirline` use the same preferred match. Use `findAll(code)` for the other holders, including historical aliases.
+- **ICAO designators.** The ICAO index also covers organizations with operational designators, such as Embraer (`EMB`). These entries have a logo and a symbol. Virtual airline codes belong to their simulation network and stay outside both indexes.
 - **Virtual airlines** often copy a real airline's code, so they are never found by code: use their name.
-- **No SVG?** A few logos exist only as PNG: their `svg` path is `null` in the data and `svg.logo` (or `.symbol`, `.tail`) is `false` in the API, and `format: 'auto'` picks the PNG.
+- **Formats.** Every design is available in SVG and PNG. The default `format: 'auto'` prefers SVG.
 
 ## Data
 

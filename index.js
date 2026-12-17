@@ -34,10 +34,10 @@ export const featured = airlines.filter(a => a.featured);
 
 /**
  * Other aviation brands: manufacturers, air forces, alliances, authorities, groups, services, space.
- * Logo and symbol (air forces: the roundel), no codes and no tail. Look them up by slug or name.
+ * Logo and symbol (air forces: the roundel), with ICAO designators where assigned.
  */
-export const organizations = orgRows.map(([slug, name, category, subcategory, country, active, color, ratio, f]) => entry({
-  slug, name, category, subcategory: subcategory || null, iata: null, icao: null, country: country || null, active: !!active, color: color || null, ratio: ratio || null,
+export const organizations = orgRows.map(([slug, name, category, subcategory, country, active, color, ratio, f, icaoCode]) => entry({
+  slug, name, category, subcategory: subcategory || null, iata: null, icao: icaoCode || null, country: country || null, active: !!active, color: color || null, ratio: ratio || null,
 }, f));
 
 /** Virtual airlines of the IVAO and VATSIM networks. Their ICAO codes often copy real airlines, so they are found by slug or name only. */
@@ -54,7 +54,7 @@ for (const a of all) if (!byName.has(fold(a.name))) byName.set(fold(a.name), a);
 /**
  * Find one entry by IATA code, ICAO code, slug or exact name (case and accents ignored).
  * A 2-character value is read as IATA, a 3-letter value as ICAO. When several airlines share a
- * code, the active one that has a logo wins; findAll() returns every holder.
+ * code, the indexed primary holder wins. findAll() includes other and former holders.
  */
 export function findAirline(query) {
   if (query && typeof query === 'object') return query.slug ? bySlug.get(query.slug) || null : null;
@@ -66,10 +66,25 @@ export function findAirline(query) {
 }
 export const find = findAirline;
 
-/** Every airline holding an IATA or ICAO code, active ones first. */
+const holders = new Map();
+function addHolders(entries, data, altColumn) {
+  for (const [i, a] of entries.entries()) {
+    for (const code of [a.iata, a.icao, ...(data[i][altColumn] || [])]) {
+      if (!code) continue;
+      if (!holders.has(code)) holders.set(code, []);
+      holders.get(code).push(a);
+    }
+  }
+}
+addHolders(airlines, rows, 9);
+addHolders(organizations, orgRows, 10);
+
+/** Primary and alternate holders, in the same order of priority as the code index. */
 export function findAll(code) {
   const up = String(code ?? '').trim().toUpperCase();
-  return airlines.filter(a => a.iata === up || a.icao === up).sort((x, y) => Number(y.active) - Number(x.active) || Number(y.hasLogo) - Number(x.hasLogo));
+  const first = iata[up] || icao[up];
+  const rank = a => (a.slug === first ? 4 : 0) + (a.iata === up || a.icao === up ? 2 : 0) + Number(a.active);
+  return [...(holders.get(up) || [])].sort((x, y) => rank(y) - rank(x));
 }
 
 /**

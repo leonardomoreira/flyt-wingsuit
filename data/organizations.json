@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "count": {
     "manufacturer/systems": 43,
     "services/other": 27,
     "airforce/air": 159,
-    "manufacturer/aircraft": 122,
+    "manufacturer/aircraft": 119,
     "services/airport": 8,
     "group/leasing": 6,
     "space": 73,
@@ -13,7 +13,7 @@
     "authority": 30,
     "manufacturer/engine": 20,
     "airforce/army": 33,
-    "airforce/naval": 31,
+    "airforce/naval": 30,
     "airforce/space": 2,
     "alliance": 6
   },
@@ -48,17 +48,17 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.349,
+        "aspect": 1.324,
         "colors": [
           {
-            "hex": "#005394",
-            "name": "DarkSlateBlue",
-            "share": 0.84
+            "hex": "#005597",
+            "name": "SteelBlue",
+            "share": 0.85
           },
           {
             "hex": "#211606",
             "name": "Black",
-            "share": 0.16
+            "share": 0.15
           }
         ],
         "light": false,
@@ -196,11 +196,11 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.952,
+        "aspect": 3.941,
         "colors": [
           {
-            "hex": "#191D25",
-            "name": "Black",
+            "hex": "#30518D",
+            "name": "DarkSlateBlue",
             "share": 1
           }
         ],
@@ -280,7 +280,7 @@
         "symbol": {
           "png": "logos/symbol/aercap.png",
           "svg": "logos/symbol/aercap.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -289,7 +289,7 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.647,
+        "aspect": 3.603,
         "colors": [
           {
             "hex": "#0A285F",
@@ -333,10 +333,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.448,
+        "aspect": 3.46,
         "colors": [
           {
-            "hex": "#121219",
+            "hex": "#040404",
             "name": "Black",
             "share": 1,
             "neutral": true
@@ -378,17 +378,17 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.377,
+        "aspect": 2.339,
         "colors": [
           {
             "hex": "#303974",
             "name": "DarkSlateBlue",
-            "share": 0.92
+            "share": 0.91
           },
           {
             "hex": "#069BC1",
             "name": "SteelBlue",
-            "share": 0.08
+            "share": 0.09
           }
         ],
         "light": false,
@@ -418,7 +418,7 @@
         "symbol": {
           "png": "logos/symbol/aero-commander.png",
           "svg": "logos/symbol/aero-commander.svg",
-          "kind": "icon"
+          "kind": "logo"
         },
         "tail": null,
         "thumb": {
@@ -434,12 +434,6 @@
             "name": "Gray",
             "share": 0.88,
             "neutral": true
-          },
-          {
-            "hex": "#313638",
-            "name": "DarkSlateGray",
-            "share": 0.73,
-            "neutral": true
           }
         ],
         "light": false,
@@ -453,6 +447,8 @@
       "category": "manufacturer",
       "subcategory": "aircraft",
       "name": "Aero Vodochody",
+      "icao": "AOD",
+      "icao_alt": [],
       "status": "active",
       "country": "Czechia",
       "country_code": "CZ",
@@ -478,10 +474,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.098,
+        "aspect": 2.096,
         "colors": [
           {
-            "hex": "#0278B5",
+            "hex": "#007DB6",
             "name": "SteelBlue",
             "share": 1
           }
@@ -571,10 +567,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.521,
+        "aspect": 2.524,
         "colors": [
           {
-            "hex": "#17171B",
+            "hex": "#111111",
             "name": "Black",
             "share": 1,
             "neutral": true
@@ -607,7 +603,7 @@
         "symbol": {
           "png": "logos/symbol/aerospatiale.png",
           "svg": "logos/symbol/aerospatiale.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -616,7 +612,7 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.525,
+        "aspect": 2.516,
         "colors": [
           {
             "hex": "#007FBA",
@@ -765,27 +761,27 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.635,
+        "aspect": 2.6,
         "colors": [
           {
-            "hex": "#093561",
+            "hex": "#063A68",
             "name": "DarkSlateBlue",
-            "share": 0.68
+            "share": 0.46
           },
           {
-            "hex": "#534B6B",
+            "hex": "#335C83",
+            "name": "SteelBlue",
+            "share": 0.16
+          },
+          {
+            "hex": "#4C4C67",
             "name": "DimGray",
-            "share": 0.09
+            "share": 0.07
           },
           {
-            "hex": "#C61322",
-            "name": "FireBrick",
+            "hex": "#E51923",
+            "name": "Crimson",
             "share": 0.06
-          },
-          {
-            "hex": "#7B3B53",
-            "name": "PaleVioletRed",
-            "share": 0.05
           }
         ],
         "light": false,
@@ -1023,8 +1019,28 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.859,
         "colors": [
+          {
+            "hex": "#3397E3",
+            "name": "CornflowerBlue",
+            "share": 0.15
+          },
+          {
+            "hex": "#0064B0",
+            "name": "SteelBlue",
+            "share": 0.15
+          },
+          {
+            "hex": "#000000",
+            "name": "Black",
+            "share": 0.09
+          },
+          {
+            "hex": "#FDDA00",
+            "name": "Gold",
+            "share": 0.06
+          },
           {
             "hex": "#052355",
             "name": "DarkSlateBlue",
@@ -1165,28 +1181,33 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.746,
         "colors": [
+          {
+            "hex": "#9BBEE6",
+            "name": "LightSteelBlue",
+            "share": 0.24
+          },
+          {
+            "hex": "#7A6B3F",
+            "name": "DarkOliveGreen",
+            "share": 0.12
+          },
+          {
+            "hex": "#B5AA73",
+            "name": "DarkKhaki",
+            "share": 0.1
+          },
+          {
+            "hex": "#010100",
+            "name": "Black",
+            "share": 0.1,
+            "neutral": true
+          },
           {
             "hex": "#118136",
             "name": "ForestGreen",
             "share": 0.36
-          },
-          {
-            "hex": "#F9D423",
-            "name": "Gold",
-            "share": 0.28
-          },
-          {
-            "hex": "#C70406",
-            "name": "FireBrick",
-            "share": 0.2
-          },
-          {
-            "hex": "#000000",
-            "name": "Black",
-            "share": 0.12,
-            "neutral": true
           }
         ],
         "light": false,
@@ -1265,7 +1286,7 @@
         "symbol": {
           "png": "logos/symbol/air-lease-corporation.png",
           "svg": "logos/symbol/air-lease-corporation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -1365,7 +1386,7 @@
         "symbol": {
           "png": "logos/symbol/air-surveillance-service.png",
           "svg": "logos/symbol/air-surveillance-service.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -1458,7 +1479,7 @@
         "symbol": {
           "png": "logos/symbol/air-wing-of-the-armed-forces-of-malta.png",
           "svg": "logos/symbol/air-wing-of-the-armed-forces-of-malta.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -1467,8 +1488,29 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.768,
         "colors": [
+          {
+            "hex": "#FFD323",
+            "name": "Gold",
+            "share": 0.16
+          },
+          {
+            "hex": "#D7A800",
+            "name": "GoldenRod",
+            "share": 0.13
+          },
+          {
+            "hex": "#F0CA8F",
+            "name": "BurlyWood",
+            "share": 0.09
+          },
+          {
+            "hex": "#E5E5E5",
+            "name": "Gainsboro",
+            "share": 0.32,
+            "neutral": true
+          },
           {
             "hex": "#CF142B",
             "name": "Crimson",
@@ -1486,6 +1528,8 @@
       "category": "manufacturer",
       "subcategory": "aircraft",
       "name": "Airbus",
+      "icao": "AIB",
+      "icao_alt": [],
       "status": "active",
       "country": "Netherlands",
       "country_code": "NL",
@@ -1558,25 +1602,24 @@
         "aspect": 6.173,
         "colors": [
           {
-            "hex": "#0097DA",
-            "name": "SteelBlue",
-            "share": 0.34
+            "hex": "#1B2634",
+            "name": "Black",
+            "share": 0.71
           },
           {
-            "hex": "#8DD6EE",
-            "name": "SkyBlue",
+            "hex": "#162858",
+            "name": "DarkSlateBlue",
             "share": 0.1
           },
           {
-            "hex": "#231F20",
-            "name": "Black",
-            "share": 0.47,
-            "neutral": true
+            "hex": "#0083C3",
+            "name": "SteelBlue",
+            "share": 0.1
           },
           {
-            "hex": "#55B9DF",
-            "name": "SkyBlue",
-            "share": 1
+            "hex": "#EC1C24",
+            "name": "Red",
+            "share": 0.09
           }
         ],
         "light": false,
@@ -1650,7 +1693,7 @@
         "symbol": {
           "png": "logos/symbol/airservices-australia.png",
           "svg": "logos/symbol/airservices-australia.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -1708,10 +1751,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.971,
+        "aspect": 1.851,
         "colors": [
           {
-            "hex": "#11151A",
+            "hex": "#080809",
             "name": "Black",
             "share": 1,
             "neutral": true
@@ -1797,22 +1840,27 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.799,
         "colors": [
-          {
-            "hex": "#FF0000",
-            "name": "Red",
-            "share": 0.66
-          },
           {
             "hex": "#000000",
             "name": "Black",
-            "share": 0.33
+            "share": 0.39
           },
           {
-            "hex": "#CE1717",
-            "name": "FireBrick",
-            "share": 0.66
+            "hex": "#EC1C23",
+            "name": "Red",
+            "share": 0.36
+          },
+          {
+            "hex": "#D2AA41",
+            "name": "GoldenRod",
+            "share": 0.1
+          },
+          {
+            "hex": "#42C9F8",
+            "name": "DeepSkyBlue",
+            "share": 0.07
           }
         ],
         "light": false,
@@ -1936,6 +1984,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Algerian Air Force",
+      "icao": "KJD",
+      "icao_alt": [],
       "status": "active",
       "country": "Algeria",
       "country_code": "DZ",
@@ -1961,22 +2011,32 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 2.835,
         "colors": [
+          {
+            "hex": "#C39D00",
+            "name": "GoldenRod",
+            "share": 0.42
+          },
+          {
+            "hex": "#FECB00",
+            "name": "Gold",
+            "share": 0.28
+          },
+          {
+            "hex": "#502D16",
+            "name": "SaddleBrown",
+            "share": 0.08
+          },
           {
             "hex": "#006233",
             "name": "SeaGreen",
-            "share": 0.36
+            "share": 0.05
           },
           {
             "hex": "#D21034",
             "name": "Crimson",
             "share": 0.2
-          },
-          {
-            "hex": "#000000",
-            "name": "Black",
-            "share": 0.02
           }
         ],
         "light": false,
@@ -2104,10 +2164,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.644,
+        "aspect": 2.677,
         "colors": [
           {
-            "hex": "#ED423C",
+            "hex": "#EF4334",
             "name": "Tomato",
             "share": 1
           }
@@ -2139,7 +2199,7 @@
         "symbol": {
           "png": "logos/symbol/amadeus-it-group.png",
           "svg": "logos/symbol/amadeus-it-group.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -2183,7 +2243,7 @@
         "symbol": {
           "png": "logos/symbol/antigua-and-barbuda-defence-force-air-wing.png",
           "svg": "logos/symbol/antigua-and-barbuda-defence-force-air-wing.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -2314,6 +2374,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Argentine Air Force",
+      "icao": "FAG",
+      "icao_alt": [],
       "status": "active",
       "country": "Argentina",
       "country_code": "AR",
@@ -2339,12 +2401,27 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 2.464,
         "colors": [
           {
-            "hex": "#74ACDF",
-            "name": "LightSkyBlue",
-            "share": 0.67
+            "hex": "#EAD452",
+            "name": "Khaki",
+            "share": 0.25
+          },
+          {
+            "hex": "#BB9540",
+            "name": "DarkGoldenRod",
+            "share": 0.23
+          },
+          {
+            "hex": "#3AB2E3",
+            "name": "DeepSkyBlue",
+            "share": 0.07
+          },
+          {
+            "hex": "#AC7434",
+            "name": "Peru",
+            "share": 0.06
           }
         ],
         "light": false,
@@ -2503,7 +2580,7 @@
         "symbol": {
           "png": "logos/symbol/arianespace.png",
           "svg": "logos/symbol/arianespace.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -2512,10 +2589,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.898,
+        "aspect": 5.999,
         "colors": [
           {
-            "hex": "#007AC3",
+            "hex": "#0079BB",
             "name": "SteelBlue",
             "share": 1
           }
@@ -2531,6 +2608,8 @@
       "category": "services",
       "subcategory": "other",
       "name": "ARINC",
+      "icao": "XAA",
+      "icao_alt": [],
       "status": "active",
       "country": "United States",
       "country_code": "US",
@@ -2629,6 +2708,8 @@
       "category": "airforce",
       "subcategory": "army",
       "name": "Army Air Corps",
+      "icao": "AAC",
+      "icao_alt": [],
       "status": "active",
       "country": "United Kingdom",
       "country_code": "GB",
@@ -2764,10 +2845,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.819,
+        "aspect": 5.726,
         "colors": [
           {
-            "hex": "#EB280F",
+            "hex": "#E5270F",
             "name": "OrangeRed",
             "share": 1
           }
@@ -2799,7 +2880,7 @@
         "symbol": {
           "png": "logos/symbol/australian-army-aviation.png",
           "svg": "logos/symbol/australian-army-aviation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -2828,6 +2909,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Austrian Air Force",
+      "icao": "ASF",
+      "icao_alt": [],
       "status": "active",
       "country": "Austria",
       "country_code": "AT",
@@ -2897,7 +2980,7 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.575,
+        "aspect": 3.58,
         "colors": [
           {
             "hex": "#004493",
@@ -2905,9 +2988,9 @@
             "share": 0.2
           },
           {
-            "hex": "#A1A5A8",
+            "hex": "#A6A9AB",
             "name": "DarkGray",
-            "share": 0.67,
+            "share": 0.43,
             "neutral": true
           }
         ],
@@ -2947,17 +3030,17 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 6.756,
+        "aspect": 4.606,
         "colors": [
           {
-            "hex": "#ED1C24",
-            "name": "Red",
-            "share": 0.4
+            "hex": "#ED3012",
+            "name": "OrangeRed",
+            "share": 0.53
           },
           {
             "hex": "#000000",
             "name": "Black",
-            "share": 0.36,
+            "share": 0.47,
             "neutral": true
           }
         ],
@@ -3051,10 +3134,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.927,
+        "aspect": 4.016,
         "colors": [
           {
-            "hex": "#181512",
+            "hex": "#100E0B",
             "name": "Black",
             "share": 1,
             "neutral": true
@@ -3131,7 +3214,7 @@
         "symbol": {
           "png": "logos/symbol/aviance-uk.png",
           "svg": "logos/symbol/aviance-uk.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -3190,7 +3273,7 @@
         "symbol": {
           "png": "logos/symbol/aviation-unit-command.png",
           "svg": "logos/symbol/aviation-unit-command.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -3234,7 +3317,7 @@
         "symbol": {
           "png": "logos/symbol/avio.png",
           "svg": "logos/symbol/avio.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -3298,11 +3381,11 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.69,
+        "aspect": 6.057,
         "colors": [
           {
-            "hex": "#191E2E",
-            "name": "Black",
+            "hex": "#20849B",
+            "name": "Teal",
             "share": 1
           }
         ],
@@ -3317,6 +3400,8 @@
       "category": "group",
       "subcategory": "leasing",
       "name": "Avolon",
+      "icao": "VOL",
+      "icao_alt": [],
       "status": "active",
       "country": null,
       "country_code": null,
@@ -3333,7 +3418,7 @@
         "symbol": {
           "png": "logos/symbol/avolon.png",
           "svg": "logos/symbol/avolon.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -3389,7 +3474,7 @@
         "aspect": 3.291,
         "colors": [
           {
-            "hex": "#000000",
+            "hex": "#16171A",
             "name": "Black",
             "share": 1,
             "neutral": true
@@ -3431,8 +3516,23 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 0.999,
+        "aspect": 0.788,
         "colors": [
+          {
+            "hex": "#FFCC01",
+            "name": "Gold",
+            "share": 0.42
+          },
+          {
+            "hex": "#00B5E2",
+            "name": "DeepSkyBlue",
+            "share": 0.26
+          },
+          {
+            "hex": "#014691",
+            "name": "DarkSlateBlue",
+            "share": 0.24
+          },
           {
             "hex": "#EF3340",
             "name": "Crimson",
@@ -3441,11 +3541,6 @@
           {
             "hex": "#509E2F",
             "name": "ForestGreen",
-            "share": 0.29
-          },
-          {
-            "hex": "#00B5E2",
-            "name": "DeepSkyBlue",
             "share": 0.29
           }
         ],
@@ -3535,12 +3630,17 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.069,
+        "aspect": 3.759,
         "colors": [
           {
-            "hex": "#1B3E90",
-            "name": "DarkSlateBlue",
-            "share": 0.93
+            "hex": "#07075F",
+            "name": "MidnightBlue",
+            "share": 0.77
+          },
+          {
+            "hex": "#241AFF",
+            "name": "Blue",
+            "share": 0.23
           }
         ],
         "light": false,
@@ -3825,7 +3925,7 @@
         "symbol": {
           "png": "logos/symbol/bax-global.png",
           "svg": "logos/symbol/bax-global.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -3947,6 +4047,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Belgian Air Component",
+      "icao": "BAF",
+      "icao_alt": [],
       "status": "active",
       "country": "Belgium",
       "country_code": "BE",
@@ -4026,22 +4128,28 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.667,
+        "aspect": 0.786,
         "colors": [
           {
-            "hex": "#171696",
-            "name": "DarkBlue",
-            "share": 0.64
+            "hex": "#FECB00",
+            "name": "Gold",
+            "share": 0.23
           },
           {
-            "hex": "#D90F19",
-            "name": "Crimson",
-            "share": 0.2
+            "hex": "#4A749D",
+            "name": "SteelBlue",
+            "share": 0.16
+          },
+          {
+            "hex": "#000000",
+            "name": "Black",
+            "share": 0.45,
+            "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
-        "background": "#D90F19",
+        "background": null,
         "flags": []
       }
     },
@@ -4075,25 +4183,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 0.766,
+        "aspect": 0.762,
         "colors": [
           {
-            "hex": "#B4171E",
+            "hex": "#B51920",
             "name": "FireBrick",
-            "share": 0.59
-          },
-          {
-            "hex": "#D27478",
-            "name": "LightCoral",
-            "share": 0.03
+            "share": 0.76
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -4171,7 +4272,7 @@
         "symbol": {
           "png": "logos/symbol/beta-technologies.png",
           "svg": "logos/symbol/beta-technologies.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -4180,17 +4281,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.45,
+        "aspect": 3.678,
         "colors": [
           {
-            "hex": "#7FECDA",
-            "name": "Turquoise",
-            "share": 0.05
-          },
-          {
-            "hex": "#555555",
-            "name": "DimGray",
-            "share": 0.89,
+            "hex": "#000000",
+            "name": "Black",
+            "share": 1,
             "neutral": true
           }
         ],
@@ -4221,7 +4317,7 @@
         "symbol": {
           "png": "logos/symbol/bharat-electronics.png",
           "svg": "logos/symbol/bharat-electronics.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -4324,7 +4420,7 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.662,
+        "aspect": 5.712,
         "colors": [
           {
             "hex": "#0000FF",
@@ -4343,6 +4439,8 @@
       "category": "manufacturer",
       "subcategory": "aircraft",
       "name": "Boeing",
+      "icao": "BOE",
+      "icao_alt": [],
       "status": "active",
       "country": "United States",
       "country_code": "US",
@@ -4412,22 +4510,33 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 1.559,
         "colors": [
           {
-            "hex": "#D52B1E",
-            "name": "FireBrick",
-            "share": 0.55
+            "hex": "#8C7A3D",
+            "name": "DarkOliveGreen",
+            "share": 0.29
           },
           {
-            "hex": "#F9E300",
-            "name": "Gold",
-            "share": 0.33
+            "hex": "#D6CCA3",
+            "name": "Wheat",
+            "share": 0.18
           },
           {
-            "hex": "#007934",
-            "name": "SeaGreen",
-            "share": 0.11
+            "hex": "#524721",
+            "name": "DarkOliveGreen",
+            "share": 0.15
+          },
+          {
+            "hex": "#B3A573",
+            "name": "Tan",
+            "share": 0.09
+          },
+          {
+            "hex": "#020101",
+            "name": "Black",
+            "share": 0.13,
+            "neutral": true
           }
         ],
         "light": false,
@@ -4466,41 +4575,39 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.059,
+        "aspect": 0.99,
         "colors": [
           {
-            "hex": "#406A1D",
+            "hex": "#315514",
             "name": "DarkOliveGreen",
-            "share": 0.34
+            "share": 0.49
           },
           {
-            "hex": "#5C8D2D",
-            "name": "OliveDrab",
-            "share": 0.12
-          },
-          {
-            "hex": "#E5BE3D",
+            "hex": "#E2A534",
             "name": "GoldenRod",
+            "share": 0.1
+          },
+          {
+            "hex": "#5C8C24",
+            "name": "OliveDrab",
             "share": 0.08
           },
           {
-            "hex": "#C68F2C",
-            "name": "DarkGoldenRod",
+            "hex": "#F3D56C",
+            "name": "Khaki",
             "share": 0.05
           },
           {
-            "hex": "#272829",
+            "hex": "#242627",
             "name": "Black",
-            "share": 0.15,
+            "share": 0.21,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -4508,6 +4615,8 @@
       "category": "manufacturer",
       "subcategory": "aircraft",
       "name": "Bombardier",
+      "icao": "BBA",
+      "icao_alt": [],
       "status": "active",
       "country": "Canada",
       "country_code": "CA",
@@ -4524,7 +4633,7 @@
         "symbol": {
           "png": "logos/symbol/bombardier.png",
           "svg": "logos/symbol/bombardier.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -4533,10 +4642,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 6.889,
+        "aspect": 5.489,
         "colors": [
           {
-            "hex": "#231F20",
+            "hex": "#000000",
             "name": "Black",
             "share": 1,
             "neutral": true
@@ -4598,6 +4707,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Brazilian Air Force",
+      "icao": "BRS",
+      "icao_alt": [],
       "status": "active",
       "country": "Brazil",
       "country_code": "BR",
@@ -4623,22 +4734,32 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.051,
+        "aspect": 1.363,
         "colors": [
+          {
+            "hex": "#D6A500",
+            "name": "GoldenRod",
+            "share": 0.52
+          },
+          {
+            "hex": "#EDCB00",
+            "name": "Gold",
+            "share": 0.3
+          },
+          {
+            "hex": "#FFF500",
+            "name": "Yellow",
+            "share": 0.09
+          },
+          {
+            "hex": "#935D25",
+            "name": "SaddleBrown",
+            "share": 0.04
+          },
           {
             "hex": "#000066",
             "name": "MidnightBlue",
             "share": 0.4
-          },
-          {
-            "hex": "#006127",
-            "name": "DarkGreen",
-            "share": 0.18
-          },
-          {
-            "hex": "#F8C300",
-            "name": "Gold",
-            "share": 0.18
           }
         ],
         "light": false,
@@ -4652,6 +4773,8 @@
       "category": "airforce",
       "subcategory": "army",
       "name": "Brazilian Army Aviation",
+      "icao": "EXB",
+      "icao_alt": [],
       "status": "active",
       "country": "Brazil",
       "country_code": "BR",
@@ -4677,32 +4800,28 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.973,
         "colors": [
           {
-            "hex": "#8DDAFE",
-            "name": "SkyBlue",
-            "share": 0.3
+            "hex": "#FFC022",
+            "name": "GoldenRod",
+            "share": 0.25
           },
           {
-            "hex": "#E1BF00",
-            "name": "Gold",
-            "share": 0.28
-          },
-          {
-            "hex": "#DE0000",
+            "hex": "#DC0000",
             "name": "Red",
+            "share": 0.2
+          },
+          {
+            "hex": "#005C94",
+            "name": "SteelBlue",
             "share": 0.07
           },
           {
-            "hex": "#1554A1",
-            "name": "DarkSlateBlue",
-            "share": 0.05
-          },
-          {
-            "hex": "#006C3B",
-            "name": "SeaGreen",
-            "share": 0.15
+            "hex": "#CCCCCC",
+            "name": "LightGray",
+            "share": 0.38,
+            "neutral": true
           }
         ],
         "light": false,
@@ -4716,6 +4835,8 @@
       "category": "airforce",
       "subcategory": "naval",
       "name": "Brazilian Naval Aviation",
+      "icao": "MBR",
+      "icao_alt": [],
       "status": "active",
       "country": "Brazil",
       "country_code": "BR",
@@ -4741,12 +4862,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 0.667,
+        "aspect": 0.666,
         "colors": [
           {
             "hex": "#395294",
             "name": "DarkSlateBlue",
-            "share": 0.53
+            "share": 0.54
           },
           {
             "hex": "#C0A062",
@@ -4796,7 +4917,7 @@
         "symbol": {
           "png": "logos/symbol/brazilian-space-agency.png",
           "svg": "logos/symbol/brazilian-space-agency.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -4854,10 +4975,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.862,
+        "aspect": 3.855,
         "colors": [
           {
-            "hex": "#1B1B1C",
+            "hex": "#060609",
             "name": "Black",
             "share": 1,
             "neutral": true
@@ -4899,10 +5020,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.586,
+        "aspect": 2.569,
         "colors": [
           {
-            "hex": "#141414",
+            "hex": "#060609",
             "name": "Black",
             "share": 1,
             "neutral": true
@@ -4968,6 +5089,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Bulgarian Air Force",
+      "icao": "AFB",
+      "icao_alt": [],
       "status": "active",
       "country": "Bulgaria",
       "country_code": "BG",
@@ -5033,7 +5156,7 @@
         "symbol": {
           "png": "logos/symbol/burkina-faso-air-force.png",
           "svg": "logos/symbol/burkina-faso-air-force.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -5082,7 +5205,7 @@
         "symbol": {
           "png": "logos/symbol/burundi-army-aviation.png",
           "svg": "logos/symbol/burundi-army-aviation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -5431,7 +5554,7 @@
         "symbol": {
           "png": "logos/symbol/cessna.png",
           "svg": "logos/symbol/cessna.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -5604,17 +5727,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.675,
+        "aspect": 4.023,
         "colors": [
           {
-            "hex": "#004D90",
-            "name": "DarkSlateBlue",
-            "share": 0.9
-          },
-          {
-            "hex": "#7DA1B5",
-            "name": "LightSlateGray",
-            "share": 0.1
+            "hex": "#142F4A",
+            "name": "DarkSlateGray",
+            "share": 1
           }
         ],
         "light": false,
@@ -5653,8 +5771,23 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 0.948,
+        "aspect": 0.566,
         "colors": [
+          {
+            "hex": "#162D50",
+            "name": "DarkSlateGray",
+            "share": 0.38
+          },
+          {
+            "hex": "#EAC102",
+            "name": "Gold",
+            "share": 0.22
+          },
+          {
+            "hex": "#554400",
+            "name": "DarkOliveGreen",
+            "share": 0.04
+          },
           {
             "hex": "#D42E12",
             "name": "Tomato",
@@ -5905,7 +6038,7 @@
         "symbol": {
           "png": "logos/symbol/civil-aviation-administration-of-china.png",
           "svg": "logos/symbol/civil-aviation-administration-of-china.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -5973,22 +6106,22 @@
           {
             "hex": "#1A2B69",
             "name": "DarkSlateBlue",
-            "share": 0.27
+            "share": 0.33
           },
           {
             "hex": "#1D83B3",
             "name": "SteelBlue",
-            "share": 0.23
+            "share": 0.28
           },
           {
             "hex": "#1B4B84",
             "name": "DarkSlateBlue",
-            "share": 0.14
+            "share": 0.18
           },
           {
             "hex": "#1FB5DD",
             "name": "DeepSkyBlue",
-            "share": 0.12
+            "share": 0.15
           }
         ],
         "light": false,
@@ -6018,7 +6151,7 @@
         "symbol": {
           "png": "logos/symbol/civil-aviation-authority-of-malaysia.png",
           "svg": "logos/symbol/civil-aviation-authority-of-malaysia.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -6027,20 +6160,33 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.022,
+        "aspect": 1.666,
         "colors": [
           {
-            "hex": "#292A78",
-            "name": "DarkSlateBlue",
-            "share": 0.97
+            "hex": "#111536",
+            "name": "Black",
+            "share": 0.35
+          },
+          {
+            "hex": "#009EC1",
+            "name": "DeepSkyBlue",
+            "share": 0.33
+          },
+          {
+            "hex": "#73D3E4",
+            "name": "SkyBlue",
+            "share": 0.27
+          },
+          {
+            "hex": "#547CA8",
+            "name": "SteelBlue",
+            "share": 0.05
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -6048,6 +6194,8 @@
       "category": "authority",
       "subcategory": null,
       "name": "Civil Aviation Authority of New Zealand",
+      "icao": "CIV",
+      "icao_alt": [],
       "status": "active",
       "country": "New Zealand",
       "country_code": "NZ",
@@ -6064,7 +6212,7 @@
         "symbol": {
           "png": "logos/symbol/civil-aviation-authority-of-new-zealand.png",
           "svg": "logos/symbol/civil-aviation-authority-of-new-zealand.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -6181,20 +6329,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.149,
+        "aspect": 0.919,
         "colors": [
           {
             "hex": "#004F91",
             "name": "DarkSlateBlue",
-            "share": 0.97
+            "share": 1
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -6262,7 +6408,7 @@
         "symbol": {
           "png": "logos/symbol/collins-aerospace.png",
           "svg": "logos/symbol/collins-aerospace.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -6271,17 +6417,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.238,
+        "aspect": 5.636,
         "colors": [
           {
-            "hex": "#23459B",
-            "name": "DarkSlateBlue",
-            "share": 0.86
-          },
-          {
-            "hex": "#231F20",
+            "hex": "#000000",
             "name": "Black",
-            "share": 0.14,
+            "share": 1,
             "neutral": true
           }
         ],
@@ -6296,6 +6437,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Colombian Air Force",
+      "icao": "FAC",
+      "icao_alt": [],
       "status": "active",
       "country": "Colombia",
       "country_code": "CO",
@@ -6321,12 +6464,22 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.903,
         "colors": [
           {
-            "hex": "#FCD116",
+            "hex": "#ED1C24",
+            "name": "Red",
+            "share": 0.46
+          },
+          {
+            "hex": "#EAC102",
             "name": "Gold",
-            "share": 0.49
+            "share": 0.2
+          },
+          {
+            "hex": "#0071BC",
+            "name": "SteelBlue",
+            "share": 0.19
           },
           {
             "hex": "#003893",
@@ -6366,7 +6519,7 @@
         "symbol": {
           "png": "logos/symbol/colombian-civil-aviation-authority.png",
           "svg": "logos/symbol/colombian-civil-aviation-authority.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -6416,7 +6569,7 @@
         "symbol": {
           "png": "logos/symbol/colombian-national-army-aviation.png",
           "svg": "logos/symbol/colombian-national-army-aviation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -6633,7 +6786,7 @@
         "symbol": {
           "png": "logos/symbol/comoros-military-aviation-command.png",
           "svg": "logos/symbol/comoros-military-aviation-command.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -6686,10 +6839,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.047,
+        "aspect": 1.05,
         "colors": [
           {
-            "hex": "#181719",
+            "hex": "#111112",
             "name": "Black",
             "share": 1,
             "neutral": true
@@ -6722,7 +6875,7 @@
         "symbol": {
           "png": "logos/symbol/continental-motors.png",
           "svg": "logos/symbol/continental-motors.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -6771,7 +6924,7 @@
         "symbol": {
           "png": "logos/symbol/cote-d-ivoire-air-force.png",
           "svg": "logos/symbol/cote-d-ivoire-air-force.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -6804,6 +6957,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Croatian Air Force and Air Defense",
+      "icao": "HRZ",
+      "icao_alt": [],
       "status": "active",
       "country": "Croatia",
       "country_code": "HR",
@@ -6883,7 +7038,12 @@
           {
             "hex": "#002A8F",
             "name": "MidnightBlue",
-            "share": 0.58
+            "share": 0.61
+          },
+          {
+            "hex": "#FE0000",
+            "name": "Red",
+            "share": 0.12
           },
           {
             "hex": "#CB1515",
@@ -6991,6 +7151,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Czech Air Force",
+      "icao": "CEF",
+      "icao_alt": [],
       "status": "active",
       "country": "Czechia",
       "country_code": "CZ",
@@ -7071,7 +7233,7 @@
         "symbol": {
           "png": "logos/symbol/czech-space-office.png",
           "svg": "logos/symbol/czech-space-office.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -7120,7 +7282,7 @@
         "symbol": {
           "png": "logos/symbol/czechoslovak-group.png",
           "svg": "logos/symbol/czechoslovak-group.svg",
-          "kind": "icon"
+          "kind": "logo"
         },
         "tail": null,
         "thumb": {
@@ -7129,17 +7291,17 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.666,
+        "aspect": 3.125,
         "colors": [
           {
-            "hex": "#20262D",
+            "hex": "#172438",
             "name": "Black",
-            "share": 0.9
+            "share": 0.87
           },
           {
             "hex": "#F22037",
             "name": "Crimson",
-            "share": 0.1
+            "share": 0.13
           }
         ],
         "light": false,
@@ -7203,6 +7365,8 @@
       "category": "manufacturer",
       "subcategory": "aircraft",
       "name": "Dassault Aviation",
+      "icao": "DAB",
+      "icao_alt": [],
       "status": "active",
       "country": "France",
       "country_code": "FR",
@@ -7317,22 +7481,17 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.33,
+        "aspect": 6.596,
         "colors": [
-          {
-            "hex": "#FFCC00",
-            "name": "Gold",
-            "share": 0.64
-          },
           {
             "hex": "#D40511",
             "name": "Crimson",
-            "share": 0.35
+            "share": 1
           }
         ],
         "light": false,
         "symbol_light": false,
-        "background": "#FFCC00",
+        "background": null,
         "flags": []
       }
     },
@@ -7461,7 +7620,7 @@
         "symbol": {
           "png": "logos/symbol/do-and-co.png",
           "svg": "logos/symbol/do-and-co.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -7555,7 +7714,7 @@
         "symbol": {
           "png": "logos/symbol/dominican-republic-naval-aviation-corps.png",
           "svg": "logos/symbol/dominican-republic-naval-aviation-corps.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -7613,10 +7772,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.244,
+        "aspect": 1.255,
         "colors": [
           {
-            "hex": "#111111",
+            "hex": "#000000",
             "name": "Black",
             "share": 1,
             "neutral": true
@@ -7649,7 +7808,7 @@
         "symbol": {
           "png": "logos/symbol/douglas.png",
           "svg": "logos/symbol/douglas.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -7712,7 +7871,7 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.268,
+        "aspect": 5.497,
         "colors": [
           {
             "hex": "#254795",
@@ -7756,32 +7915,32 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 0.878,
+        "aspect": 0.876,
         "colors": [
           {
-            "hex": "#29247C",
+            "hex": "#312783",
             "name": "MidnightBlue",
-            "share": 0.28
+            "share": 0.25
           },
           {
-            "hex": "#078736",
-            "name": "ForestGreen",
-            "share": 0.1
+            "hex": "#C09718",
+            "name": "DarkGoldenRod",
+            "share": 0.13
           },
           {
-            "hex": "#D7A83A",
-            "name": "GoldenRod",
-            "share": 0.1
+            "hex": "#009FE3",
+            "name": "DeepSkyBlue",
+            "share": 0.06
           },
           {
-            "hex": "#03699C",
-            "name": "SteelBlue",
-            "share": 0.08
+            "hex": "#007031",
+            "name": "SeaGreen",
+            "share": 0.06
           },
           {
-            "hex": "#11111B",
+            "hex": "#000100",
             "name": "Black",
-            "share": 0.28,
+            "share": 0.1,
             "neutral": true
           }
         ],
@@ -7796,6 +7955,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Ecuadorian Air Force",
+      "icao": "FAE",
+      "icao_alt": [],
       "status": "active",
       "country": "Ecuador",
       "country_code": "EC",
@@ -7940,27 +8101,17 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.041,
+        "aspect": 1.033,
         "colors": [
           {
-            "hex": "#F5D106",
+            "hex": "#EDDA0A",
             "name": "Gold",
-            "share": 0.1
+            "share": 0.2
           },
           {
-            "hex": "#153E93",
-            "name": "DarkSlateBlue",
-            "share": 0.08
-          },
-          {
-            "hex": "#DB1D2B",
-            "name": "Crimson",
-            "share": 0.05
-          },
-          {
-            "hex": "#9B9EA4",
-            "name": "DarkGray",
-            "share": 0.23,
+            "hex": "#545761",
+            "name": "DimGray",
+            "share": 0.38,
             "neutral": true
           }
         ],
@@ -7991,7 +8142,7 @@
         "symbol": {
           "png": "logos/symbol/ecuadorian-naval-aviation.png",
           "svg": "logos/symbol/ecuadorian-naval-aviation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -8020,6 +8171,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Egyptian Air Force",
+      "icao": "EGY",
+      "icao_alt": [],
       "status": "active",
       "country": "Egypt",
       "country_code": "EG",
@@ -8100,7 +8253,7 @@
         "symbol": {
           "png": "logos/symbol/egyptian-space-agency.png",
           "svg": "logos/symbol/egyptian-space-agency.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -8109,26 +8262,24 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.387,
+        "aspect": 1.356,
         "colors": [
           {
-            "hex": "#F02E26",
-            "name": "Tomato",
-            "share": 0.26
+            "hex": "#EE2224",
+            "name": "Red",
+            "share": 0.25
           },
           {
             "hex": "#111111",
             "name": "Black",
-            "share": 0.74,
+            "share": 0.75,
             "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -8181,6 +8332,8 @@
       "category": "manufacturer",
       "subcategory": "aircraft",
       "name": "Embraer",
+      "icao": "EMB",
+      "icao_alt": [],
       "status": "active",
       "country": "Brazil",
       "country_code": "BR",
@@ -8206,11 +8359,11 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.646,
+        "aspect": 5.957,
         "colors": [
           {
-            "hex": "#0067B1",
-            "name": "SteelBlue",
+            "hex": "#100690",
+            "name": "DarkBlue",
             "share": 1
           }
         ],
@@ -8225,6 +8378,8 @@
       "category": "services",
       "subcategory": "other",
       "name": "Embry–Riddle Aeronautical University",
+      "icao": "ERU",
+      "icao_alt": [],
       "status": "active",
       "country": "United States",
       "country_code": "US",
@@ -8290,7 +8445,7 @@
         "symbol": {
           "png": "logos/symbol/enaer.png",
           "svg": "logos/symbol/enaer.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -8299,20 +8454,34 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.138,
+        "aspect": 5.024,
         "colors": [
           {
-            "hex": "#ED1C24",
-            "name": "Red",
-            "share": 1
+            "hex": "#E11E26",
+            "name": "Crimson",
+            "share": 0.89
+          },
+          {
+            "hex": "#3C1620",
+            "name": "Black",
+            "share": 0.05
+          },
+          {
+            "hex": "#181C4C",
+            "name": "DarkSlateBlue",
+            "share": 0.68
+          },
+          {
+            "hex": "#121214",
+            "name": "Black",
+            "share": 0.19,
+            "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -8336,7 +8505,7 @@
         "symbol": {
           "png": "logos/symbol/enaire.png",
           "svg": "logos/symbol/enaire.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -8369,6 +8538,8 @@
       "category": "authority",
       "subcategory": null,
       "name": "ENAV",
+      "icao": "ENF",
+      "icao_alt": [],
       "status": "active",
       "country": "Italy",
       "country_code": "IT",
@@ -8439,7 +8610,7 @@
         "symbol": {
           "png": "logos/symbol/engine-alliance.png",
           "svg": "logos/symbol/engine-alliance.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -8454,6 +8625,12 @@
             "hex": "#0033A0",
             "name": "MidnightBlue",
             "share": 0.88
+          },
+          {
+            "hex": "#898D8D",
+            "name": "Gray",
+            "share": 0.23,
+            "neutral": true
           }
         ],
         "light": false,
@@ -8483,7 +8660,7 @@
         "symbol": {
           "png": "logos/symbol/equatorial-guinea-air-corps.png",
           "svg": "logos/symbol/equatorial-guinea-air-corps.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -8537,7 +8714,7 @@
         "symbol": {
           "png": "logos/symbol/erickson-inc.png",
           "svg": "logos/symbol/erickson-inc.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -8646,7 +8823,7 @@
         "symbol": {
           "png": "logos/symbol/esterline.png",
           "svg": "logos/symbol/esterline.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -8661,6 +8838,11 @@
             "hex": "#1E59AE",
             "name": "DarkSlateBlue",
             "share": 0.98
+          },
+          {
+            "hex": "#F36118",
+            "name": "OrangeRed",
+            "share": 0.05
           }
         ],
         "light": false,
@@ -8674,6 +8856,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Estonian Air Force",
+      "icao": "EEF",
+      "icao_alt": [],
       "status": "active",
       "country": "Estonia",
       "country_code": "EE",
@@ -8699,18 +8883,24 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.162,
+        "aspect": 0.928,
         "colors": [
           {
-            "hex": "#3A75C4",
-            "name": "CornflowerBlue",
-            "share": 0.54
+            "hex": "#B3B3B3",
+            "name": "DarkGray",
+            "share": 0.54,
+            "neutral": true
           },
           {
             "hex": "#000000",
             "name": "Black",
-            "share": 0.33,
+            "share": 0.35,
             "neutral": true
+          },
+          {
+            "hex": "#3A75C4",
+            "name": "CornflowerBlue",
+            "share": 0.54
           }
         ],
         "light": false,
@@ -8749,20 +8939,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.425,
+        "aspect": 1.403,
         "colors": [
           {
-            "hex": "#003975",
-            "name": "DarkSlateBlue",
+            "hex": "#0039A2",
+            "name": "MidnightBlue",
             "share": 1
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -8795,27 +8983,32 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 1.041,
         "colors": [
           {
-            "hex": "#0F47AF",
-            "name": "RoyalBlue",
-            "share": 0.37
+            "hex": "#60C1EE",
+            "name": "LightSkyBlue",
+            "share": 0.43
           },
           {
-            "hex": "#FCDD09",
-            "name": "Gold",
-            "share": 0.21
-          },
-          {
-            "hex": "#078930",
-            "name": "ForestGreen",
-            "share": 0.2
+            "hex": "#F4CF49",
+            "name": "GoldenRod",
+            "share": 0.11
           },
           {
             "hex": "#DA121A",
             "name": "Crimson",
-            "share": 0.2
+            "share": 0.05
+          },
+          {
+            "hex": "#326331",
+            "name": "DarkOliveGreen",
+            "share": 0.05
+          },
+          {
+            "hex": "#0F47AF",
+            "name": "RoyalBlue",
+            "share": 0.37
           }
         ],
         "light": false,
@@ -8829,6 +9022,8 @@
       "category": "authority",
       "subcategory": null,
       "name": "Eurocontrol",
+      "icao": "EUC",
+      "icao_alt": [],
       "status": "active",
       "country": "Belgium",
       "country_code": "BE",
@@ -9041,7 +9236,7 @@
         "symbol": {
           "png": "logos/symbol/european-union-agency-for-the-space-programme.png",
           "svg": "logos/symbol/european-union-agency-for-the-space-programme.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -9050,15 +9245,15 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.504,
+        "aspect": 2.533,
         "colors": [
           {
-            "hex": "#164194",
+            "hex": "#004494",
             "name": "DarkSlateBlue",
             "share": 0.87
           },
           {
-            "hex": "#FFED00",
+            "hex": "#FFF100",
             "name": "Yellow",
             "share": 0.12
           }
@@ -9217,6 +9412,8 @@
       "category": "authority",
       "subcategory": null,
       "name": "Federal Aviation Administration",
+      "icao": "NHK",
+      "icao_alt": [],
       "status": "active",
       "country": "United States",
       "country_code": "US",
@@ -9323,6 +9520,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Finnish Air Force",
+      "icao": "FNF",
+      "icao_alt": [],
       "status": "active",
       "country": null,
       "country_code": null,
@@ -9399,7 +9598,7 @@
         "symbol": {
           "png": "logos/symbol/finnish-army-aviation.png",
           "svg": "logos/symbol/finnish-army-aviation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -9472,6 +9671,8 @@
       "category": "services",
       "subcategory": "other",
       "name": "FlightAware",
+      "icao": "FWR",
+      "icao_alt": [],
       "status": "active",
       "country": "United States",
       "country_code": "US",
@@ -9497,17 +9698,22 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.634,
+        "aspect": 2.657,
         "colors": [
           {
             "hex": "#0B335E",
             "name": "DarkSlateBlue",
-            "share": 0.71
+            "share": 0.77
           },
           {
             "hex": "#2D9EDF",
             "name": "DeepSkyBlue",
-            "share": 0.29
+            "share": 0.23
+          },
+          {
+            "hex": "#00153D",
+            "name": "Black",
+            "share": 0.92
           }
         ],
         "light": false,
@@ -9546,17 +9752,17 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.384,
+        "aspect": 4.784,
         "colors": [
           {
             "hex": "#F8C024",
             "name": "GoldenRod",
-            "share": 0.12
+            "share": 0.13
           },
           {
             "hex": "#1D1D1B",
             "name": "Black",
-            "share": 0.88,
+            "share": 0.87,
             "neutral": true
           }
         ],
@@ -9683,7 +9889,7 @@
         "symbol": {
           "png": "logos/symbol/fokker.png",
           "svg": "logos/symbol/fokker.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -9692,30 +9898,23 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 1.007,
         "colors": [
           {
-            "hex": "#014990",
+            "hex": "#004990",
             "name": "DarkSlateBlue",
-            "share": 0.6
+            "share": 0.61
           },
           {
-            "hex": "#F57E31",
+            "hex": "#F47D31",
             "name": "Chocolate",
-            "share": 0.19
-          },
-          {
-            "hex": "#5C83B5",
-            "name": "SteelBlue",
-            "share": 0.04
+            "share": 0.18
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -9739,7 +9938,7 @@
         "symbol": {
           "png": "logos/symbol/ford-aerospace.png",
           "svg": "logos/symbol/ford-aerospace.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -9748,27 +9947,17 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.634,
+        "aspect": 7.677,
         "colors": [
           {
-            "hex": "#163D7B",
-            "name": "DarkSlateBlue",
-            "share": 0.36
-          },
-          {
-            "hex": "#4CA9E3",
-            "name": "DeepSkyBlue",
-            "share": 0.13
-          },
-          {
-            "hex": "#265C9A",
-            "name": "SteelBlue",
-            "share": 0.09
-          },
-          {
-            "hex": "#0B1A3B",
+            "hex": "#05122A",
             "name": "Black",
-            "share": 0.06
+            "share": 0.48
+          },
+          {
+            "hex": "#070A13",
+            "name": "Black",
+            "share": 0.33
           }
         ],
         "light": false,
@@ -9826,6 +10015,8 @@
       "category": "airforce",
       "subcategory": "space",
       "name": "French Air and Space Force",
+      "icao": "FAF",
+      "icao_alt": [],
       "status": "active",
       "country": "France",
       "country_code": "FR",
@@ -9851,12 +10042,23 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 1.376,
         "colors": [
           {
-            "hex": "#C80000",
-            "name": "OrangeRed",
-            "share": 0.55
+            "hex": "#D40000",
+            "name": "Red",
+            "share": 0.3
+          },
+          {
+            "hex": "#0055D4",
+            "name": "RoyalBlue",
+            "share": 0.18
+          },
+          {
+            "hex": "#1A1A1A",
+            "name": "Black",
+            "share": 0.52,
+            "neutral": true
           },
           {
             "hex": "#1E64B4",
@@ -9875,6 +10077,8 @@
       "category": "airforce",
       "subcategory": "army",
       "name": "French Army Light Aviation",
+      "icao": "FMY",
+      "icao_alt": [],
       "status": "active",
       "country": "France",
       "country_code": "FR",
@@ -9891,7 +10095,7 @@
         "symbol": {
           "png": "logos/symbol/french-army-light-aviation.png",
           "svg": "logos/symbol/french-army-light-aviation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -9924,6 +10128,8 @@
       "category": "airforce",
       "subcategory": "naval",
       "name": "French Naval Aviation",
+      "icao": "FNY",
+      "icao_alt": [],
       "status": "active",
       "country": "France",
       "country_code": "FR",
@@ -10279,7 +10485,7 @@
         "symbol": {
           "png": "logos/symbol/general-dynamics.png",
           "svg": "logos/symbol/general-dynamics.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -10295,6 +10501,11 @@
             "name": "Black",
             "share": 1,
             "neutral": true
+          },
+          {
+            "hex": "#002D72",
+            "name": "DarkSlateBlue",
+            "share": 1
           }
         ],
         "light": false,
@@ -10324,7 +10535,7 @@
         "symbol": {
           "png": "logos/symbol/general-inspectorate-of-aviation.png",
           "svg": "logos/symbol/general-inspectorate-of-aviation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -10378,7 +10589,7 @@
         "symbol": {
           "png": "logos/symbol/geo-informatics-and-space-technology-development-agency.png",
           "svg": "logos/symbol/geo-informatics-and-space-technology-development-agency.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -10456,6 +10667,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "German Air Force",
+      "icao": "GAF",
+      "icao_alt": [],
       "status": "active",
       "country": "Germany",
       "country_code": "DE",
@@ -10528,7 +10741,7 @@
         "symbol": {
           "png": "logos/symbol/german-army-aviation-corps.png",
           "svg": "logos/symbol/german-army-aviation-corps.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -10557,6 +10770,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Ghana Air Force",
+      "icao": "GHF",
+      "icao_alt": [],
       "status": "active",
       "country": "Ghana",
       "country_code": "GH",
@@ -10739,12 +10954,7 @@
           {
             "hex": "#E2001A",
             "name": "Red",
-            "share": 0.94
-          },
-          {
-            "hex": "#130817",
-            "name": "Black",
-            "share": 0.06
+            "share": 1
           }
         ],
         "light": false,
@@ -10774,7 +10984,7 @@
         "symbol": {
           "png": "logos/symbol/goodrich-corporation.png",
           "svg": "logos/symbol/goodrich-corporation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -10794,51 +11004,6 @@
             "hex": "#E42237",
             "name": "Crimson",
             "share": 0.3
-          }
-        ],
-        "light": false,
-        "symbol_light": false,
-        "background": null,
-        "flags": []
-      }
-    },
-    {
-      "slug": "gotha",
-      "category": "manufacturer",
-      "subcategory": "aircraft",
-      "name": "Gotha",
-      "status": "defunct",
-      "country": "Germany",
-      "country_code": "DE",
-      "founded": 1883,
-      "ceased": 1990,
-      "website": null,
-      "wikipedia": null,
-      "wikidata": "Q696016",
-      "logo": {
-        "full": {
-          "png": "logos/full/gotha.png",
-          "svg": "logos/full/gotha.svg"
-        },
-        "symbol": {
-          "png": "logos/symbol/gotha.png",
-          "svg": "logos/symbol/gotha.svg",
-          "kind": "logo"
-        },
-        "tail": null,
-        "thumb": {
-          "full": "logos/thumb/gotha.webp",
-          "symbol": "logos/thumb/gotha-symbol.webp",
-          "tail": null
-        },
-        "vector": true,
-        "aspect": 1.044,
-        "colors": [
-          {
-            "hex": "#121212",
-            "name": "Black",
-            "share": 0.62,
-            "neutral": true
           }
         ],
         "light": false,
@@ -11002,7 +11167,7 @@
         "symbol": {
           "png": "logos/symbol/grupo-aeroportuario-centro-norte.png",
           "svg": "logos/symbol/grupo-aeroportuario-centro-norte.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -11061,12 +11226,22 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.757,
         "colors": [
           {
-            "hex": "#003791",
-            "name": "DarkSlateBlue",
-            "share": 0.77
+            "hex": "#0453C2",
+            "name": "RoyalBlue",
+            "share": 0.58
+          },
+          {
+            "hex": "#D4AA00",
+            "name": "GoldenRod",
+            "share": 0.21
+          },
+          {
+            "hex": "#EBD373",
+            "name": "Khaki",
+            "share": 0.04
           },
           {
             "hex": "#579FD1",
@@ -11101,7 +11276,7 @@
         "symbol": {
           "png": "logos/symbol/guinea-air-force.png",
           "svg": "logos/symbol/guinea-air-force.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -11139,6 +11314,8 @@
       "category": "manufacturer",
       "subcategory": "aircraft",
       "name": "Gulfstream Aerospace",
+      "icao": "GLF",
+      "icao_alt": [],
       "status": "active",
       "country": "United States",
       "country_code": "US",
@@ -11272,12 +11449,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.783,
+        "aspect": 1.784,
         "colors": [
           {
-            "hex": "#1B1510",
+            "hex": "#080809",
             "name": "Black",
-            "share": 1,
+            "share": 0.73,
             "neutral": true
           }
         ],
@@ -11362,23 +11539,27 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.614,
+        "aspect": 1.244,
         "colors": [
           {
-            "hex": "#FBB584",
-            "name": "LightSalmon",
-            "share": 0.26
-          },
-          {
-            "hex": "#F37321",
-            "name": "Chocolate",
-            "share": 0.25
-          },
-          {
-            "hex": "#000000",
+            "hex": "#231815",
             "name": "Black",
-            "share": 0.49,
-            "neutral": true
+            "share": 0.59
+          },
+          {
+            "hex": "#ED7100",
+            "name": "DarkOrange",
+            "share": 0.2
+          },
+          {
+            "hex": "#F7BB82",
+            "name": "BurlyWood",
+            "share": 0.12
+          },
+          {
+            "hex": "#F4A051",
+            "name": "SandyBrown",
+            "share": 0.09
           }
         ],
         "light": false,
@@ -11497,7 +11678,7 @@
         "symbol": {
           "png": "logos/symbol/heathrow-airport-holdings.png",
           "svg": "logos/symbol/heathrow-airport-holdings.svg",
-          "kind": "icon"
+          "kind": "logo"
         },
         "tail": null,
         "thumb": {
@@ -11506,18 +11687,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.099,
+        "aspect": 5.294,
         "colors": [
           {
-            "hex": "#348943",
-            "name": "SeaGreen",
-            "share": 0.38
-          },
-          {
-            "hex": "#000000",
-            "name": "Black",
-            "share": 0.62,
-            "neutral": true
+            "hex": "#652F8F",
+            "name": "RebeccaPurple",
+            "share": 1
           }
         ],
         "light": false,
@@ -11575,6 +11750,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Hellenic Air Force",
+      "icao": "HAF",
+      "icao_alt": [],
       "status": "active",
       "country": "Greece",
       "country_code": "GR",
@@ -11600,8 +11777,23 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.859,
         "colors": [
+          {
+            "hex": "#008BD0",
+            "name": "SteelBlue",
+            "share": 0.32
+          },
+          {
+            "hex": "#000000",
+            "name": "Black",
+            "share": 0.09
+          },
+          {
+            "hex": "#FFFF00",
+            "name": "Yellow",
+            "share": 0.06
+          },
           {
             "hex": "#052355",
             "name": "DarkSlateBlue",
@@ -11635,7 +11827,7 @@
         "symbol": {
           "png": "logos/symbol/hellenic-army-aviation.png",
           "svg": "logos/symbol/hellenic-army-aviation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -11737,25 +11929,25 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.404,
+        "aspect": 2.38,
         "colors": [
           {
-            "hex": "#292D36",
+            "hex": "#2C303A",
             "name": "DarkSlateGray",
-            "share": 0.27
+            "share": 0.25
           },
           {
-            "hex": "#890116",
+            "hex": "#8B0016",
             "name": "Maroon",
-            "share": 0.13
+            "share": 0.14
           },
           {
-            "hex": "#CEC334",
+            "hex": "#D0C337",
             "name": "GoldenRod",
             "share": 0.04
           },
           {
-            "hex": "#B8B8B8",
+            "hex": "#B9B9B9",
             "name": "Silver",
             "share": 0.54,
             "neutral": true
@@ -11764,9 +11956,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -11774,6 +11964,8 @@
       "category": "manufacturer",
       "subcategory": "aircraft",
       "name": "Honda Aircraft Company",
+      "icao": "HON",
+      "icao_alt": [],
       "status": "active",
       "country": "United States",
       "country_code": "US",
@@ -11863,6 +12055,8 @@
       "category": "manufacturer",
       "subcategory": "systems",
       "name": "Honeywell",
+      "icao": "HNW",
+      "icao_alt": [],
       "status": "active",
       "country": "United States",
       "country_code": "US",
@@ -11879,7 +12073,7 @@
         "symbol": {
           "png": "logos/symbol/honeywell.png",
           "svg": "logos/symbol/honeywell.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -11888,11 +12082,11 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.4,
+        "aspect": 4.811,
         "colors": [
           {
-            "hex": "#DE1E34",
-            "name": "Crimson",
+            "hex": "#E20100",
+            "name": "Red",
             "share": 1
           }
         ],
@@ -11976,7 +12170,7 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.529,
+        "aspect": 2.53,
         "colors": [
           {
             "hex": "#161616",
@@ -12040,6 +12234,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Hungarian Air Force",
+      "icao": "HUF",
+      "icao_alt": [],
       "status": "active",
       "country": "Hungary",
       "country_code": "HU",
@@ -12130,10 +12326,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.802,
+        "aspect": 3.678,
         "colors": [
           {
-            "hex": "#000000",
+            "hex": "#101010",
             "name": "Black",
             "share": 1,
             "neutral": true
@@ -12142,9 +12338,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -12202,6 +12396,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Indian Air Force",
+      "icao": "IFC",
+      "icao_alt": [],
       "status": "active",
       "country": "India",
       "country_code": "IN",
@@ -12227,17 +12423,32 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.918,
         "colors": [
+          {
+            "hex": "#E1BF59",
+            "name": "GoldenRod",
+            "share": 0.41
+          },
+          {
+            "hex": "#010000",
+            "name": "Black",
+            "share": 0.21
+          },
+          {
+            "hex": "#00A9EC",
+            "name": "DeepSkyBlue",
+            "share": 0.21
+          },
+          {
+            "hex": "#9C843C",
+            "name": "DarkKhaki",
+            "share": 0.05
+          },
           {
             "hex": "#F15B25",
             "name": "Tomato",
             "share": 0.55
-          },
-          {
-            "hex": "#006934",
-            "name": "SeaGreen",
-            "share": 0.11
           }
         ],
         "light": false,
@@ -12276,8 +12487,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.053,
+        "aspect": 0.884,
         "colors": [
+          {
+            "hex": "#FFCC00",
+            "name": "Gold",
+            "share": 0.68
+          },
+          {
+            "hex": "#000000",
+            "name": "Black",
+            "share": 0.22
+          },
           {
             "hex": "#E60707",
             "name": "Red",
@@ -12311,7 +12532,7 @@
         "symbol": {
           "png": "logos/symbol/indonesian-army-aviation-command.png",
           "svg": "logos/symbol/indonesian-army-aviation-command.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -12361,7 +12582,7 @@
         "symbol": {
           "png": "logos/symbol/indonesian-naval-aviation.png",
           "svg": "logos/symbol/indonesian-naval-aviation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -12440,6 +12661,8 @@
       "category": "services",
       "subcategory": "airport",
       "name": "Infraero",
+      "icao": "XLT",
+      "icao_alt": [],
       "status": "active",
       "country": "Brazil",
       "country_code": "BR",
@@ -12510,7 +12733,7 @@
         "symbol": {
           "png": "logos/symbol/inmarsat.png",
           "svg": "logos/symbol/inmarsat.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -12588,6 +12811,8 @@
       "category": "authority",
       "subcategory": null,
       "name": "International Air Transport Association",
+      "icao": "IAT",
+      "icao_alt": [],
       "status": "active",
       "country": "Netherlands",
       "country_code": "NL",
@@ -12677,6 +12902,8 @@
       "category": "authority",
       "subcategory": null,
       "name": "International Civil Aviation Organization",
+      "icao": "ICO",
+      "icao_alt": [],
       "status": "active",
       "country": "Canada",
       "country_code": "CA",
@@ -12693,7 +12920,7 @@
         "symbol": {
           "png": "logos/symbol/international-civil-aviation-organization.png",
           "svg": "logos/symbol/international-civil-aviation-organization.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -12702,13 +12929,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.253,
+        "aspect": 1.959,
         "colors": [
           {
-            "hex": "#000000",
-            "name": "Black",
-            "share": 1,
-            "neutral": true
+            "hex": "#009EDB",
+            "name": "DeepSkyBlue",
+            "share": 1
           }
         ],
         "light": false,
@@ -12835,30 +13061,23 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.002,
+        "aspect": 1,
         "colors": [
           {
-            "hex": "#9BE8F2",
+            "hex": "#9BE7F0",
             "name": "PaleTurquoise",
-            "share": 0.37
+            "share": 0.42
           },
           {
-            "hex": "#0302F8",
+            "hex": "#0000EC",
             "name": "Blue",
-            "share": 0.33
-          },
-          {
-            "hex": "#4B6D71",
-            "name": "DimGray",
-            "share": 0.04
+            "share": 0.34
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -12931,7 +13150,7 @@
         "symbol": {
           "png": "logos/symbol/iraqi-air-force.png",
           "svg": "logos/symbol/iraqi-air-force.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -12940,17 +13159,27 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.212,
+        "aspect": 1.023,
         "colors": [
           {
-            "hex": "#007A3D",
-            "name": "SeaGreen",
-            "share": 0.59
+            "hex": "#FF0000",
+            "name": "Red",
+            "share": 0.38
           },
           {
             "hex": "#000000",
             "name": "Black",
-            "share": 0.32
+            "share": 0.22
+          },
+          {
+            "hex": "#C09300",
+            "name": "DarkGoldenRod",
+            "share": 0.16
+          },
+          {
+            "hex": "#007A3D",
+            "name": "SeaGreen",
+            "share": 0.59
           },
           {
             "hex": "#CE1126",
@@ -12985,7 +13214,7 @@
         "symbol": {
           "png": "logos/symbol/iraqi-army-aviation-command.png",
           "svg": "logos/symbol/iraqi-army-aviation-command.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -12994,23 +13223,27 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.5,
+        "aspect": 1.212,
         "colors": [
           {
-            "hex": "#CD1125",
-            "name": "Crimson",
-            "share": 0.33
+            "hex": "#007A3D",
+            "name": "SeaGreen",
+            "share": 0.59
           },
           {
             "hex": "#000000",
             "name": "Black",
-            "share": 0.33,
-            "neutral": true
+            "share": 0.32
+          },
+          {
+            "hex": "#CE1126",
+            "name": "Crimson",
+            "share": 0.06
           }
         ],
         "light": false,
         "symbol_light": false,
-        "background": "#CD1125",
+        "background": null,
         "flags": []
       }
     },
@@ -13019,6 +13252,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Irish Air Corps",
+      "icao": "IRL",
+      "icao_alt": [],
       "status": "active",
       "country": "Ireland",
       "country_code": "IE",
@@ -13044,17 +13279,32 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 1.012,
         "colors": [
+          {
+            "hex": "#CDBC7C",
+            "name": "DarkKhaki",
+            "share": 0.44
+          },
+          {
+            "hex": "#A0892C",
+            "name": "Olive",
+            "share": 0.4
+          },
+          {
+            "hex": "#786721",
+            "name": "DarkOliveGreen",
+            "share": 0.09
+          },
+          {
+            "hex": "#504416",
+            "name": "DarkOliveGreen",
+            "share": 0.04
+          },
           {
             "hex": "#FF6600",
             "name": "OrangeRed",
             "share": 0.33
-          },
-          {
-            "hex": "#005D22",
-            "name": "DarkGreen",
-            "share": 0.32
           }
         ],
         "light": false,
@@ -13084,7 +13334,7 @@
         "symbol": {
           "png": "logos/symbol/isar-aerospace.png",
           "svg": "logos/symbol/isar-aerospace.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -13093,7 +13343,7 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.263,
+        "aspect": 5.275,
         "colors": [
           {
             "hex": "#000B27",
@@ -13195,25 +13445,15 @@
         "aspect": 1,
         "colors": [
           {
-            "hex": "#AB0000",
-            "name": "FireBrick",
-            "share": 0.13
-          },
-          {
-            "hex": "#006700",
-            "name": "DarkGreen",
-            "share": 0.13
-          },
-          {
-            "hex": "#000000",
-            "name": "Black",
-            "share": 0.16,
-            "neutral": true
-          },
-          {
             "hex": "#373435",
             "name": "DarkSlateGray",
             "share": 0.15,
+            "neutral": true
+          },
+          {
+            "hex": "#B4B3B4",
+            "name": "DarkGray",
+            "share": 0.03,
             "neutral": true
           },
           {
@@ -13259,8 +13499,23 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.997,
         "colors": [
+          {
+            "hex": "#002255",
+            "name": "DarkSlateBlue",
+            "share": 0.36
+          },
+          {
+            "hex": "#FFCC00",
+            "name": "Gold",
+            "share": 0.13
+          },
+          {
+            "hex": "#FFE680",
+            "name": "Khaki",
+            "share": 0.1
+          },
           {
             "hex": "#239F40",
             "name": "ForestGreen",
@@ -13363,7 +13618,7 @@
         "symbol": {
           "png": "logos/symbol/islamic-republic-of-iran-navy-aviation.png",
           "svg": "logos/symbol/islamic-republic-of-iran-navy-aviation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -13465,12 +13720,22 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.952,
         "colors": [
           {
-            "hex": "#001E50",
+            "hex": "#292F6D",
             "name": "DarkSlateBlue",
-            "share": 0.36
+            "share": 0.26
+          },
+          {
+            "hex": "#9A9DBA",
+            "name": "LightSlateGray",
+            "share": 0.03
+          },
+          {
+            "hex": "#666A97",
+            "name": "SteelBlue",
+            "share": 0.02
           }
         ],
         "light": false,
@@ -13500,7 +13765,7 @@
         "symbol": {
           "png": "logos/symbol/isro.png",
           "svg": "logos/symbol/isro.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -13533,6 +13798,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Italian Air Force",
+      "icao": "IAM",
+      "icao_alt": [],
       "status": "active",
       "country": "Italy",
       "country_code": "IT",
@@ -13558,17 +13825,33 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.797,
         "colors": [
           {
-            "hex": "#CE2B37",
-            "name": "Crimson",
-            "share": 0.62
+            "hex": "#E7D702",
+            "name": "Gold",
+            "share": 0.24
           },
           {
-            "hex": "#009246",
-            "name": "MediumSeaGreen",
-            "share": 0.2
+            "hex": "#097DBD",
+            "name": "SteelBlue",
+            "share": 0.22
+          },
+          {
+            "hex": "#09913F",
+            "name": "ForestGreen",
+            "share": 0.06
+          },
+          {
+            "hex": "#F1192D",
+            "name": "Crimson",
+            "share": 0.05
+          },
+          {
+            "hex": "#D2D2D2",
+            "name": "LightGray",
+            "share": 0.2,
+            "neutral": true
           }
         ],
         "light": false,
@@ -13647,7 +13930,7 @@
         "symbol": {
           "png": "logos/symbol/italian-space-agency.png",
           "svg": "logos/symbol/italian-space-agency.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -13701,7 +13984,7 @@
         "symbol": {
           "png": "logos/symbol/ivchenko-progress.png",
           "svg": "logos/symbol/ivchenko-progress.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -13798,28 +14081,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 8.166,
+        "aspect": 10.824,
         "colors": [
-          {
-            "hex": "#005DAA",
-            "name": "DarkSlateBlue",
-            "share": 0.12
-          },
           {
             "hex": "#000000",
             "name": "Black",
-            "share": 0.67,
-            "neutral": true
-          },
-          {
-            "hex": "#003369",
-            "name": "DarkSlateBlue",
-            "share": 0.12
-          },
-          {
-            "hex": "#C7C8CA",
-            "name": "Silver",
-            "share": 0.29,
+            "share": 1,
             "neutral": true
           }
         ],
@@ -13989,7 +14256,7 @@
         "symbol": {
           "png": "logos/symbol/kawasaki-aerospace.png",
           "svg": "logos/symbol/kawasaki-aerospace.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -14091,7 +14358,7 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.867,
+        "aspect": 3.93,
         "colors": [
           {
             "hex": "#171411",
@@ -14102,7 +14369,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
+        "background": "#151411",
         "flags": []
       }
     },
@@ -14136,23 +14403,32 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.972,
         "colors": [
           {
             "hex": "#BB0000",
             "name": "FireBrick",
-            "share": 0.3
+            "share": 0.24
+          },
+          {
+            "hex": "#EDBF64",
+            "name": "SandyBrown",
+            "share": 0.17
+          },
+          {
+            "hex": "#FEF5D4",
+            "name": "Cornsilk",
+            "share": 0.08
+          },
+          {
+            "hex": "#F5DA9C",
+            "name": "NavajoWhite",
+            "share": 0.07
           },
           {
             "hex": "#006600",
             "name": "DarkGreen",
             "share": 0.09
-          },
-          {
-            "hex": "#000000",
-            "name": "Black",
-            "share": 0.51,
-            "neutral": true
           }
         ],
         "light": false,
@@ -14182,7 +14458,7 @@
         "symbol": {
           "png": "logos/symbol/kenya-army-aviation.png",
           "svg": "logos/symbol/kenya-army-aviation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -14191,32 +14467,32 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 0.898,
+        "aspect": 0.917,
         "colors": [
           {
-            "hex": "#CE9446",
-            "name": "Peru",
-            "share": 0.17
+            "hex": "#D4AA00",
+            "name": "GoldenRod",
+            "share": 0.35
           },
           {
-            "hex": "#FDDA63",
-            "name": "Khaki",
-            "share": 0.13
+            "hex": "#CC0000",
+            "name": "OrangeRed",
+            "share": 0.08
           },
           {
-            "hex": "#BA2828",
-            "name": "FireBrick",
-            "share": 0.07
+            "hex": "#006600",
+            "name": "DarkGreen",
+            "share": 0.08
           },
           {
-            "hex": "#008124",
-            "name": "ForestGreen",
+            "hex": "#783755",
+            "name": "PaleVioletRed",
             "share": 0.06
           },
           {
-            "hex": "#151718",
+            "hex": "#1A1A1A",
             "name": "Black",
-            "share": 0.23,
+            "share": 0.3,
             "neutral": true
           }
         ],
@@ -14256,12 +14532,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.486,
+        "aspect": 2.758,
         "colors": [
           {
-            "hex": "#25221F",
+            "hex": "#201E18",
             "name": "Black",
-            "share": 1
+            "share": 0.5
+          },
+          {
+            "hex": "#7D796A",
+            "name": "Gray",
+            "share": 0.5,
+            "neutral": true
           }
         ],
         "light": false,
@@ -14590,8 +14872,23 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 1.102,
         "colors": [
+          {
+            "hex": "#BEAC5A",
+            "name": "DarkKhaki",
+            "share": 0.43
+          },
+          {
+            "hex": "#0081B9",
+            "name": "SteelBlue",
+            "share": 0.19
+          },
+          {
+            "hex": "#552200",
+            "name": "SaddleBrown",
+            "share": 0.16
+          },
           {
             "hex": "#007A3D",
             "name": "SeaGreen",
@@ -14601,11 +14898,6 @@
             "hex": "#CE1126",
             "name": "Crimson",
             "share": 0.19
-          },
-          {
-            "hex": "#000000",
-            "name": "Black",
-            "share": 0.06
           }
         ],
         "light": false,
@@ -14836,10 +15128,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.273,
+        "aspect": 4.695,
         "colors": [
           {
-            "hex": "#032459",
+            "hex": "#08245A",
             "name": "DarkSlateBlue",
             "share": 1
           }
@@ -14847,9 +15139,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -14857,6 +15147,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Latvian Air Force",
+      "icao": "LAF",
+      "icao_alt": [],
       "status": "active",
       "country": "Latvia",
       "country_code": "LV",
@@ -14882,8 +15174,24 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 1.046,
         "colors": [
+          {
+            "hex": "#0058A2",
+            "name": "DarkSlateBlue",
+            "share": 0.6
+          },
+          {
+            "hex": "#FFDF00",
+            "name": "Gold",
+            "share": 0.11
+          },
+          {
+            "hex": "#000000",
+            "name": "Black",
+            "share": 0.16,
+            "neutral": true
+          },
           {
             "hex": "#A00C1A",
             "name": "FireBrick",
@@ -14929,6 +15237,21 @@
         "aspect": 1,
         "colors": [
           {
+            "hex": "#32603F",
+            "name": "DarkOliveGreen",
+            "share": 0.36
+          },
+          {
+            "hex": "#2BB8FF",
+            "name": "DeepSkyBlue",
+            "share": 0.29
+          },
+          {
+            "hex": "#E0C275",
+            "name": "DarkKhaki",
+            "share": 0.06
+          },
+          {
             "hex": "#ED1C24",
             "name": "Red",
             "share": 0.58
@@ -14966,7 +15289,7 @@
         "symbol": {
           "png": "logos/symbol/leonardo.png",
           "svg": "logos/symbol/leonardo.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -14975,10 +15298,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.4,
+        "aspect": 5.634,
         "colors": [
           {
-            "hex": "#EC0928",
+            "hex": "#E4002B",
             "name": "Crimson",
             "share": 1
           }
@@ -15074,7 +15397,7 @@
         "symbol": {
           "png": "logos/symbol/liberian-army-air-wing.png",
           "svg": "logos/symbol/liberian-army-air-wing.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -15107,6 +15430,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Libyan Air Force",
+      "icao": "LBF",
+      "icao_alt": [],
       "status": "active",
       "country": "Libya",
       "country_code": "LY",
@@ -15135,13 +15460,24 @@
         "aspect": 1,
         "colors": [
           {
-            "hex": "#239E46",
-            "name": "ForestGreen",
+            "hex": "#EC2B31",
+            "name": "Crimson",
+            "share": 0.41
+          },
+          {
+            "hex": "#10BCFF",
+            "name": "DeepSkyBlue",
             "share": 0.25
           },
           {
-            "hex": "#E60014",
-            "name": "Red",
+            "hex": "#B2B2B2",
+            "name": "DarkGray",
+            "share": 0.12,
+            "neutral": true
+          },
+          {
+            "hex": "#239E46",
+            "name": "ForestGreen",
             "share": 0.25
           },
           {
@@ -15222,7 +15558,7 @@
         "symbol": {
           "png": "logos/symbol/lithuanian-national-defence-volunteer-forces.png",
           "svg": "logos/symbol/lithuanian-national-defence-volunteer-forces.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -15311,7 +15647,7 @@
         "symbol": {
           "png": "logos/symbol/lockheed-corporation.png",
           "svg": "logos/symbol/lockheed-corporation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -15320,10 +15656,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.596,
+        "aspect": 2.662,
         "colors": [
           {
-            "hex": "#111115",
+            "hex": "#080809",
             "name": "Black",
             "share": 1,
             "neutral": true
@@ -15340,6 +15676,8 @@
       "category": "manufacturer",
       "subcategory": "aircraft",
       "name": "Lockheed Martin",
+      "icao": "LHM",
+      "icao_alt": [],
       "status": "active",
       "country": "United States",
       "country_code": "US",
@@ -15356,7 +15694,7 @@
         "symbol": {
           "png": "logos/symbol/lockheed-martin.png",
           "svg": "logos/symbol/lockheed-martin.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -15365,11 +15703,11 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.066,
+        "aspect": 6.62,
         "colors": [
           {
-            "hex": "#365181",
-            "name": "SteelBlue",
+            "hex": "#003478",
+            "name": "DarkSlateBlue",
             "share": 1
           }
         ],
@@ -15400,7 +15738,7 @@
         "symbol": {
           "png": "logos/symbol/lsg-group.png",
           "svg": "logos/symbol/lsg-group.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -15444,7 +15782,7 @@
         "symbol": {
           "png": "logos/symbol/luftfahrt-bundesamt.png",
           "svg": "logos/symbol/luftfahrt-bundesamt.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -15453,17 +15791,17 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.684,
+        "aspect": 1.689,
         "colors": [
           {
             "hex": "#0A0F66",
             "name": "MidnightBlue",
-            "share": 0.66
+            "share": 0.7
           },
           {
             "hex": "#C8D0EF",
             "name": "LightSteelBlue",
-            "share": 0.22
+            "share": 0.18
           },
           {
             "hex": "#DD3230",
@@ -15526,6 +15864,8 @@
       "category": "services",
       "subcategory": "other",
       "name": "Lufthansa Technik",
+      "icao": "LHT",
+      "icao_alt": [],
       "status": "active",
       "country": "Germany",
       "country_code": "DE",
@@ -15739,7 +16079,7 @@
         "symbol": {
           "png": "logos/symbol/malawi-army-air-wing.png",
           "svg": "logos/symbol/malawi-army-air-wing.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -15793,7 +16133,7 @@
         "symbol": {
           "png": "logos/symbol/malaysian-army-aviation.png",
           "svg": "logos/symbol/malaysian-army-aviation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -15965,23 +16305,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.852,
+        "aspect": 2.855,
         "colors": [
           {
-            "hex": "#9ED9EE",
-            "name": "LightBlue",
-            "share": 0.17
-          },
-          {
-            "hex": "#4199D4",
-            "name": "SteelBlue",
-            "share": 0.17
-          },
-          {
-            "hex": "#100F0D",
-            "name": "Black",
-            "share": 0.65,
-            "neutral": true
+            "hex": "#072D5C",
+            "name": "DarkSlateBlue",
+            "share": 1
           }
         ],
         "light": false,
@@ -16020,12 +16349,13 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 19.56,
+        "aspect": 19.553,
         "colors": [
           {
-            "hex": "#191E2E",
+            "hex": "#000000",
             "name": "Black",
-            "share": 1
+            "share": 1,
+            "neutral": true
           }
         ],
         "light": false,
@@ -16039,6 +16369,8 @@
       "category": "manufacturer",
       "subcategory": "systems",
       "name": "Martin-Baker",
+      "icao": "MBE",
+      "icao_alt": [],
       "status": "active",
       "country": "United Kingdom",
       "country_code": "GB",
@@ -16212,10 +16544,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 6.508,
+        "aspect": 6.488,
         "colors": [
           {
-            "hex": "#141414",
+            "hex": "#060609",
             "name": "Black",
             "share": 1,
             "neutral": true
@@ -16248,7 +16580,7 @@
         "symbol": {
           "png": "logos/symbol/mcdonnell-douglas.png",
           "svg": "logos/symbol/mcdonnell-douglas.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -16257,7 +16589,7 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.02,
+        "aspect": 4.014,
         "colors": [
           {
             "hex": "#122E6D",
@@ -16267,8 +16599,13 @@
           {
             "hex": "#050806",
             "name": "Black",
-            "share": 0.85,
+            "share": 0.83,
             "neutral": true
+          },
+          {
+            "hex": "#60141F",
+            "name": "Maroon",
+            "share": 0.11
           }
         ],
         "light": false,
@@ -16441,12 +16778,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.637,
+        "aspect": 2.532,
         "colors": [
           {
-            "hex": "#1A3E6E",
+            "hex": "#203668",
             "name": "DarkSlateBlue",
-            "share": 0.6
+            "share": 0.8
           }
         ],
         "light": false,
@@ -16550,6 +16887,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Mexican Air Force",
+      "icao": "FAM",
+      "icao_alt": [],
       "status": "active",
       "country": "Mexico",
       "country_code": "MX",
@@ -16615,7 +16954,7 @@
         "symbol": {
           "png": "logos/symbol/mexican-naval-aviation.png",
           "svg": "logos/symbol/mexican-naval-aviation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -16669,7 +17008,7 @@
         "symbol": {
           "png": "logos/symbol/mexican-space-agency.png",
           "svg": "logos/symbol/mexican-space-agency.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -16703,6 +17042,8 @@
       "category": "manufacturer",
       "subcategory": "aircraft",
       "name": "MiG",
+      "icao": "MIG",
+      "icao_alt": [],
       "status": "active",
       "country": "Russia",
       "country_code": "RU",
@@ -16763,7 +17104,7 @@
         "symbol": {
           "png": "logos/symbol/military-of-eswatini.png",
           "svg": "logos/symbol/military-of-eswatini.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -16772,27 +17113,28 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.5,
+        "aspect": 2.768,
         "colors": [
           {
-            "hex": "#3E5EB9",
+            "hex": "#3D5DA7",
             "name": "DarkSlateBlue",
-            "share": 0.39
-          },
-          {
-            "hex": "#B10C0C",
-            "name": "FireBrick",
-            "share": 0.33
+            "share": 0.1
           },
           {
             "hex": "#FFD900",
             "name": "Gold",
-            "share": 0.13
+            "share": 0.05
+          },
+          {
+            "hex": "#000000",
+            "name": "Black",
+            "share": 0.41,
+            "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
-        "background": "#3E5EB9",
+        "background": null,
         "flags": []
       }
     },
@@ -16867,7 +17209,7 @@
         "symbol": {
           "png": "logos/symbol/mndf-air-corps.png",
           "svg": "logos/symbol/mndf-air-corps.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -16979,16 +17321,26 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 0.489,
+        "aspect": 1,
         "colors": [
           {
-            "hex": "#FFD900",
+            "hex": "#0B1466",
+            "name": "MidnightBlue",
+            "share": 0.31
+          },
+          {
+            "hex": "#0E85C9",
+            "name": "SteelBlue",
+            "share": 0.28
+          },
+          {
+            "hex": "#EBD300",
             "name": "Gold",
-            "share": 1
+            "share": 0.24
           }
         ],
-        "light": true,
-        "symbol_light": true,
+        "light": false,
+        "symbol_light": false,
         "background": null,
         "flags": []
       }
@@ -17023,17 +17375,27 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.556,
+        "aspect": 0.857,
         "colors": [
           {
-            "hex": "#C80000",
+            "hex": "#CB0000",
             "name": "OrangeRed",
-            "share": 0.51
+            "share": 0.49
           },
           {
-            "hex": "#FAC800",
+            "hex": "#D4AF3A",
+            "name": "GoldenRod",
+            "share": 0.29
+          },
+          {
+            "hex": "#AA6125",
+            "name": "Sienna",
+            "share": 0.06
+          },
+          {
+            "hex": "#FCCA00",
             "name": "Gold",
-            "share": 0.47
+            "share": 0.06
           }
         ],
         "light": false,
@@ -17156,7 +17518,7 @@
         "symbol": {
           "png": "logos/symbol/mozambique-air-force.png",
           "svg": "logos/symbol/mozambique-air-force.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -17215,7 +17577,7 @@
         "symbol": {
           "png": "logos/symbol/mtu-aero-engines.png",
           "svg": "logos/symbol/mtu-aero-engines.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -17224,17 +17586,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.036,
+        "aspect": 2.179,
         "colors": [
           {
-            "hex": "#005582",
-            "name": "SteelBlue",
-            "share": 0.89
-          },
-          {
-            "hex": "#81A5B6",
-            "name": "LightSlateGray",
-            "share": 0.11
+            "hex": "#003963",
+            "name": "DarkSlateBlue",
+            "share": 1
           }
         ],
         "light": false,
@@ -17358,7 +17715,7 @@
         "symbol": {
           "png": "logos/symbol/namibian-air-force.png",
           "svg": "logos/symbol/namibian-air-force.svg",
-          "kind": "icon"
+          "kind": "logo"
         },
         "tail": null,
         "thumb": {
@@ -17367,22 +17724,22 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.5,
+        "aspect": 1.245,
         "colors": [
           {
-            "hex": "#009A44",
-            "name": "ForestGreen",
-            "share": 0.32
+            "hex": "#A57046",
+            "name": "Sienna",
+            "share": 0.43
           },
           {
-            "hex": "#002F6C",
-            "name": "DarkSlateBlue",
-            "share": 0.29
+            "hex": "#B3DEF1",
+            "name": "LightBlue",
+            "share": 0.22
           },
           {
-            "hex": "#C8102E",
-            "name": "Crimson",
-            "share": 0.28
+            "hex": "#7C5434",
+            "name": "Sienna",
+            "share": 0.04
           }
         ],
         "light": false,
@@ -17519,35 +17876,33 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.376,
+        "aspect": 1.378,
         "colors": [
           {
-            "hex": "#6AD4FC",
-            "name": "LightSkyBlue",
-            "share": 0.15
-          },
-          {
-            "hex": "#080069",
+            "hex": "#090A74",
             "name": "Navy",
-            "share": 0.14
+            "share": 0.21
           },
           {
-            "hex": "#FD0707",
+            "hex": "#6CC4FE",
+            "name": "LightSkyBlue",
+            "share": 0.12
+          },
+          {
+            "hex": "#F3000A",
             "name": "Red",
             "share": 0.08
           },
           {
-            "hex": "#0605CB",
-            "name": "MediumBlue",
-            "share": 0.08
+            "hex": "#94E3FF",
+            "name": "SkyBlue",
+            "share": 0.07
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "plate_removed"
-        ]
+        "flags": []
       }
     },
     {
@@ -17580,22 +17935,32 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.954,
         "colors": [
+          {
+            "hex": "#64A3FF",
+            "name": "CornflowerBlue",
+            "share": 0.26
+          },
+          {
+            "hex": "#C3A100",
+            "name": "GoldenRod",
+            "share": 0.25
+          },
+          {
+            "hex": "#003B92",
+            "name": "DarkSlateBlue",
+            "share": 0.21
+          },
+          {
+            "hex": "#EFC500",
+            "name": "Gold",
+            "share": 0.13
+          },
           {
             "hex": "#000000",
             "name": "Black",
             "share": 0.43
-          },
-          {
-            "hex": "#CC092F",
-            "name": "Crimson",
-            "share": 0.43
-          },
-          {
-            "hex": "#FFCB00",
-            "name": "Gold",
-            "share": 0.13
           }
         ],
         "light": false,
@@ -17625,7 +17990,7 @@
         "symbol": {
           "png": "logos/symbol/national-civil-aviation-administration.png",
           "svg": "logos/symbol/national-civil-aviation-administration.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -17742,25 +18107,29 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 6.095,
+        "aspect": 5.908,
         "colors": [
           {
             "hex": "#25559E",
             "name": "DarkSlateBlue",
-            "share": 0.77
+            "share": 0.75
           },
           {
             "hex": "#E22423",
             "name": "Crimson",
-            "share": 0.12
+            "share": 0.11
+          },
+          {
+            "hex": "#151619",
+            "name": "Black",
+            "share": 0.14,
+            "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -17784,7 +18153,7 @@
         "symbol": {
           "png": "logos/symbol/national-squadron-of-niger.png",
           "svg": "logos/symbol/national-squadron-of-niger.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -17833,7 +18202,7 @@
         "symbol": {
           "png": "logos/symbol/national-transportation-safety-board.png",
           "svg": "logos/symbol/national-transportation-safety-board.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -17842,35 +18211,38 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 0.996,
+        "aspect": 4.89,
         "colors": [
           {
-            "hex": "#886523",
-            "name": "SaddleBrown",
-            "share": 0.25
+            "hex": "#12366A",
+            "name": "DarkSlateBlue",
+            "share": 1
           },
           {
             "hex": "#B29A37",
             "name": "DarkGoldenRod",
-            "share": 0.24
+            "share": 0.08
           },
           {
-            "hex": "#010100",
+            "hex": "#886523",
+            "name": "SaddleBrown",
+            "share": 0.06
+          },
+          {
+            "hex": "#C7B86A",
+            "name": "DarkKhaki",
+            "share": 0.03
+          },
+          {
+            "hex": "#010101",
             "name": "Black",
-            "share": 0.15
-          },
-          {
-            "hex": "#B0251D",
-            "name": "FireBrick",
-            "share": 0.11
+            "share": 0.02
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "plate_removed"
-        ]
+        "flags": []
       }
     },
     {
@@ -17878,6 +18250,8 @@
       "category": "authority",
       "subcategory": null,
       "name": "Nav Canada",
+      "icao": "NVC",
+      "icao_alt": [],
       "status": "active",
       "country": "Canada",
       "country_code": "CA",
@@ -17948,7 +18322,7 @@
         "symbol": {
           "png": "logos/symbol/naval-air-force-vietnam-people-s-navy.png",
           "svg": "logos/symbol/naval-air-force-vietnam-people-s-navy.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -17957,17 +18331,27 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.498,
+        "aspect": 0.84,
         "colors": [
           {
-            "hex": "#DA251D",
-            "name": "Tomato",
-            "share": 0.53
+            "hex": "#012E5F",
+            "name": "DarkSlateBlue",
+            "share": 0.43
           },
           {
-            "hex": "#FFFF00",
+            "hex": "#FDF001",
             "name": "Yellow",
-            "share": 0.45
+            "share": 0.26
+          },
+          {
+            "hex": "#0288FE",
+            "name": "DodgerBlue",
+            "share": 0.16
+          },
+          {
+            "hex": "#EC1D24",
+            "name": "Red",
+            "share": 0.04
           }
         ],
         "light": false,
@@ -18051,12 +18435,13 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.569,
+        "aspect": 5.064,
         "colors": [
           {
-            "hex": "#191E2E",
+            "hex": "#101010",
             "name": "Black",
-            "share": 1
+            "share": 1,
+            "neutral": true
           }
         ],
         "light": false,
@@ -18189,7 +18574,7 @@
         "symbol": {
           "png": "logos/symbol/nhindustries.png",
           "svg": "logos/symbol/nhindustries.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -18277,6 +18662,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Nigerian Air Force",
+      "icao": "NGR",
+      "icao_alt": [],
       "status": "active",
       "country": "Nigeria",
       "country_code": "NG",
@@ -18411,7 +18798,7 @@
         "symbol": {
           "png": "logos/symbol/nigerian-navy.png",
           "svg": "logos/symbol/nigerian-navy.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -18515,7 +18902,7 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.573,
+        "aspect": 5.754,
         "colors": [
           {
             "hex": "#141414",
@@ -18640,7 +19027,7 @@
         "symbol": {
           "png": "logos/symbol/ohb-se.png",
           "svg": "logos/symbol/ohb-se.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -18649,17 +19036,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.492,
+        "aspect": 3.407,
         "colors": [
           {
             "hex": "#003D62",
             "name": "DarkSlateGray",
-            "share": 0.72
-          },
-          {
-            "hex": "#639DB5",
-            "name": "CadetBlue",
-            "share": 0.28
+            "share": 1
           }
         ],
         "light": false,
@@ -18701,24 +19083,9 @@
         "aspect": 1,
         "colors": [
           {
-            "hex": "#7C7BBB",
-            "name": "CornflowerBlue",
-            "share": 0.51
-          },
-          {
-            "hex": "#5353A5",
-            "name": "DarkSlateBlue",
-            "share": 0.24
-          },
-          {
-            "hex": "#23238C",
-            "name": "MidnightBlue",
-            "share": 0.14
-          },
-          {
-            "hex": "#9C9BCB",
-            "name": "LightSteelBlue",
-            "share": 0.05
+            "hex": "#120C80",
+            "name": "Navy",
+            "share": 0.94
           }
         ],
         "light": false,
@@ -18801,8 +19168,23 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.743,
         "colors": [
+          {
+            "hex": "#DBBD63",
+            "name": "DarkKhaki",
+            "share": 0.27
+          },
+          {
+            "hex": "#4CA4FF",
+            "name": "CornflowerBlue",
+            "share": 0.26
+          },
+          {
+            "hex": "#D8B52F",
+            "name": "GoldenRod",
+            "share": 0.04
+          },
           {
             "hex": "#01411C",
             "name": "DarkOliveGreen",
@@ -18836,7 +19218,7 @@
         "symbol": {
           "png": "logos/symbol/pakistan-civil-aviation-authority.png",
           "svg": "logos/symbol/pakistan-civil-aviation-authority.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -18845,17 +19227,17 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.787,
+        "aspect": 1.786,
         "colors": [
           {
             "hex": "#006CA7",
             "name": "SteelBlue",
-            "share": 0.6
+            "share": 0.59
           },
           {
             "hex": "#D7AC00",
             "name": "GoldenRod",
-            "share": 0.3
+            "share": 0.32
           }
         ],
         "light": false,
@@ -18894,12 +19276,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 6.269,
+        "aspect": 3.414,
         "colors": [
           {
-            "hex": "#0056A8",
-            "name": "DarkSlateBlue",
-            "share": 1
+            "hex": "#0041C0",
+            "name": "SlateBlue",
+            "share": 0.77
+          },
+          {
+            "hex": "#000000",
+            "name": "Black",
+            "share": 0.23,
+            "neutral": true
           }
         ],
         "light": false,
@@ -18973,6 +19361,8 @@
       "category": "authority",
       "subcategory": null,
       "name": "PANSA",
+      "icao": "PPU",
+      "icao_alt": [],
       "status": "active",
       "country": "Poland",
       "country_code": "PL",
@@ -19106,12 +19496,27 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.719,
         "colors": [
           {
-            "hex": "#D52B1E",
+            "hex": "#04832B",
+            "name": "ForestGreen",
+            "share": 0.2
+          },
+          {
+            "hex": "#FFCC00",
+            "name": "Gold",
+            "share": 0.14
+          },
+          {
+            "hex": "#AA0000",
             "name": "FireBrick",
-            "share": 0.55
+            "share": 0.13
+          },
+          {
+            "hex": "#000080",
+            "name": "Navy",
+            "share": 0.13
           },
           {
             "hex": "#0038A8",
@@ -19155,33 +19560,33 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 0.688,
+        "aspect": 0.7,
         "colors": [
           {
-            "hex": "#EBD011",
-            "name": "Gold",
-            "share": 0.22
-          },
-          {
-            "hex": "#CC2B1D",
+            "hex": "#D72B20",
             "name": "FireBrick",
-            "share": 0.2
+            "share": 0.17
           },
           {
-            "hex": "#25176B",
-            "name": "MidnightBlue",
+            "hex": "#2D252B",
+            "name": "Black",
             "share": 0.16
           },
           {
-            "hex": "#16151C",
-            "name": "Black",
-            "share": 0.26,
-            "neutral": true
+            "hex": "#1D3E87",
+            "name": "DarkSlateBlue",
+            "share": 0.14
           },
           {
-            "hex": "#0038A8",
-            "name": "SlateBlue",
+            "hex": "#F8BF23",
+            "name": "GoldenRod",
             "share": 0.11
+          },
+          {
+            "hex": "#EAE6E1",
+            "name": "Gainsboro",
+            "share": 0.18,
+            "neutral": true
           }
         ],
         "light": false,
@@ -19211,7 +19616,7 @@
         "symbol": {
           "png": "logos/symbol/patria.png",
           "svg": "logos/symbol/patria.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -19239,6 +19644,8 @@
       "category": "airforce",
       "subcategory": "army",
       "name": "People's Liberation Army Air Force",
+      "icao": "CKJ",
+      "icao_alt": [],
       "status": "active",
       "country": "China",
       "country_code": "CN",
@@ -19304,7 +19711,7 @@
         "symbol": {
           "png": "logos/symbol/people-s-liberation-army-naval-air-force.png",
           "svg": "logos/symbol/people-s-liberation-army-naval-air-force.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -19337,6 +19744,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Peruvian Air Force",
+      "icao": "FPR",
+      "icao_alt": [],
       "status": "active",
       "country": "Peru",
       "country_code": "PE",
@@ -19362,8 +19771,28 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.903,
         "colors": [
+          {
+            "hex": "#C5A121",
+            "name": "GoldenRod",
+            "share": 0.35
+          },
+          {
+            "hex": "#901B1D",
+            "name": "Brown",
+            "share": 0.28
+          },
+          {
+            "hex": "#299ABC",
+            "name": "SteelBlue",
+            "share": 0.17
+          },
+          {
+            "hex": "#00A854",
+            "name": "MediumSeaGreen",
+            "share": 0.04
+          },
           {
             "hex": "#D91023",
             "name": "Crimson",
@@ -19457,7 +19886,7 @@
         "symbol": {
           "png": "logos/symbol/peruvian-naval-aviation.png",
           "svg": "logos/symbol/peruvian-naval-aviation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -19551,7 +19980,7 @@
         "symbol": {
           "png": "logos/symbol/philippine-air-force.png",
           "svg": "logos/symbol/philippine-air-force.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -19560,12 +19989,27 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.388,
+        "aspect": 1,
         "colors": [
           {
-            "hex": "#002970",
+            "hex": "#0F3A91",
             "name": "DarkSlateBlue",
-            "share": 0.28
+            "share": 0.55
+          },
+          {
+            "hex": "#FF9800",
+            "name": "DarkOrange",
+            "share": 0.22
+          },
+          {
+            "hex": "#F9B215",
+            "name": "Orange",
+            "share": 0.08
+          },
+          {
+            "hex": "#BC4700",
+            "name": "Chocolate",
+            "share": 0.04
           },
           {
             "hex": "#CE1126",
@@ -19600,7 +20044,7 @@
         "symbol": {
           "png": "logos/symbol/philippine-army-aviation-regiment.png",
           "svg": "logos/symbol/philippine-army-aviation-regiment.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -19649,7 +20093,7 @@
         "symbol": {
           "png": "logos/symbol/philippine-navy-naval-air-wing.png",
           "svg": "logos/symbol/philippine-navy-naval-air-wing.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -19821,17 +20265,17 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 10.473,
+        "aspect": 8.946,
         "colors": [
           {
-            "hex": "#8B1030",
+            "hex": "#8C1031",
             "name": "Brown",
-            "share": 0.35
+            "share": 0.41
           },
           {
-            "hex": "#131417",
+            "hex": "#101114",
             "name": "Black",
-            "share": 0.63,
+            "share": 0.59,
             "neutral": true
           }
         ],
@@ -19846,6 +20290,8 @@
       "category": "manufacturer",
       "subcategory": "aircraft",
       "name": "Pilatus Aircraft",
+      "icao": "PCH",
+      "icao_alt": [],
       "status": "active",
       "country": "Switzerland",
       "country_code": "CH",
@@ -19906,7 +20352,7 @@
         "symbol": {
           "png": "logos/symbol/piper-aircraft.png",
           "svg": "logos/symbol/piper-aircraft.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -19915,16 +20361,16 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.225,
+        "aspect": 2.234,
         "colors": [
           {
-            "hex": "#FF0000",
-            "name": "Red",
+            "hex": "#F23A3E",
+            "name": "Crimson",
             "share": 0.18
           },
           {
-            "hex": "#0047FF",
-            "name": "MediumBlue",
+            "hex": "#0054A9",
+            "name": "DarkSlateBlue",
             "share": 0.08
           },
           {
@@ -20098,6 +20544,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Polish Air Force",
+      "icao": "PLF",
+      "icao_alt": [],
       "status": "active",
       "country": "Poland",
       "country_code": "PL",
@@ -20370,6 +20818,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Portuguese Air Force",
+      "icao": "AFP",
+      "icao_alt": [],
       "status": "active",
       "country": "Portugal",
       "country_code": "PT",
@@ -20445,10 +20895,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.202,
+        "aspect": 1.205,
         "colors": [
           {
-            "hex": "#4C4945",
+            "hex": "#504F4E",
             "name": "DimGray",
             "share": 1,
             "neutral": true
@@ -20490,17 +20940,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.741,
+        "aspect": 5.182,
         "colors": [
           {
-            "hex": "#0063A6",
-            "name": "SteelBlue",
-            "share": 0.81
-          },
-          {
-            "hex": "#231F20",
+            "hex": "#000000",
             "name": "Black",
-            "share": 0.19,
+            "share": 1,
             "neutral": true
           }
         ],
@@ -20540,10 +20985,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 0.8,
+        "aspect": 0.808,
         "colors": [
           {
-            "hex": "#B3161C",
+            "hex": "#BA0E14",
             "name": "FireBrick",
             "share": 1
           }
@@ -20584,17 +21029,27 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 1.305,
         "colors": [
           {
-            "hex": "#8A1538",
+            "hex": "#304121",
+            "name": "DarkSlateGray",
+            "share": 0.23
+          },
+          {
+            "hex": "#FFEFB2",
+            "name": "PaleGoldenRod",
+            "share": 0.17
+          },
+          {
+            "hex": "#8D1B3D",
             "name": "Brown",
-            "share": 0.55
+            "share": 0.09
           },
           {
             "hex": "#FFB432",
             "name": "Orange",
-            "share": 0.33
+            "share": 0.06
           }
         ],
         "light": false,
@@ -20624,7 +21079,7 @@
         "symbol": {
           "png": "logos/symbol/qinetiq.png",
           "svg": "logos/symbol/qinetiq.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -20712,7 +21167,7 @@
         "symbol": {
           "png": "logos/symbol/republic-aviation.png",
           "svg": "logos/symbol/republic-aviation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -20721,10 +21176,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.187,
+        "aspect": 1.186,
         "colors": [
           {
-            "hex": "#17181D",
+            "hex": "#0B0B0B",
             "name": "Black",
             "share": 1,
             "neutral": true
@@ -20766,8 +21221,19 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 1.672,
         "colors": [
+          {
+            "hex": "#003585",
+            "name": "DarkSlateBlue",
+            "share": 0.11
+          },
+          {
+            "hex": "#010101",
+            "name": "Black",
+            "share": 0.13,
+            "neutral": true
+          },
           {
             "hex": "#000095",
             "name": "DarkBlue",
@@ -20810,33 +21276,32 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.769,
+        "aspect": 0.891,
         "colors": [
           {
-            "hex": "#945B2E",
-            "name": "Sienna",
-            "share": 0.27
+            "hex": "#008ED6",
+            "name": "SteelBlue",
+            "share": 0.57
           },
           {
-            "hex": "#2A2973",
-            "name": "DarkSlateBlue",
-            "share": 0.14
+            "hex": "#FAC400",
+            "name": "Gold",
+            "share": 0.16
           },
           {
-            "hex": "#4354A2",
-            "name": "DarkSlateBlue",
+            "hex": "#009447",
+            "name": "MediumSeaGreen",
             "share": 0.07
           },
           {
-            "hex": "#CA9530",
-            "name": "DarkGoldenRod",
+            "hex": "#FFED09",
+            "name": "Yellow",
             "share": 0.06
           },
           {
-            "hex": "#DBDBDC",
-            "name": "Gainsboro",
-            "share": 0.17,
-            "neutral": true
+            "hex": "#000095",
+            "name": "DarkBlue",
+            "share": 0.8
           }
         ],
         "light": false,
@@ -20875,23 +21340,33 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.417,
+        "aspect": 1.327,
         "colors": [
+          {
+            "hex": "#CBA22A",
+            "name": "GoldenRod",
+            "share": 0.23
+          },
+          {
+            "hex": "#5A7998",
+            "name": "SlateGray",
+            "share": 0.21
+          },
+          {
+            "hex": "#FBC719",
+            "name": "Gold",
+            "share": 0.18
+          },
+          {
+            "hex": "#DDDDDD",
+            "name": "Gainsboro",
+            "share": 0.35,
+            "neutral": true
+          },
           {
             "hex": "#CD2E3A",
             "name": "Crimson",
             "share": 0.35
-          },
-          {
-            "hex": "#0047A0",
-            "name": "DarkSlateBlue",
-            "share": 0.35
-          },
-          {
-            "hex": "#000000",
-            "name": "Black",
-            "share": 0.28,
-            "neutral": true
           }
         ],
         "light": false,
@@ -20930,17 +21405,23 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.031,
+        "aspect": 1,
         "colors": [
           {
-            "hex": "#003478",
-            "name": "DarkSlateBlue",
-            "share": 0.57
+            "hex": "#000000",
+            "name": "Black",
+            "share": 0.36
           },
           {
-            "hex": "#C60C30",
-            "name": "Crimson",
-            "share": 0.29
+            "hex": "#EFEA3A",
+            "name": "Yellow",
+            "share": 0.32
+          },
+          {
+            "hex": "#7F8080",
+            "name": "Gray",
+            "share": 0.28,
+            "neutral": true
           }
         ],
         "light": false,
@@ -21229,12 +21710,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 0.998,
+        "aspect": 1,
         "colors": [
           {
             "hex": "#000000",
             "name": "Black",
-            "share": 0.55,
+            "share": 1,
             "neutral": true
           }
         ],
@@ -21265,7 +21746,7 @@
         "symbol": {
           "png": "logos/symbol/rolls-royce.png",
           "svg": "logos/symbol/rolls-royce.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -21293,6 +21774,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Romanian Air Force",
+      "icao": "ROF",
+      "icao_alt": [],
       "status": "active",
       "country": "Romania",
       "country_code": "RO",
@@ -21383,9 +21866,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -21443,6 +21924,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Royal Air Force",
+      "icao": "RFR",
+      "icao_alt": [],
       "status": "active",
       "country": "United Kingdom",
       "country_code": "GB",
@@ -21468,12 +21951,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 2.278,
         "colors": [
           {
-            "hex": "#012169",
+            "hex": "#00247D",
             "name": "MidnightBlue",
-            "share": 0.55
+            "share": 0.84
           },
           {
             "hex": "#C8102E",
@@ -21492,6 +21975,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Royal Air Force of Oman",
+      "icao": "MJN",
+      "icao_alt": [],
       "status": "active",
       "country": "Oman",
       "country_code": "OM",
@@ -21517,33 +22002,27 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 0.812,
+        "aspect": 0.76,
         "colors": [
           {
-            "hex": "#ECB902",
-            "name": "GoldenRod",
-            "share": 0.12
-          },
-          {
-            "hex": "#FF0000",
-            "name": "Red",
-            "share": 0.05
-          },
-          {
-            "hex": "#808000",
-            "name": "Olive",
-            "share": 0.03
-          },
-          {
-            "hex": "#000000",
-            "name": "Black",
-            "share": 0.44,
-            "neutral": true
+            "hex": "#E3C376",
+            "name": "DarkKhaki",
+            "share": 0.36
           },
           {
             "hex": "#37ABC8",
             "name": "SkyBlue",
-            "share": 0.66
+            "share": 0.29
+          },
+          {
+            "hex": "#8B6D2C",
+            "name": "Peru",
+            "share": 0.12
+          },
+          {
+            "hex": "#D3A034",
+            "name": "GoldenRod",
+            "share": 0.06
           }
         ],
         "light": false,
@@ -21557,6 +22036,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Royal Australian Air Force",
+      "icao": "ASY",
+      "icao_alt": [],
       "status": "active",
       "country": "Australia",
       "country_code": "AU",
@@ -21582,17 +22063,22 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 6.254,
         "colors": [
+          {
+            "hex": "#002858",
+            "name": "DarkSlateBlue",
+            "share": 0.59
+          },
+          {
+            "hex": "#C91235",
+            "name": "Crimson",
+            "share": 0.31
+          },
           {
             "hex": "#012169",
             "name": "MidnightBlue",
             "share": 0.55
-          },
-          {
-            "hex": "#C8102E",
-            "name": "Crimson",
-            "share": 0.08
           }
         ],
         "light": false,
@@ -21696,12 +22182,28 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 1.064,
         "colors": [
+          {
+            "hex": "#FDC333",
+            "name": "GoldenRod",
+            "share": 0.19
+          },
+          {
+            "hex": "#4968AB",
+            "name": "SteelBlue",
+            "share": 0.15
+          },
           {
             "hex": "#CE1126",
             "name": "Crimson",
-            "share": 0.47
+            "share": 0.05
+          },
+          {
+            "hex": "#000000",
+            "name": "Black",
+            "share": 0.53,
+            "neutral": true
           }
         ],
         "light": false,
@@ -21844,17 +22346,32 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 1.034,
         "colors": [
+          {
+            "hex": "#F1C600",
+            "name": "Gold",
+            "share": 0.46
+          },
+          {
+            "hex": "#7AAFD4",
+            "name": "LightSkyBlue",
+            "share": 0.16
+          },
+          {
+            "hex": "#010100",
+            "name": "Black",
+            "share": 0.12
+          },
+          {
+            "hex": "#DB9C28",
+            "name": "GoldenRod",
+            "share": 0.09
+          },
           {
             "hex": "#012169",
             "name": "MidnightBlue",
             "share": 0.55
-          },
-          {
-            "hex": "#DA291C",
-            "name": "Tomato",
-            "share": 0.15
           }
         ],
         "light": false,
@@ -21868,6 +22385,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Royal Danish Air Force",
+      "icao": "DAF",
+      "icao_alt": [],
       "status": "active",
       "country": "Denmark",
       "country_code": "DK",
@@ -21893,8 +22412,28 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 2.759,
         "colors": [
+          {
+            "hex": "#CAA632",
+            "name": "GoldenRod",
+            "share": 0.36
+          },
+          {
+            "hex": "#EBD27C",
+            "name": "Khaki",
+            "share": 0.18
+          },
+          {
+            "hex": "#937544",
+            "name": "Tan",
+            "share": 0.07
+          },
+          {
+            "hex": "#502D16",
+            "name": "SaddleBrown",
+            "share": 0.06
+          },
           {
             "hex": "#D00C33",
             "name": "Crimson",
@@ -21966,6 +22505,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Royal Malaysian Air Force",
+      "icao": "RMF",
+      "icao_alt": [],
       "status": "active",
       "country": "Malaysia",
       "country_code": "MY",
@@ -21991,22 +22532,33 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.962,
         "colors": [
           {
-            "hex": "#3296FF",
-            "name": "DodgerBlue",
-            "share": 0.51
+            "hex": "#FFEC00",
+            "name": "Yellow",
+            "share": 0.23
           },
           {
-            "hex": "#001432",
+            "hex": "#009EE0",
+            "name": "DeepSkyBlue",
+            "share": 0.23
+          },
+          {
+            "hex": "#00348A",
+            "name": "DarkSlateBlue",
+            "share": 0.21
+          },
+          {
+            "hex": "#E2141F",
+            "name": "Crimson",
+            "share": 0.04
+          },
+          {
+            "hex": "#161413",
             "name": "Black",
-            "share": 0.32
-          },
-          {
-            "hex": "#FAD214",
-            "name": "Gold",
-            "share": 0.16
+            "share": 0.15,
+            "neutral": true
           }
         ],
         "light": false,
@@ -22036,7 +22588,7 @@
         "symbol": {
           "png": "logos/symbol/royal-malaysian-navy-aviation.png",
           "svg": "logos/symbol/royal-malaysian-navy-aviation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -22094,22 +22646,32 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.003,
+        "aspect": 0.704,
         "colors": [
           {
-            "hex": "#C1272D",
+            "hex": "#B20A1A",
             "name": "FireBrick",
-            "share": 0.62
+            "share": 0.38
+          },
+          {
+            "hex": "#C6B014",
+            "name": "GoldenRod",
+            "share": 0.24
+          },
+          {
+            "hex": "#E4DDBC",
+            "name": "BlanchedAlmond",
+            "share": 0.11
+          },
+          {
+            "hex": "#F8D911",
+            "name": "Gold",
+            "share": 0.08
           },
           {
             "hex": "#006233",
             "name": "SeaGreen",
             "share": 0.22
-          },
-          {
-            "hex": "#FDB913",
-            "name": "Orange",
-            "share": 0.11
           }
         ],
         "light": false,
@@ -22148,41 +22710,39 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 0.741,
+        "aspect": 0.75,
         "colors": [
           {
-            "hex": "#008400",
+            "hex": "#008500",
             "name": "Green",
-            "share": 0.15
+            "share": 0.18
           },
           {
-            "hex": "#E1C605",
+            "hex": "#DBC204",
             "name": "Gold",
-            "share": 0.07
+            "share": 0.13
           },
           {
-            "hex": "#C1AA13",
-            "name": "GoldenRod",
-            "share": 0.05
-          },
-          {
-            "hex": "#6A6868",
+            "hex": "#6C6A69",
             "name": "DimGray",
-            "share": 0.46,
+            "share": 0.52,
             "neutral": true
           },
           {
             "hex": "#C1272D",
             "name": "FireBrick",
             "share": 0.5
+          },
+          {
+            "hex": "#806600",
+            "name": "Olive",
+            "share": 0.45
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -22190,6 +22750,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Royal Netherlands Air Force",
+      "icao": "NAF",
+      "icao_alt": [],
       "status": "active",
       "country": "Netherlands",
       "country_code": "NL",
@@ -22215,8 +22777,13 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 2.418,
         "colors": [
+          {
+            "hex": "#E17000",
+            "name": "Chocolate",
+            "share": 0.84
+          },
           {
             "hex": "#21468B",
             "name": "DarkSlateBlue",
@@ -22244,6 +22811,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Royal New Zealand Air Force",
+      "icao": "KIW",
+      "icao_alt": [],
       "status": "active",
       "country": "New Zealand",
       "country_code": "NZ",
@@ -22269,17 +22838,17 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 4.261,
         "colors": [
           {
-            "hex": "#012169",
-            "name": "MidnightBlue",
-            "share": 0.55
+            "hex": "#00295B",
+            "name": "DarkSlateBlue",
+            "share": 0.84
           },
           {
-            "hex": "#C8102E",
-            "name": "Crimson",
-            "share": 0.11
+            "hex": "#B72233",
+            "name": "FireBrick",
+            "share": 0.04
           }
         ],
         "light": false,
@@ -22293,6 +22862,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Royal Norwegian Air Force",
+      "icao": "NOW",
+      "icao_alt": [],
       "status": "active",
       "country": "Norway",
       "country_code": "NO",
@@ -22318,17 +22889,32 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.686,
         "colors": [
+          {
+            "hex": "#196FC1",
+            "name": "CornflowerBlue",
+            "share": 0.28
+          },
+          {
+            "hex": "#5D9DB4",
+            "name": "CadetBlue",
+            "share": 0.17
+          },
+          {
+            "hex": "#FCD405",
+            "name": "Gold",
+            "share": 0.1
+          },
+          {
+            "hex": "#EE263A",
+            "name": "Crimson",
+            "share": 0.05
+          },
           {
             "hex": "#002868",
             "name": "DarkSlateBlue",
             "share": 0.51
-          },
-          {
-            "hex": "#D40000",
-            "name": "Red",
-            "share": 0.09
           }
         ],
         "light": false,
@@ -22342,6 +22928,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Royal Saudi Air Force",
+      "icao": "RSF",
+      "icao_alt": [],
       "status": "active",
       "country": "Saudi Arabia",
       "country_code": "SA",
@@ -22367,8 +22955,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 1.132,
         "colors": [
+          {
+            "hex": "#95D5F7",
+            "name": "SkyBlue",
+            "share": 0.46
+          },
+          {
+            "hex": "#037533",
+            "name": "SeaGreen",
+            "share": 0.2
+          },
           {
             "hex": "#00562A",
             "name": "SeaGreen",
@@ -22411,35 +23009,34 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 0.978,
+        "aspect": 0.979,
         "colors": [
           {
-            "hex": "#046634",
+            "hex": "#006434",
             "name": "SeaGreen",
-            "share": 0.12
+            "share": 0.17
           },
           {
-            "hex": "#569977",
-            "name": "SeaGreen",
-            "share": 0.05
-          },
-          {
-            "hex": "#846C35",
+            "hex": "#876D31",
             "name": "DarkOliveGreen",
-            "share": 0.03
+            "share": 0.04
           },
           {
-            "hex": "#84B29A",
-            "name": "DarkSeaGreen",
+            "hex": "#F3A900",
+            "name": "Orange",
             "share": 0.02
+          },
+          {
+            "hex": "#111112",
+            "name": "Black",
+            "share": 0.06,
+            "neutral": true
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -22463,7 +23060,7 @@
         "symbol": {
           "png": "logos/symbol/royal-saudi-naval-aviation.png",
           "svg": "logos/symbol/royal-saudi-naval-aviation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -22477,7 +23074,7 @@
           {
             "hex": "#00562A",
             "name": "SeaGreen",
-            "share": 0.49
+            "share": 0.5
           },
           {
             "hex": "#0A51A1",
@@ -22488,9 +23085,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -22523,16 +23118,31 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 1.277,
         "colors": [
+          {
+            "hex": "#FBD53C",
+            "name": "Gold",
+            "share": 0.58
+          },
+          {
+            "hex": "#935400",
+            "name": "SaddleBrown",
+            "share": 0.21
+          },
+          {
+            "hex": "#FEE16C",
+            "name": "Khaki",
+            "share": 0.09
+          },
+          {
+            "hex": "#AC730C",
+            "name": "DarkGoldenRod",
+            "share": 0.05
+          },
           {
             "hex": "#002649",
             "name": "Black",
-            "share": 0.33
-          },
-          {
-            "hex": "#CE1126",
-            "name": "Crimson",
             "share": 0.33
           }
         ],
@@ -22563,7 +23173,7 @@
         "symbol": {
           "png": "logos/symbol/royal-thai-army-aviation-center.png",
           "svg": "logos/symbol/royal-thai-army-aviation-center.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -22657,7 +23267,7 @@
         "symbol": {
           "png": "logos/symbol/ruag-holding.png",
           "svg": "logos/symbol/ruag-holding.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -22666,17 +23276,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.199,
+        "aspect": 3.771,
         "colors": [
-          {
-            "hex": "#6C2184",
-            "name": "RebeccaPurple",
-            "share": 0.59
-          },
           {
             "hex": "#02ADE0",
             "name": "DeepSkyBlue",
-            "share": 0.41
+            "share": 1
           }
         ],
         "light": false,
@@ -22690,6 +23295,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Russian Air Force",
+      "icao": "RFF",
+      "icao_alt": [],
       "status": "active",
       "country": "Russia",
       "country_code": "RU",
@@ -23001,36 +23608,24 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.801,
+        "aspect": 2.782,
         "colors": [
           {
-            "hex": "#BDD602",
+            "hex": "#BED700",
             "name": "YellowGreen",
-            "share": 0.5
+            "share": 0.52
           },
           {
-            "hex": "#7A7A7C",
-            "name": "Gray",
-            "share": 0.34,
+            "hex": "#707072",
+            "name": "DimGray",
+            "share": 0.3,
             "neutral": true
-          },
-          {
-            "hex": "#D6E66C",
-            "name": "Khaki",
-            "share": 0.04
-          },
-          {
-            "hex": "#EEF4BF",
-            "name": "LemonChiffon",
-            "share": 0.03
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -23038,6 +23633,10 @@
       "category": "manufacturer",
       "subcategory": "aircraft",
       "name": "Saab Group",
+      "icao": "SCT",
+      "icao_alt": [
+        "TGT"
+      ],
       "status": "active",
       "country": "Sweden",
       "country_code": "SE",
@@ -23054,7 +23653,7 @@
         "symbol": {
           "png": "logos/symbol/saab-group.png",
           "svg": "logos/symbol/saab-group.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -23063,12 +23662,19 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.444,
+        "aspect": 3.178,
         "colors": [
           {
-            "hex": "#0D254D",
-            "name": "DarkSlateBlue",
-            "share": 1
+            "hex": "#34322E",
+            "name": "DarkSlateGray",
+            "share": 0.88,
+            "neutral": true
+          },
+          {
+            "hex": "#CDCDCD",
+            "name": "LightGray",
+            "share": 0.25,
+            "neutral": true
           }
         ],
         "light": false,
@@ -23107,12 +23713,13 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.008,
+        "aspect": 4.453,
         "colors": [
           {
-            "hex": "#E50000",
-            "name": "Red",
-            "share": 1
+            "hex": "#060606",
+            "name": "Black",
+            "share": 1,
+            "neutral": true
           }
         ],
         "light": false,
@@ -23210,8 +23817,28 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.998,
         "colors": [
+          {
+            "hex": "#D40000",
+            "name": "Red",
+            "share": 0.59
+          },
+          {
+            "hex": "#FFDD55",
+            "name": "Gold",
+            "share": 0.12
+          },
+          {
+            "hex": "#FFCC00",
+            "name": "Gold",
+            "share": 0.09
+          },
+          {
+            "hex": "#00209F",
+            "name": "DarkBlue",
+            "share": 0.03
+          },
           {
             "hex": "#0047AB",
             "name": "DarkSlateBlue",
@@ -23245,7 +23872,7 @@
         "symbol": {
           "png": "logos/symbol/saudi-space-commission.png",
           "svg": "logos/symbol/saudi-space-commission.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -23349,22 +23976,32 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.5,
+        "aspect": 1.158,
         "colors": [
+          {
+            "hex": "#539DCE",
+            "name": "SteelBlue",
+            "share": 0.5
+          },
+          {
+            "hex": "#CCB354",
+            "name": "DarkKhaki",
+            "share": 0.17
+          },
+          {
+            "hex": "#D4AA00",
+            "name": "GoldenRod",
+            "share": 0.1
+          },
+          {
+            "hex": "#806600",
+            "name": "Olive",
+            "share": 0.09
+          },
           {
             "hex": "#FDEF42",
             "name": "Gold",
             "share": 0.42
-          },
-          {
-            "hex": "#E31B23",
-            "name": "Crimson",
-            "share": 0.41
-          },
-          {
-            "hex": "#00853F",
-            "name": "SeaGreen",
-            "share": 0.17
           }
         ],
         "light": false,
@@ -23378,6 +24015,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Serbian Air Force and Air Defence",
+      "icao": "SRB",
+      "icao_alt": [],
       "status": "active",
       "country": "Serbia",
       "country_code": "RS",
@@ -23403,8 +24042,23 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 1.355,
         "colors": [
+          {
+            "hex": "#5299BE",
+            "name": "SteelBlue",
+            "share": 0.3
+          },
+          {
+            "hex": "#FFD42A",
+            "name": "Gold",
+            "share": 0.16
+          },
+          {
+            "hex": "#9C0000",
+            "name": "DarkRed",
+            "share": 0.04
+          },
           {
             "hex": "#0C4076",
             "name": "DarkSlateBlue",
@@ -23443,7 +24097,7 @@
         "symbol": {
           "png": "logos/symbol/seychelles-people-s-defence-force-air-wing.png",
           "svg": "logos/symbol/seychelles-people-s-defence-force-air-wing.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -23596,7 +24250,7 @@
         "symbol": {
           "png": "logos/symbol/sierra-leone-defence-force-air-force.png",
           "svg": "logos/symbol/sierra-leone-defence-force-air-force.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -23689,7 +24343,7 @@
         "symbol": {
           "png": "logos/symbol/sikorsky.png",
           "svg": "logos/symbol/sikorsky.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -23698,7 +24352,7 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.583,
+        "aspect": 3.836,
         "colors": [
           {
             "hex": "#003478",
@@ -23861,6 +24515,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Slovak Air Force",
+      "icao": "SQF",
+      "icao_alt": [],
       "status": "active",
       "country": "Slovakia",
       "country_code": "SK",
@@ -23886,8 +24542,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 0.8,
+        "aspect": 0.983,
         "colors": [
+          {
+            "hex": "#DECD87",
+            "name": "DarkKhaki",
+            "share": 0.48
+          },
+          {
+            "hex": "#C6AA36",
+            "name": "GoldenRod",
+            "share": 0.46
+          },
           {
             "hex": "#ED1C24",
             "name": "Red",
@@ -23935,17 +24601,28 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 3,
         "colors": [
           {
-            "hex": "#005DA4",
-            "name": "SteelBlue",
-            "share": 0.32
+            "hex": "#FFDE00",
+            "name": "Gold",
+            "share": 0.19
           },
           {
-            "hex": "#ED1C24",
-            "name": "Red",
-            "share": 0.11
+            "hex": "#005EA3",
+            "name": "SteelBlue",
+            "share": 0.19
+          },
+          {
+            "hex": "#ED1F26",
+            "name": "Crimson",
+            "share": 0.13
+          },
+          {
+            "hex": "#231F20",
+            "name": "Black",
+            "share": 0.24,
+            "neutral": true
           }
         ],
         "light": false,
@@ -24122,12 +24799,27 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.623,
         "colors": [
           {
             "hex": "#4189DD",
             "name": "CornflowerBlue",
-            "share": 0.64
+            "share": 0.61
+          },
+          {
+            "hex": "#FFC33D",
+            "name": "GoldenRod",
+            "share": 0.16
+          },
+          {
+            "hex": "#FFB000",
+            "name": "Orange",
+            "share": 0.08
+          },
+          {
+            "hex": "#EE3538",
+            "name": "Crimson",
+            "share": 0.06
           }
         ],
         "light": false,
@@ -24169,9 +24861,9 @@
         "aspect": 1,
         "colors": [
           {
-            "hex": "#17181D",
+            "hex": "#090909",
             "name": "Black",
-            "share": 1,
+            "share": 0.5,
             "neutral": true
           }
         ],
@@ -24186,6 +24878,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "South African Air Force",
+      "icao": "LMG",
+      "icao_alt": [],
       "status": "active",
       "country": "South Africa",
       "country_code": "ZA",
@@ -24211,17 +24905,32 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 2.228,
         "colors": [
+          {
+            "hex": "#E7B800",
+            "name": "GoldenRod",
+            "share": 0.51
+          },
+          {
+            "hex": "#000000",
+            "name": "Black",
+            "share": 0.32
+          },
+          {
+            "hex": "#9C7C00",
+            "name": "DarkGoldenRod",
+            "share": 0.06
+          },
+          {
+            "hex": "#4B3C00",
+            "name": "DarkOliveGreen",
+            "share": 0.05
+          },
           {
             "hex": "#26416C",
             "name": "DarkSlateBlue",
             "share": 0.78
-          },
-          {
-            "hex": "#F0C14F",
-            "name": "GoldenRod",
-            "share": 0.05
           }
         ],
         "light": false,
@@ -24251,7 +24960,7 @@
         "symbol": {
           "png": "logos/symbol/south-sudan-air-force.png",
           "svg": "logos/symbol/south-sudan-air-force.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -24311,7 +25020,7 @@
         "symbol": {
           "png": "logos/symbol/sozvezdie.png",
           "svg": "logos/symbol/sozvezdie.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -24369,25 +25078,23 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 0.574,
+        "aspect": 2.382,
         "colors": [
           {
-            "hex": "#231A15",
+            "hex": "#221B17",
             "name": "Black",
             "share": 0.65
           },
           {
-            "hex": "#0054A5",
+            "hex": "#0050A0",
             "name": "DarkSlateBlue",
-            "share": 0.33
+            "share": 0.35
           }
         ],
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "plate_removed"
-        ]
+        "flags": []
       }
     },
     {
@@ -24411,7 +25118,7 @@
         "symbol": {
           "png": "logos/symbol/spacex.png",
           "svg": "logos/symbol/spacex.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -24510,8 +25217,13 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 11.039,
         "colors": [
+          {
+            "hex": "#132C53",
+            "name": "DarkSlateBlue",
+            "share": 1
+          },
           {
             "hex": "#C60B1E",
             "name": "FireBrick",
@@ -24534,6 +25246,8 @@
       "category": "airforce",
       "subcategory": "army",
       "name": "Spanish Army Airmobile Force",
+      "icao": "ETF",
+      "icao_alt": [],
       "status": "active",
       "country": "Spain",
       "country_code": "ES",
@@ -24737,27 +25451,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.117,
+        "aspect": 2.947,
         "colors": [
           {
-            "hex": "#FFCD00",
-            "name": "Gold",
-            "share": 0.75
-          },
-          {
-            "hex": "#211815",
-            "name": "Black",
-            "share": 0.06
-          },
-          {
-            "hex": "#AF1220",
-            "name": "FireBrick",
-            "share": 0.04
-          },
-          {
-            "hex": "#164193",
-            "name": "DarkSlateBlue",
-            "share": 0.04
+            "hex": "#109ED9",
+            "name": "DeepSkyBlue",
+            "share": 1
           }
         ],
         "light": false,
@@ -24787,7 +25486,7 @@
         "symbol": {
           "png": "logos/symbol/spectrum-aeronautical.png",
           "svg": "logos/symbol/spectrum-aeronautical.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -24884,27 +25583,32 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 1.057,
         "colors": [
+          {
+            "hex": "#253179",
+            "name": "DarkSlateBlue",
+            "share": 0.32
+          },
+          {
+            "hex": "#FDC300",
+            "name": "Gold",
+            "share": 0.2
+          },
+          {
+            "hex": "#000000",
+            "name": "Black",
+            "share": 0.2
+          },
+          {
+            "hex": "#AFDEF9",
+            "name": "LightBlue",
+            "share": 0.11
+          },
           {
             "hex": "#8D153A",
             "name": "Brown",
             "share": 0.65
-          },
-          {
-            "hex": "#00534E",
-            "name": "DarkSlateGray",
-            "share": 0.18
-          },
-          {
-            "hex": "#EB7400",
-            "name": "DarkOrange",
-            "share": 0.1
-          },
-          {
-            "hex": "#FFBE29",
-            "name": "GoldenRod",
-            "share": 0.06
           }
         ],
         "light": false,
@@ -24943,18 +25647,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.84,
+        "aspect": 5.832,
         "colors": [
           {
             "hex": "#000000",
             "name": "Black",
-            "share": 0.58,
+            "share": 0.49,
             "neutral": true
           },
           {
             "hex": "#92959B",
             "name": "DarkGray",
-            "share": 0.14,
+            "share": 0.17,
             "neutral": true
           },
           {
@@ -25099,10 +25803,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.225,
+        "aspect": 4.217,
         "colors": [
           {
-            "hex": "#111318",
+            "hex": "#050505",
             "name": "Black",
             "share": 1,
             "neutral": true
@@ -25135,7 +25839,7 @@
         "symbol": {
           "png": "logos/symbol/stratolaunch-systems.png",
           "svg": "logos/symbol/stratolaunch-systems.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -25144,7 +25848,7 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 11.72,
+        "aspect": 11.721,
         "colors": [
           {
             "hex": "#000000",
@@ -25332,17 +26036,17 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.973,
+        "aspect": 2.562,
         "colors": [
           {
             "hex": "#2154AC",
             "name": "DarkSlateBlue",
-            "share": 0.65
+            "share": 0.62
           },
           {
             "hex": "#78CA33",
             "name": "YellowGreen",
-            "share": 0.35
+            "share": 0.38
           }
         ],
         "light": false,
@@ -25372,7 +26076,7 @@
         "symbol": {
           "png": "logos/symbol/suriname-air-force.png",
           "svg": "logos/symbol/suriname-air-force.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -25426,7 +26130,7 @@
         "symbol": {
           "png": "logos/symbol/surrey-satellite-technology.png",
           "svg": "logos/symbol/surrey-satellite-technology.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -25448,6 +26152,11 @@
             "name": "LightGray",
             "share": 0.16,
             "neutral": true
+          },
+          {
+            "hex": "#EA9E00",
+            "name": "Orange",
+            "share": 1
           }
         ],
         "light": false,
@@ -25486,8 +26195,18 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.572,
         "colors": [
+          {
+            "hex": "#003D8F",
+            "name": "DarkSlateBlue",
+            "share": 0.56
+          },
+          {
+            "hex": "#FFCD50",
+            "name": "GoldenRod",
+            "share": 0.21
+          },
           {
             "hex": "#005293",
             "name": "DarkSlateBlue",
@@ -25619,6 +26338,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Swiss Air Force",
+      "icao": "SUI",
+      "icao_alt": [],
       "status": "active",
       "country": null,
       "country_code": null,
@@ -25644,8 +26365,29 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.724,
         "colors": [
+          {
+            "hex": "#2A089D",
+            "name": "DarkBlue",
+            "share": 0.49
+          },
+          {
+            "hex": "#4C69CF",
+            "name": "RoyalBlue",
+            "share": 0.14
+          },
+          {
+            "hex": "#E2E72A",
+            "name": "Yellow",
+            "share": 0.11
+          },
+          {
+            "hex": "#0F0E0C",
+            "name": "Black",
+            "share": 0.19,
+            "neutral": true
+          },
           {
             "hex": "#D52B1E",
             "name": "FireBrick",
@@ -25832,27 +26574,27 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.984,
         "colors": [
           {
-            "hex": "#05804B",
-            "name": "SeaGreen",
-            "share": 0.29
+            "hex": "#658DC1",
+            "name": "SteelBlue",
+            "share": 0.33
           },
           {
-            "hex": "#00A3DD",
-            "name": "DeepSkyBlue",
-            "share": 0.23
+            "hex": "#022D1A",
+            "name": "DarkSlateGray",
+            "share": 0.17
           },
           {
-            "hex": "#FFD42A",
-            "name": "Gold",
-            "share": 0.16
+            "hex": "#FECE49",
+            "name": "GoldenRod",
+            "share": 0.13
           },
           {
-            "hex": "#000000",
+            "hex": "#010000",
             "name": "Black",
-            "share": 0.24,
+            "share": 0.1,
             "neutral": true
           },
           {
@@ -25888,7 +26630,7 @@
         "symbol": {
           "png": "logos/symbol/tbilisi-aircraft-manufacturing.png",
           "svg": "logos/symbol/tbilisi-aircraft-manufacturing.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -25897,7 +26639,7 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.217,
+        "aspect": 1.496,
         "colors": [
           {
             "hex": "#000080",
@@ -25986,12 +26728,17 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.06,
+        "aspect": 6.083,
         "colors": [
           {
-            "hex": "#04232B",
-            "name": "Black",
-            "share": 1
+            "hex": "#003D79",
+            "name": "DarkSlateBlue",
+            "share": 0.94
+          },
+          {
+            "hex": "#E3000F",
+            "name": "Red",
+            "share": 0.05
           }
         ],
         "light": false,
@@ -26030,7 +26777,7 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.749,
+        "aspect": 5.256,
         "colors": [
           {
             "hex": "#111218",
@@ -26297,7 +27044,7 @@
         "symbol": {
           "png": "logos/symbol/togolese-air-force.png",
           "svg": "logos/symbol/togolese-air-force.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -26351,7 +27098,7 @@
         "symbol": {
           "png": "logos/symbol/tongan-air-wing.png",
           "svg": "logos/symbol/tongan-air-wing.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -26587,6 +27334,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Tunisian Air Force",
+      "icao": "TUN",
+      "icao_alt": [],
       "status": "active",
       "country": "Tunisia",
       "country_code": "TN",
@@ -26735,6 +27484,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "Turkish Air Force",
+      "icao": "HVK",
+      "icao_alt": [],
       "status": "active",
       "country": "Türkiye",
       "country_code": "TR",
@@ -26811,7 +27562,7 @@
         "symbol": {
           "png": "logos/symbol/turkish-space-agency.png",
           "svg": "logos/symbol/turkish-space-agency.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -26826,6 +27577,11 @@
             "hex": "#E1251B",
             "name": "OrangeRed",
             "share": 0.9
+          },
+          {
+            "hex": "#1C1C22",
+            "name": "Black",
+            "share": 0.1
           }
         ],
         "light": false,
@@ -26904,7 +27660,7 @@
         "symbol": {
           "png": "logos/symbol/u-fly-alliance.png",
           "svg": "logos/symbol/u-fly-alliance.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -26913,17 +27669,17 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 0.732,
+        "aspect": 1.796,
         "colors": [
           {
             "hex": "#702C91",
             "name": "RebeccaPurple",
-            "share": 0.9
+            "share": 0.87
           },
           {
             "hex": "#ED1C24",
             "name": "Red",
-            "share": 0.1
+            "share": 0.13
           }
         ],
         "light": false,
@@ -27175,7 +27931,7 @@
         "symbol": {
           "png": "logos/symbol/united-aircraft-corporation.png",
           "svg": "logos/symbol/united-aircraft-corporation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -27184,18 +27940,17 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.572,
+        "aspect": 5.288,
         "colors": [
           {
-            "hex": "#143D8D",
+            "hex": "#1A2B68",
             "name": "DarkSlateBlue",
-            "share": 0.38
+            "share": 0.83
           },
           {
-            "hex": "#6A747C",
-            "name": "SlateGray",
-            "share": 0.59,
-            "neutral": true
+            "hex": "#2F52A0",
+            "name": "DarkSlateBlue",
+            "share": 0.17
           }
         ],
         "light": false,
@@ -27253,6 +28008,8 @@
       "category": "airforce",
       "subcategory": "air",
       "name": "United Arab Emirates Air Force",
+      "icao": "UAF",
+      "icao_alt": [],
       "status": "active",
       "country": "United Arab Emirates",
       "country_code": "AE",
@@ -27278,12 +28035,27 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 0.826,
         "colors": [
           {
-            "hex": "#00843D",
+            "hex": "#008ED0",
+            "name": "SteelBlue",
+            "share": 0.44
+          },
+          {
+            "hex": "#00803C",
             "name": "SeaGreen",
-            "share": 0.51
+            "share": 0.23
+          },
+          {
+            "hex": "#97D8E9",
+            "name": "LightBlue",
+            "share": 0.14
+          },
+          {
+            "hex": "#F9E8C5",
+            "name": "BlanchedAlmond",
+            "share": 0.05
           },
           {
             "hex": "#C8102E",
@@ -27386,28 +28158,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.228,
+        "aspect": 2.813,
         "colors": [
           {
-            "hex": "#254893",
+            "hex": "#152D5E",
             "name": "DarkSlateBlue",
-            "share": 0.5
-          },
-          {
-            "hex": "#5B90D3",
-            "name": "SteelBlue",
-            "share": 0.21
-          },
-          {
-            "hex": "#FBC018",
-            "name": "Gold",
-            "share": 0.05
-          },
-          {
-            "hex": "#11100E",
-            "name": "Black",
-            "share": 0.24,
-            "neutral": true
+            "share": 1
           }
         ],
         "light": false,
@@ -27491,8 +28247,13 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.862,
+        "aspect": 1.283,
         "colors": [
+          {
+            "hex": "#00529B",
+            "name": "DarkSlateBlue",
+            "share": 1
+          },
           {
             "hex": "#1A1E3B",
             "name": "Black",
@@ -27540,27 +28301,33 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 6.1,
+        "aspect": 1.04,
         "colors": [
           {
-            "hex": "#9D1516",
+            "hex": "#B7132C",
             "name": "FireBrick",
-            "share": 0.71
+            "share": 0.25
           },
           {
-            "hex": "#9C763D",
-            "name": "Peru",
-            "share": 0.12
+            "hex": "#F7D117",
+            "name": "Gold",
+            "share": 0.16
           },
           {
-            "hex": "#D2B379",
-            "name": "BurlyWood",
-            "share": 0.08
+            "hex": "#020202",
+            "name": "Black",
+            "share": 0.5,
+            "neutral": true
           },
           {
             "hex": "#1A1E3B",
             "name": "Black",
             "share": 0.61
+          },
+          {
+            "hex": "#8F1700",
+            "name": "DarkRed",
+            "share": 0.06
           }
         ],
         "light": false,
@@ -27654,12 +28421,27 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1,
+        "aspect": 2.816,
         "colors": [
+          {
+            "hex": "#B9910A",
+            "name": "DarkGoldenRod",
+            "share": 0.49
+          },
+          {
+            "hex": "#F6D25A",
+            "name": "GoldenRod",
+            "share": 0.19
+          },
+          {
+            "hex": "#517A5D",
+            "name": "DarkOliveGreen",
+            "share": 0.06
+          },
           {
             "hex": "#CE1021",
             "name": "Crimson",
-            "share": 0.41
+            "share": 0.06
           },
           {
             "hex": "#003984",
@@ -27671,72 +28453,6 @@
         "symbol_light": false,
         "background": null,
         "flags": []
-      }
-    },
-    {
-      "slug": "uruguayan-naval-aviation",
-      "category": "airforce",
-      "subcategory": "naval",
-      "name": "Uruguayan Naval Aviation",
-      "status": "active",
-      "country": "Uruguay",
-      "country_code": "UY",
-      "founded": 1951,
-      "ceased": null,
-      "website": null,
-      "wikipedia": "https://en.wikipedia.org/wiki/National_Navy_of_Uruguay",
-      "wikidata": "Q169025",
-      "logo": {
-        "full": {
-          "png": "logos/full/uruguayan-naval-aviation.png",
-          "svg": "logos/full/uruguayan-naval-aviation.svg"
-        },
-        "symbol": {
-          "png": "logos/symbol/uruguayan-naval-aviation.png",
-          "svg": "logos/symbol/uruguayan-naval-aviation.svg",
-          "kind": "icon"
-        },
-        "tail": null,
-        "thumb": {
-          "full": "logos/thumb/uruguayan-naval-aviation.webp",
-          "symbol": "logos/thumb/uruguayan-naval-aviation-symbol.webp",
-          "tail": null
-        },
-        "vector": true,
-        "aspect": 0.937,
-        "colors": [
-          {
-            "hex": "#5D512D",
-            "name": "DarkOliveGreen",
-            "share": 0.28
-          },
-          {
-            "hex": "#2A459B",
-            "name": "DarkSlateBlue",
-            "share": 0.13
-          },
-          {
-            "hex": "#353827",
-            "name": "DarkSlateGray",
-            "share": 0.03
-          },
-          {
-            "hex": "#344670",
-            "name": "SteelBlue",
-            "share": 0.03
-          },
-          {
-            "hex": "#0038A8",
-            "name": "SlateBlue",
-            "share": 0.78
-          }
-        ],
-        "light": false,
-        "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
       }
     },
     {
@@ -27794,56 +28510,6 @@
       }
     },
     {
-      "slug": "valtion-lentokonetehdas",
-      "category": "manufacturer",
-      "subcategory": "aircraft",
-      "name": "Valtion lentokonetehdas",
-      "status": "defunct",
-      "country": "Finland",
-      "country_code": "FI",
-      "founded": 1921,
-      "ceased": 1951,
-      "website": null,
-      "wikipedia": null,
-      "wikidata": "Q1512172",
-      "logo": {
-        "full": {
-          "png": "logos/full/valtion-lentokonetehdas.png",
-          "svg": "logos/full/valtion-lentokonetehdas.svg"
-        },
-        "symbol": {
-          "png": "logos/symbol/valtion-lentokonetehdas.png",
-          "svg": "logos/symbol/valtion-lentokonetehdas.svg",
-          "kind": "logo"
-        },
-        "tail": null,
-        "thumb": {
-          "full": "logos/thumb/valtion-lentokonetehdas.webp",
-          "symbol": "logos/thumb/valtion-lentokonetehdas-symbol.webp",
-          "tail": null
-        },
-        "vector": true,
-        "aspect": 1,
-        "colors": [
-          {
-            "hex": "#377BAB",
-            "name": "SteelBlue",
-            "share": 0.49
-          },
-          {
-            "hex": "#000000",
-            "name": "Black",
-            "share": 0.38,
-            "neutral": true
-          }
-        ],
-        "light": false,
-        "symbol_light": false,
-        "background": null,
-        "flags": []
-      }
-    },
-    {
       "slug": "value-alliance",
       "category": "alliance",
       "subcategory": null,
@@ -27864,7 +28530,7 @@
         "symbol": {
           "png": "logos/symbol/value-alliance.png",
           "svg": "logos/symbol/value-alliance.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -27873,7 +28539,7 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.035,
+        "aspect": 1.679,
         "colors": [
           {
             "hex": "#8B8A8B",
@@ -27918,17 +28584,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.891,
+        "aspect": 3.65,
         "colors": [
           {
-            "hex": "#373A4C",
-            "name": "DarkSlateGray",
-            "share": 0.63
-          },
-          {
-            "hex": "#3B7EC8",
-            "name": "CornflowerBlue",
-            "share": 0.37
+            "hex": "#18274F",
+            "name": "DarkSlateBlue",
+            "share": 1
           }
         ],
         "light": false,
@@ -27958,7 +28619,7 @@
         "symbol": {
           "png": "logos/symbol/vector-space-systems.png",
           "svg": "logos/symbol/vector-space-systems.svg",
-          "kind": "icon"
+          "kind": "logo"
         },
         "tail": null,
         "thumb": {
@@ -27967,12 +28628,22 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 6.113,
+        "aspect": 5.85,
         "colors": [
           {
-            "hex": "#D56525",
+            "hex": "#C56B2B",
             "name": "Chocolate",
-            "share": 1
+            "share": 0.44
+          },
+          {
+            "hex": "#AA552D",
+            "name": "Sienna",
+            "share": 0.28
+          },
+          {
+            "hex": "#E18D64",
+            "name": "DarkSalmon",
+            "share": 0.28
           }
         ],
         "light": false,
@@ -28011,17 +28682,27 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.997,
+        "aspect": 0.862,
         "colors": [
-          {
-            "hex": "#FFCC00",
-            "name": "Gold",
-            "share": 0.48
-          },
           {
             "hex": "#00247D",
             "name": "MidnightBlue",
-            "share": 0.33
+            "share": 0.26
+          },
+          {
+            "hex": "#095EA5",
+            "name": "SteelBlue",
+            "share": 0.22
+          },
+          {
+            "hex": "#FFCC00",
+            "name": "Gold",
+            "share": 0.12
+          },
+          {
+            "hex": "#66571D",
+            "name": "DarkOliveGreen",
+            "share": 0.11
           },
           {
             "hex": "#CF142B",
@@ -28120,7 +28801,7 @@
         "symbol": {
           "png": "logos/symbol/viasat.png",
           "svg": "logos/symbol/viasat.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -28129,18 +28810,27 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.458,
+        "aspect": 3.005,
         "colors": [
           {
-            "hex": "#1C4FA0",
-            "name": "DarkSlateBlue",
-            "share": 0.78
+            "hex": "#202E39",
+            "name": "DarkSlateGray",
+            "share": 0.71
           },
           {
-            "hex": "#979596",
-            "name": "DarkGray",
-            "share": 0.22,
-            "neutral": true
+            "hex": "#CDD601",
+            "name": "Yellow",
+            "share": 0.12
+          },
+          {
+            "hex": "#0082BB",
+            "name": "SteelBlue",
+            "share": 0.08
+          },
+          {
+            "hex": "#AACD53",
+            "name": "YellowGreen",
+            "share": 0.05
           }
         ],
         "light": false,
@@ -28170,7 +28860,7 @@
         "symbol": {
           "png": "logos/symbol/vickers.png",
           "svg": "logos/symbol/vickers.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -28225,7 +28915,7 @@
         "symbol": {
           "png": "logos/symbol/vietnam-people-s-air-force.png",
           "svg": "logos/symbol/vietnam-people-s-air-force.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -28234,17 +28924,22 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.498,
+        "aspect": 0.7,
         "colors": [
           {
-            "hex": "#DA251D",
-            "name": "Tomato",
-            "share": 0.53
+            "hex": "#4376A0",
+            "name": "SteelBlue",
+            "share": 0.59
           },
           {
-            "hex": "#FFFF00",
+            "hex": "#FEF100",
             "name": "Yellow",
-            "share": 0.45
+            "share": 0.22
+          },
+          {
+            "hex": "#EC1C24",
+            "name": "Red",
+            "share": 0.14
           }
         ],
         "light": false,
@@ -28258,6 +28953,8 @@
       "category": "manufacturer",
       "subcategory": "aircraft",
       "name": "Viking Air",
+      "icao": "VKN",
+      "icao_alt": [],
       "status": "defunct",
       "country": "Canada",
       "country_code": "CA",
@@ -28367,7 +29064,7 @@
         "symbol": {
           "png": "logos/symbol/virgin-galactic.png",
           "svg": "logos/symbol/virgin-galactic.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -28376,18 +29073,12 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 2.767,
+        "aspect": 4.125,
         "colors": [
           {
-            "hex": "#000000",
+            "hex": "#25262A",
             "name": "Black",
-            "share": 0.78,
-            "neutral": true
-          },
-          {
-            "hex": "#B4B4B4",
-            "name": "DarkGray",
-            "share": 0.22,
+            "share": 1,
             "neutral": true
           }
         ],
@@ -28560,10 +29251,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 12.344,
+        "aspect": 12.378,
         "colors": [
           {
-            "hex": "#343B89",
+            "hex": "#393D8B",
             "name": "DarkSlateBlue",
             "share": 1
           }
@@ -28604,55 +29295,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.981,
+        "aspect": 5.028,
         "colors": [
           {
             "hex": "#17161A",
-            "name": "Black",
-            "share": 1,
-            "neutral": true
-          }
-        ],
-        "light": false,
-        "symbol_light": false,
-        "background": null,
-        "flags": []
-      }
-    },
-    {
-      "slug": "waco",
-      "category": "manufacturer",
-      "subcategory": "aircraft",
-      "name": "Waco",
-      "status": "defunct",
-      "country": "United States",
-      "country_code": "US",
-      "founded": 1919,
-      "ceased": 1947,
-      "website": null,
-      "wikipedia": null,
-      "wikidata": "Q3012303",
-      "logo": {
-        "full": {
-          "png": "logos/full/waco.png",
-          "svg": "logos/full/waco.svg"
-        },
-        "symbol": {
-          "png": "logos/symbol/waco.png",
-          "svg": "logos/symbol/waco.svg",
-          "kind": "logo"
-        },
-        "tail": null,
-        "thumb": {
-          "full": "logos/thumb/waco.webp",
-          "symbol": "logos/thumb/waco-symbol.webp",
-          "tail": null
-        },
-        "vector": true,
-        "aspect": 6.168,
-        "colors": [
-          {
-            "hex": "#242120",
             "name": "Black",
             "share": 1,
             "neutral": true
@@ -28694,10 +29340,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 4.363,
+        "aspect": 4.374,
         "colors": [
           {
-            "hex": "#2D519F",
+            "hex": "#2E519F",
             "name": "DarkSlateBlue",
             "share": 1
           }
@@ -28705,9 +29351,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -28740,10 +29384,10 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 5.259,
+        "aspect": 5.853,
         "colors": [
           {
-            "hex": "#022A68",
+            "hex": "#003470",
             "name": "DarkSlateBlue",
             "share": 1
           }
@@ -28751,9 +29395,7 @@
         "light": false,
         "symbol_light": false,
         "background": null,
-        "flags": [
-          "traced"
-        ]
+        "flags": []
       }
     },
     {
@@ -28865,7 +29507,7 @@
         "symbol": {
           "png": "logos/symbol/yakovlev-corporation.png",
           "svg": "logos/symbol/yakovlev-corporation.svg",
-          "kind": "logo"
+          "kind": "icon"
         },
         "tail": null,
         "thumb": {
@@ -28874,28 +29516,17 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 1.193,
+        "aspect": 5.388,
         "colors": [
           {
-            "hex": "#B61E83",
-            "name": "MediumVioletRed",
-            "share": 0.34
+            "hex": "#092C6B",
+            "name": "DarkSlateBlue",
+            "share": 0.84
           },
           {
-            "hex": "#313291",
-            "name": "MidnightBlue",
-            "share": 0.26
-          },
-          {
-            "hex": "#0099D8",
-            "name": "SteelBlue",
-            "share": 0.21
-          },
-          {
-            "hex": "#000000",
-            "name": "Black",
-            "share": 0.18,
-            "neutral": true
+            "hex": "#1A58AF",
+            "name": "DarkSlateBlue",
+            "share": 0.16
           }
         ],
         "light": false,
@@ -28937,15 +29568,25 @@
         "aspect": 1,
         "colors": [
           {
-            "hex": "#CE1126",
-            "name": "Crimson",
-            "share": 0.55
+            "hex": "#5E71B3",
+            "name": "SteelBlue",
+            "share": 0.1
           },
           {
-            "hex": "#000000",
+            "hex": "#1E8142",
+            "name": "SeaGreen",
+            "share": 0.04
+          },
+          {
+            "hex": "#030203",
             "name": "Black",
             "share": 0.11,
             "neutral": true
+          },
+          {
+            "hex": "#CE1126",
+            "name": "Crimson",
+            "share": 0.55
           }
         ],
         "light": false,
@@ -29089,7 +29730,7 @@
           "tail": null
         },
         "vector": true,
-        "aspect": 3.647,
+        "aspect": 3.656,
         "colors": [
           {
             "hex": "#005383",
