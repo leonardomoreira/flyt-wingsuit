@@ -1,5 +1,5 @@
 /*!
- * Flyt Wingsuit 1.2.2: 2999 airlines, generated 2026-12-17
+ * Flyt Wingsuit 1.3.0: 2999 airlines, generated 2026-12-18
  * Usage: <i class="al al-tail al-jq"></i>   variants: al-tail | al-symbol | al-logo   code: IATA or ICAO, lower case
  *        <i class="al al-logo al-boeing"></i>   manufacturers, air forces, virtual airlines…: the slug
  * Utility classes never use 2 characters or 3 letters, so they cannot clash with a code (sizes are al-size-2x, not al-2x).
@@ -2843,7 +2843,6 @@
 .al-hungarian-air-force,.al-huf{--al-tail:url(../../flyt-wingsuit-symbol/logos/symbol/hungarian-air-force.svg);--al-symbol:url(../../flyt-wingsuit-symbol/logos/symbol/hungarian-air-force.svg);--al-logo:url(../../flyt-wingsuit-logo/logos/full/hungarian-air-force.svg);--al-ratio:1.13;--al-color:#0F77DA}
 .al-iceye{--al-tail:url(../../flyt-wingsuit-symbol/logos/symbol/iceye.svg);--al-symbol:url(../../flyt-wingsuit-symbol/logos/symbol/iceye.svg);--al-logo:url(../../flyt-wingsuit-logo/logos/full/iceye.svg);--al-ratio:3.68;--al-color:#101010}
 .al-icon-aircraft{--al-tail:url(../../flyt-wingsuit-symbol/logos/symbol/icon-aircraft.svg);--al-symbol:url(../../flyt-wingsuit-symbol/logos/symbol/icon-aircraft.svg);--al-logo:url(../../flyt-wingsuit-logo/logos/full/icon-aircraft.svg);--al-ratio:3.94;--al-color:#EB2027}
-.al-indian-air-force,.al-ifc{--al-tail:url(../../flyt-wingsuit-symbol/logos/symbol/indian-air-force.svg);--al-symbol:url(../../flyt-wingsuit-symbol/logos/symbol/indian-air-force.svg);--al-logo:url(../../flyt-wingsuit-logo/logos/full/indian-air-force.svg);--al-ratio:0.92;--al-color:#E1BF59}
 .al-indonesian-air-force{--al-tail:url(../../flyt-wingsuit-symbol/logos/symbol/indonesian-air-force.svg);--al-symbol:url(../../flyt-wingsuit-symbol/logos/symbol/indonesian-air-force.svg);--al-logo:url(../../flyt-wingsuit-logo/logos/full/indonesian-air-force.svg);--al-ratio:0.88;--al-color:#FFCC00}
 .al-indonesian-army-aviation-command{--al-tail:url(../../flyt-wingsuit-symbol/logos/symbol/indonesian-army-aviation-command.svg);--al-symbol:url(../../flyt-wingsuit-symbol/logos/symbol/indonesian-army-aviation-command.svg);--al-logo:url(../../flyt-wingsuit-logo/logos/full/indonesian-army-aviation-command.svg);--al-ratio:1.05;--al-color:#E60707}
 .al-indonesian-naval-aviation{--al-tail:url(../../flyt-wingsuit-symbol/logos/symbol/indonesian-naval-aviation.svg);--al-symbol:url(../../flyt-wingsuit-symbol/logos/symbol/indonesian-naval-aviation.svg);--al-logo:url(../../flyt-wingsuit-logo/logos/full/indonesian-naval-aviation.svg);--al-ratio:1.05;--al-color:#E60707}

@@ -1,5 +1,11 @@
 {
-  "generated": "2026-12-17",
+  "license": {
+    "name": "ODbL-1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "contents": "DbCL-1.0",
+    "attribution": "Compiled from Wikidata (CC0), Wikipedia (CC BY-SA), OpenFlights (ODbL) and IVAO. See THIRD_PARTY_NOTICES.md. Logos are not covered."
+  },
+  "generated": "2026-12-18",
   "count": {
     "IVAO": 250
   },
@@ -51,8 +57,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -105,8 +110,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -154,8 +158,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -203,8 +206,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -247,8 +249,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -301,8 +302,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -360,8 +360,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -424,8 +423,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -478,8 +476,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -542,10 +539,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -594,8 +588,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -648,10 +641,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -704,8 +694,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -748,10 +737,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -794,8 +780,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -839,8 +824,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -898,8 +882,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -948,8 +931,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -993,10 +975,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -1044,8 +1023,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -1093,8 +1071,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -1137,8 +1114,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -1181,8 +1157,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -1225,8 +1200,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -1275,8 +1249,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -1324,8 +1297,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -1373,8 +1345,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -1427,8 +1398,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -1471,8 +1441,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -1520,8 +1489,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -1579,8 +1547,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -1623,8 +1590,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -1667,8 +1633,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -1721,8 +1686,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -1770,8 +1734,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -1824,8 +1787,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -1873,8 +1835,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -1927,8 +1888,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -1976,8 +1936,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -2020,8 +1979,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -2084,8 +2042,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -2148,8 +2105,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -2192,8 +2148,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -2256,8 +2211,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -2310,8 +2264,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -2354,8 +2307,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -2403,8 +2355,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -2452,10 +2403,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -2503,10 +2451,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -2564,8 +2509,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -2614,8 +2558,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -2663,8 +2606,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -2707,8 +2649,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -2751,8 +2692,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -2806,8 +2746,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -2850,8 +2789,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -2899,10 +2837,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -2950,10 +2885,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -3001,10 +2933,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -3047,10 +2976,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -3103,10 +3029,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -3154,8 +3077,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -3213,8 +3135,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -3272,8 +3193,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -3331,8 +3251,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -3390,8 +3309,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -3440,8 +3358,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -3503,8 +3420,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -3552,10 +3468,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -3609,10 +3522,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -3665,8 +3575,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -3719,10 +3628,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -3766,8 +3672,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -3815,8 +3720,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -3874,8 +3778,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -3923,8 +3826,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -3980,8 +3882,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -4025,8 +3926,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -4084,8 +3984,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -4128,8 +4027,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -4177,8 +4075,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -4231,8 +4128,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -4280,8 +4176,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -4329,8 +4224,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -4394,8 +4288,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -4443,8 +4336,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -4492,8 +4384,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -4546,10 +4437,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -4607,8 +4495,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -4671,8 +4558,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -4715,8 +4601,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -4759,8 +4644,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -4803,10 +4687,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -4859,8 +4740,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -4918,8 +4798,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -4967,8 +4846,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -5021,8 +4899,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -5070,10 +4947,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -5132,8 +5006,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -5176,8 +5049,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -5225,8 +5097,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -5279,8 +5150,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -5343,10 +5213,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -5394,10 +5261,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -5445,10 +5309,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -5491,8 +5352,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -5541,8 +5401,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -5590,8 +5449,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -5634,8 +5492,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -5678,8 +5535,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -5727,8 +5583,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -5782,8 +5637,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -5847,8 +5701,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -5896,8 +5749,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -5940,8 +5792,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -5989,10 +5840,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -6035,10 +5883,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -6102,8 +5947,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -6146,10 +5990,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -6202,8 +6043,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -6267,8 +6107,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -6321,8 +6160,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -6370,8 +6208,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -6424,8 +6261,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -6488,8 +6324,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -6552,8 +6387,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -6601,8 +6435,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -6650,10 +6483,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -6717,8 +6547,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -6775,8 +6604,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -6829,10 +6657,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -6886,10 +6711,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -6952,8 +6774,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -7002,10 +6823,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -7068,8 +6886,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -7127,8 +6944,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -7192,8 +7008,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -7236,8 +7051,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -7280,8 +7094,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -7329,8 +7142,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -7383,10 +7195,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -7434,8 +7243,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -7499,8 +7307,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -7554,8 +7361,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -7603,8 +7409,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -7658,8 +7463,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -7707,8 +7511,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -7772,8 +7575,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -7832,8 +7634,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -7881,8 +7682,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -7940,8 +7740,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -7984,8 +7783,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -8038,8 +7836,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -8082,8 +7879,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -8132,8 +7928,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -8181,8 +7976,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -8230,8 +8024,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -8274,8 +8067,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -8319,8 +8111,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -8373,8 +8164,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -8437,8 +8227,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -8481,10 +8270,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -8527,8 +8313,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -8582,8 +8367,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -8641,8 +8425,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -8690,8 +8473,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -8749,8 +8531,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -8804,8 +8585,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -8863,8 +8643,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -8912,8 +8691,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -8967,8 +8745,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -9031,8 +8808,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -9081,8 +8857,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -9130,8 +8905,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -9179,8 +8953,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -9229,8 +9002,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -9284,8 +9056,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -9343,8 +9114,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -9408,8 +9178,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -9458,8 +9227,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -9502,8 +9270,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -9557,10 +9324,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -9603,8 +9367,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -9647,8 +9410,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -9697,8 +9459,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -9746,8 +9507,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -9811,8 +9571,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -9855,10 +9614,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -9918,8 +9674,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -9977,8 +9732,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -10041,8 +9795,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -10105,8 +9858,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -10150,10 +9902,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -10201,10 +9950,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -10252,8 +9998,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -10317,10 +10062,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -10369,10 +10111,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -10420,10 +10159,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -10486,8 +10222,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -10530,8 +10265,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -10579,8 +10313,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -10628,8 +10361,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -10678,8 +10410,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -10722,8 +10453,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": "#C78F00",
-        "flags": []
+        "background": "#C78F00"
       }
     },
     {
@@ -10776,8 +10506,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -10825,10 +10554,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -10885,10 +10611,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -10941,8 +10664,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -10995,10 +10717,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -11057,8 +10776,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -11106,8 +10824,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -11156,8 +10873,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -11200,10 +10916,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -11251,8 +10964,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -11300,8 +11012,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -11344,8 +11055,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -11403,8 +11113,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -11463,8 +11172,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -11513,8 +11221,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -11572,8 +11279,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -11616,8 +11322,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -11665,10 +11370,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -11731,8 +11433,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -11790,8 +11491,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -11855,8 +11555,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -11914,8 +11613,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -11963,8 +11661,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -12007,8 +11704,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -12051,8 +11747,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -12101,8 +11796,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -12160,8 +11854,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -12225,8 +11918,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -12279,8 +11971,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -12329,8 +12020,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -12378,8 +12068,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -12438,8 +12127,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -12493,8 +12181,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -12542,8 +12229,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -12586,8 +12272,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -12645,8 +12330,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -12699,10 +12383,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": [
-          "traced"
-        ]
+        "background": null
       }
     },
     {
@@ -12745,8 +12426,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -12799,8 +12479,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -12843,8 +12522,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -12897,8 +12575,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -12942,8 +12619,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -12991,8 +12667,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -13056,8 +12731,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -13111,8 +12785,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     },
     {
@@ -13160,8 +12833,7 @@
         ],
         "light": false,
         "symbol_light": false,
-        "background": null,
-        "flags": []
+        "background": null
       }
     }
   ]
