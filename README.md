@@ -222,10 +222,11 @@ The `logo` paths are inside the logo packages (`logos/full/…` in `flyt-wingsui
 
 ## Licence and trademarks
 
-- **Code and data:** MIT. The data is compiled from Wikidata (CC0), Wikipedia (CC BY-SA), OpenFlights (ODbL) and IVAO; those sources keep their own terms.
-- **Logos:** they are trademarks of their owners, here only to identify them. This project gives no licence to use them: check each owner's brand guidelines before commercial use. See [LICENSE](LICENSE).
-- **Not affiliated:** Flyt Wingsuit is not affiliated with, sponsored or endorsed by any airline or other organisation it shows.
-- **Brand owners:** if you would like a logo removed or corrected, please [open an issue](https://github.com/leonardomoreira/flyt-wingsuit/issues) and we will take care of it promptly.
-- **Terms:** using the site, the packages or the logos means accepting the [terms of use](https://wingsuit.flyt.com.br/terms-of-use/) (no licence to the logos, not for operational aviation use, no warranty). Privacy: [privacy policy](https://wingsuit.flyt.com.br/privacy-policy/) and [cookie policy](https://wingsuit.flyt.com.br/cookies-policy/) (the site sets no cookies).
+- **Software:** the JavaScript API, its types, the web component, the command line and the stylesheets are open source under the [MIT License](LICENSE), by FLYT Simulations Ltda.
+- **Data:** compiled from Wikidata (CC0), Wikipedia (CC BY-SA), OpenFlights (ODbL) and IVAO, and made available under the Open Database License (ODbL) 1.0. Credits: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+- **Logos:** trademarks of their owners, shown for identification. FLYT grants no licence for them, and making a file available does not authorise any use: you are responsible for obtaining the permission your use requires. Some files adapt artwork under a licence that asks for credit: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Read [DISCLAIMER.md](DISCLAIMER.md).
+- **Not affiliated:** Flyt Wingsuit is an independent project, not affiliated with, sponsored or endorsed by any airline or other organisation it shows. Tails are simplified drawings, not official artwork.
+- **Brand owners:** to have a logo corrected or removed, [open an issue](https://github.com/leonardomoreira/flyt-wingsuit/issues) or write to [hello@flyt.com.br](mailto:hello@flyt.com.br).
+- **Website:** the [terms of use](https://wingsuit.flyt.com.br/terms-of-use/) cover the website only and add no conditions to these licences. Privacy: [privacy policy](https://wingsuit.flyt.com.br/privacy-policy/) and [cookie policy](https://wingsuit.flyt.com.br/cookies-policy/) (the site sets no cookies).
 - Image files carry no metadata (no text, dates, EXIF/XMP or editor data).
 - The website fonts (Plus Jakarta Sans, JetBrains Mono) are OFL.

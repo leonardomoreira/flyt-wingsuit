@@ -15,4 +15,4 @@ Every file is at `logos/tail/<name>.svg` (and `.png`). The name is in the [catal
 <img src="https://cdn.jsdelivr.net/npm/flyt-wingsuit-tail@1/logos/tail/emirates-uae.svg" alt="Emirates" height="48">
 ```
 
-The logos are trademarks of their owners, here only to identify them: this project gives no licence to use them. Flyt Wingsuit is not affiliated with, sponsored or endorsed by any airline or other organisation it shows. Brand owners can ask for a logo to be removed or corrected at [hello@flyt.com.br](mailto:hello@flyt.com.br). See [LICENSE](LICENSE).
+These files are third-party trademarks, shown for identification. FLYT grants no licence for them, and making them available does not authorise any use: you are responsible for any permission your use requires. Some files adapt artwork under a licence that asks for credit: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Flyt Wingsuit is not affiliated with, sponsored or endorsed by any airline or other organisation it shows. Brand owners can ask for a file to be corrected or removed at [hello@flyt.com.br](mailto:hello@flyt.com.br). See [LICENSE](LICENSE) and [DISCLAIMER.md](DISCLAIMER.md).
