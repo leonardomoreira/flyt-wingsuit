@@ -11,7 +11,8 @@ const FORMATS = ['all', 'auto', 'svg', 'png'];
 const USAGE = `Usage: npx flyt-wingsuit copy <folder> [options]
 
 Copies logo files from the installed packages into <folder>/logos/<tail|symbol|full>/,
-the folder setBase() expects. Files already there are overwritten, never deleted.
+the folder setBase() expects, with DISCLAIMER.md and THIRD_PARTY_NOTICES.md beside them.
+Files already there are overwritten, never deleted.
 
 Options:
   --variant <list>  tail, symbol, logo, or a comma-separated list. Default: all three.
@@ -88,6 +89,10 @@ for (const v of [...new Set(variants)]) {
   }
   console.log(`${path.join(folder, 'logos', dir)}: ${count.toLocaleString('en-US')} files, ${mb(size)}`);
 }
+// the notices travel with the files: the disclaimer and the third-party credits, from the package (or this folder)
+const notices = ['DISCLAIMER.md', 'THIRD_PARTY_NOTICES.md'].filter(f => existsSync(path.join(home, f)));
+for (const f of notices) copyFileSync(path.join(home, f), path.join(folder, f));
+if (notices.length) console.log(`${notices.map(f => path.join(folder, f)).join(', ')}: the disclaimer and the third-party credits, keep them with the files.`);
 if (left) console.log(`${left} logos have no SVG and were left out: --format auto copies their PNG.`);
 if (format === 'png') console.log(`Ask for PNG files: logoUrl(code, { format: 'png' }) or <airline-logo format="png">.`);
 console.log(`Next: serve ${folder} with your site and call setBase() with its address, for example setBase('/flyt-wingsuit/').`);

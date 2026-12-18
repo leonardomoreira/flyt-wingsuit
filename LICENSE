@@ -1,26 +1,28 @@
-Flyt Wingsuit is made of two kinds of material, which are licensed differently.
+Flyt Wingsuit
+Copyright (c) 2026 FLYT Simulations Ltda.
 
-1. Code and compiled data
-   The source code (index.js, index.d.ts, flyt-wingsuit.js, lib/, css/ and the catalogue site:
-   index.html, catalog/, how-to-use/) and the compiled airline data (data/) are licensed under the
-   MIT License below. The data is compiled from Wikidata (CC0), Wikipedia infoboxes (CC BY-SA),
-   OpenFlights (ODbL) and IVAO; those sources keep their own terms. The fonts in catalog/fonts are
-   licensed under the SIL Open Font License; their licence files are in the same folder.
+What this licence covers
 
-2. Logos
-   The logos, symbols and tail designs (the files in logos/ and any copies of them) are NOT
-   licensed under the MIT License or any other licence by this project. They are trademarks and,
-   where applicable, copyrighted works of their respective owners, included only to identify the
-   airlines and other organisations. Check the owner's brand guidelines before using a logo,
-   especially in a commercial product.
+The MIT License below applies only to the original software of Flyt Wingsuit, written by FLYT Simulations Ltda.:
+the JavaScript API and its TypeScript types (index.js, index.d.ts), the <airline-logo> web component
+(flyt-wingsuit.js), the command line (bin/) and the code of the stylesheets (css/).
 
-   Flyt Wingsuit is not affiliated with, sponsored or endorsed by any airline or other
-   organisation it shows. Brand owners who want a logo removed or corrected can write to
-   hello@flyt.com.br.
+It does not cover, and FLYT grants no licence for:
+
+- the logo files of the flyt-wingsuit-tail, flyt-wingsuit-symbol and flyt-wingsuit-logo packages and any copy of
+  them: they are prepared by Flyt, but show third-party names, trademarks, logos, symbols and liveries, which belong
+  to their owners and which Flyt does not license. See DISCLAIMER.md; files that started from a reference whose
+  licence asks for credit are listed in THIRD_PARTY_NOTICES.md;
+- the data in data/ and the same data inside lib/airlines.js and css/, compiled from third-party sources and made
+  available under the Open Database License (ODbL) 1.0. See THIRD_PARTY_NOTICES.md;
+- the Flyt name and logo.
+
+See DISCLAIMER.md and THIRD_PARTY_NOTICES.md for more information.
+
 
 MIT License
 
-Copyright (c) 2026 FLYT
+Copyright (c) 2026 FLYT Simulations Ltda.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
