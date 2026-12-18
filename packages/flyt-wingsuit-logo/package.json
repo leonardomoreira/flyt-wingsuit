@@ -1,6 +1,6 @@
 {
   "name": "flyt-wingsuit-logo",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Flyt Wingsuit: the full logos of every airline and aviation brand, as SVG and PNG (logos/full/<name>.svg|png). Installed with flyt-wingsuit, which finds them by IATA/ICAO code.",
   "keywords": [
     "airline",
