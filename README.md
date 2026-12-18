@@ -50,12 +50,12 @@ Only want the image files of one version? Install just that package, for example
 ### CDN (no install)
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flyt-wingsuit@1/css/flyt-wingsuit.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flyt-wingsuit@1/css/flyt-wingsuit.cdn.min.css">
 <script type="module" src="https://cdn.jsdelivr.net/npm/flyt-wingsuit@1/flyt-wingsuit.js"></script>
 <img src="https://cdn.jsdelivr.net/npm/flyt-wingsuit-tail@1/logos/tail/jetstar-jst.svg" alt="Jetstar" height="48">
 ```
 
-The stylesheet and the tag load the images from the logo packages on the same CDN. A single image comes from its own package: `flyt-wingsuit-tail`, `flyt-wingsuit-symbol` or `flyt-wingsuit-logo`.
+The stylesheet and the tag load the images from the logo packages on the same CDN. On a CDN, use `flyt-wingsuit.cdn.min.css`: it loads the images of its own version, so the stylesheet and the logos always match. A single image comes from its own package: `flyt-wingsuit-tail`, `flyt-wingsuit-symbol` or `flyt-wingsuit-logo`.
 
 ## CSS classes
 
