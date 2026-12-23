@@ -14,6 +14,11 @@ The data in `data/` (and the same data inside `lib/airlines.js` and the styleshe
 - **OpenFlights** airline database, © OpenFlights contributors, Open Database License (ODbL) 1.0
   (https://openflights.org/data.html).
 - **IVAO**, the virtual airlines of its public API (https://www.ivao.aero), under IVAO's own terms.
+- **ICAO Doc 8643**, Aircraft Type Designators (https://www.icao.int): the designators, classes, wake categories and
+  models of the airplane icons (`data/aircraft.json`). Dimensions and proportions use Wikipedia,
+  the [FAA Aircraft Characteristics Database](https://www.faa.gov/airports/engineering/aircraft_char_database),
+  Airbus and [Boeing planning manuals](https://www.boeing.com/commercial/airports/plan-manuals) and measurements
+  from Wikimedia Commons three-view drawings. Individual references are linked in the aircraft data.
 
 The compiled database is made available under the Open Database License (ODbL) 1.0:
 https://opendatacommons.org/licenses/odbl/1-0/. Any rights in individual contents are licensed under the Database

@@ -22,6 +22,10 @@ Tail designs are simplified representations, not official artwork, and may diffe
 
 Any rights you have under applicable law, or under a separate licence from a rights holder or an author, remain unaffected.
 
+The airplane icons in flyt-wingsuit-aircraft and on the website are original drawings by Flyt, available under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/. They are
+simplified, and are not official artwork or scale drawings.
+
 ## Your responsibility
 
 You are responsible for how you use, modify, publish or redistribute these assets, including in your own products and
