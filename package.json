@@ -1,6 +1,6 @@
 {
   "name": "flyt-wingsuit",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "Flyt Wingsuit: an open-source toolkit for airline and aerospace logos. Tail, symbol and full logo in SVG/PNG for airlines, virtual airlines, manufacturers, air forces and more, with CSS classes, a JS API, a web component and IATA/ICAO data.",
   "keywords": [
     "air force",
@@ -80,8 +80,8 @@
   },
   "author": "Flyt (https://flyt.com.br)",
   "dependencies": {
-    "flyt-wingsuit-tail": "1.4.0",
-    "flyt-wingsuit-symbol": "1.4.0",
-    "flyt-wingsuit-logo": "1.4.0"
+    "flyt-wingsuit-tail": "1.4.1",
+    "flyt-wingsuit-symbol": "1.4.1",
+    "flyt-wingsuit-logo": "1.4.1"
   }
 }
