@@ -5,7 +5,7 @@ What this licence covers
 
 The MIT License below applies only to the original software of Flyt Wingsuit, written by FLYT Simulations Ltda.:
 the JavaScript API and its TypeScript types (index.js, index.d.ts), the <airline-logo> web component
-(flyt-wingsuit.js), the command line (bin/) and the code of the stylesheets (css/).
+(flyt-wingsuit.js), the command line (bin/) and the code of the stylesheets (css/ and logos/aircraft/icons.css).
 
 It does not cover, and FLYT grants no licence for:
 
@@ -15,6 +15,9 @@ It does not cover, and FLYT grants no licence for:
   licence asks for credit are listed in THIRD_PARTY_NOTICES.md;
 - the data in data/ and the same data inside lib/airlines.js and css/, compiled from third-party sources and made
   available under the Open Database License (ODbL) 1.0. See THIRD_PARTY_NOTICES.md;
+- the airplane icons in flyt-wingsuit-aircraft and on the website (logos/aircraft/), original drawings by FLYT
+  Simulations Ltda. made available under the Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+  https://creativecommons.org/licenses/by/4.0/;
 - the Flyt name and logo.
 
 See DISCLAIMER.md and THIRD_PARTY_NOTICES.md for more information.

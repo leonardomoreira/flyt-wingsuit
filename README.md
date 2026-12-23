@@ -181,6 +181,41 @@ With a bundler, import the file: `import tail from 'flyt-wingsuit-tail/logos/tai
 
 Find the name in the [catalogue](https://wingsuit.flyt.com.br), or from a code in [data/by-iata.json](data/by-iata.json) and [data/by-icao.json](data/by-icao.json).
 
+## Airplane icons
+
+The [website](https://wingsuit.flyt.com.br/airplane-icons/) also has an icon of every aircraft type in ICAO Doc 8643, seen from above with the nose up: airliners, business jets, general aviation, helicopters, military aircraft and more, in four colours (yellow, natural, white and black), SVG and PNG. They are original, simplified drawings by Flyt, made for maps, logbooks and lists, and free to use with credit ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)): “Airplane icons by Flyt (https://wingsuit.flyt.com.br), CC BY 4.0”. The optional [flyt-wingsuit-aircraft](https://wingsuit.flyt.com.br/how-to-use/#aircraft-npm) package includes SVGs, CSS, data and a typed JavaScript API. Download PNGs from the catalogue by name or ICAO designator (`A320`, `C172`, `R44`). The list, with categories and models, is in [aircraft.json](https://wingsuit.flyt.com.br/data/aircraft.json).
+
+```sh
+npm install flyt-wingsuit-aircraft
+```
+
+```js
+import { findAircraft, aircraftUrl } from 'flyt-wingsuit-aircraft';
+findAircraft('A320')?.name; // Airbus A320
+aircraftUrl('A320', { color: 'natural' }); // Absolute URL of the SVG
+```
+
+### Change the icon colour
+
+Use **Copy SVG** on an aircraft page and paste the SVG inline. The primary fill can follow the surrounding text colour, with separate controls for outlines, panels and glass.
+
+```css
+.flyt-aircraft {
+  color: #ffcc00;
+  --flyt-color: currentColor;
+  --flyt-line: #503e13;
+  --flyt-detail: #725400;
+  --flyt-glass: #282537;
+}
+```
+
+SVGs loaded with `<img>` keep their own palette. For a solid silhouette, host `logos/aircraft/icons.css` next to the `yellow/` directory on the same origin. The icon inherits the font size and colour.
+
+```html
+<link rel="stylesheet" href="/logos/aircraft/icons.css">
+<i class="flyt-plane flyt-a320" role="img" aria-label="Airbus A320" style="color: #ffcc00; font-size: 48px"></i>
+```
+
 ## Good to know
 
 - **Shared codes.** A primary assignment takes precedence over an alternate. Active holders come first within each group. The catalogue, CSS and `findAirline` use the same preferred match. Use `findAll(code)` for the other holders, including historical aliases.
@@ -225,6 +260,7 @@ The `logo` paths are inside the logo packages (`logos/full/…` in `flyt-wingsui
 - **Software:** the JavaScript API, its types, the web component, the command line and the stylesheets are open source under the [MIT License](LICENSE), by FLYT Simulations Ltda.
 - **Data:** compiled from Wikidata (CC0), Wikipedia (CC BY-SA), OpenFlights (ODbL) and IVAO, and made available under the Open Database License (ODbL) 1.0. Credits: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - **Logos:** trademarks of their owners, shown for identification. Flyt prepares and standardises the files; some started from an existing reference, credited when its licence asks for it. The underlying trademarks, logos and brand identities remain their owners', and Flyt claims no rights in them. FLYT grants no licence for them, and making a file available does not authorise any use: you are responsible for obtaining the permission your use requires. Some files adapt artwork under a licence that asks for credit: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Read [DISCLAIMER.md](DISCLAIMER.md).
+- **Airplane icons**: original drawings by Flyt, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use them freely, with credit.
 - **Not affiliated:** Flyt Wingsuit is an independent project, not affiliated with, sponsored or endorsed by any airline or other organisation it shows. Tail designs are simplified representations, not official artwork.
 - **Brand owners:** to have a logo corrected or removed, [open an issue](https://github.com/leonardomoreira/flyt-wingsuit/issues) or write to [hello@flyt.com.br](mailto:hello@flyt.com.br).
 - **Website:** the [terms of use](https://wingsuit.flyt.com.br/terms-of-use/) cover the website only and add no conditions to these licences. Privacy: [privacy policy](https://wingsuit.flyt.com.br/privacy-policy/) and [cookie policy](https://wingsuit.flyt.com.br/cookies-policy/) (the site sets no cookies).

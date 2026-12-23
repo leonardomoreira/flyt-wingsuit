@@ -1,0 +1,55 @@
+{
+  "name": "flyt-wingsuit-aircraft",
+  "version": "1.4.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20.10"
+  },
+  "description": "Flyt Wingsuit aircraft icons in four SVG colours, CSS silhouettes and an ICAO aircraft type lookup.",
+  "keywords": [
+    "aircraft",
+    "airplane",
+    "aviation",
+    "flight",
+    "icons",
+    "icao",
+    "svg"
+  ],
+  "license": "(MIT AND ODbL-1.0 AND CC-BY-4.0)",
+  "author": "Flyt (https://flyt.com.br)",
+  "homepage": "https://wingsuit.flyt.com.br/airplane-icons/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leonardomoreira/flyt-wingsuit.git",
+    "directory": "packages/flyt-wingsuit-aircraft"
+  },
+  "bugs": {
+    "url": "https://github.com/leonardomoreira/flyt-wingsuit/issues"
+  },
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "style": "logos/aircraft/icons.css",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./css": "./logos/aircraft/icons.css",
+    "./logos/aircraft/*": "./logos/aircraft/*",
+    "./data": "./data/aircraft.json",
+    "./data/aircraft.json": "./data/aircraft.json",
+    "./package.json": "./package.json"
+  },
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "logos/aircraft/",
+    "data/",
+    "LICENSE",
+    "DISCLAIMER.md",
+    "THIRD_PARTY_NOTICES.md"
+  ]
+}
